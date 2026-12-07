@@ -5,27 +5,36 @@ on:
     branches: [main]
     paths-ignore:
       - index.html
+      - unit3-web-applications.pdf
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  index:
+  publish:
     if: ${{ !contains(github.event.head_commit.message, '[skip index]') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: copy the build over index.html
+      - name: copy the named build and pdf into place
         run: |
-          src=$(ls -S *.html | grep -v '^index\.html$' | head -1)
-          echo "build file: $src"
-          cp "$src" index.html
+          build=$(sed -n '1p' .site-src | tr -d '\r')
+          pdf=$(sed -n '2p' .site-src | tr -d '\r')
+          test -n "$build" || { echo "no build line in .site-src"; exit 1; }
+          test -f "$build" || { echo "missing build file: $build"; exit 1; }
+          cp "$build" index.html
+          echo "index.html <- $build"
+          if [ -n "$pdf" ] && [ -f "$pdf" ]; then
+            cp "$pdf" unit3-web-applications.pdf
+            echo "unit3-web-applications.pdf <- $pdf"
+          fi
       - name: commit and push
         run: |
           git config user.name "index-bot"
           git config user.email "actions@users.noreply.github.com"
           git add index.html
-          if git diff --cached --quiet; then echo "index.html already current"; exit 0; fi
-          git commit -m "index: publish build [skip index]"
+          [ -f unit3-web-applications.pdf ] && git add unit3-web-applications.pdf || true
+          if git diff --cached --quiet; then echo "already current"; exit 0; fi
+          git commit -m "publish site [skip index]"
           git push
