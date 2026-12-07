@@ -1,0 +1,19 @@
+name: fix file names
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: rename
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q index.html unit3-web-applications.pdf
+          git mv 1-index.html index.html
+          git mv 2-unit3-web-applications.pdf unit3-web-applications.pdf
+          git rm -r -q .github
+          git commit -m "publish rebuilt site: new question sources"
+          git push
