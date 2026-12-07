@@ -197,6 +197,7 @@ footer.credits a{color:var(--accent)}
 .tab2{background:transparent;border:1px solid var(--line);color:var(--ink2);border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer}
 .tab2[aria-selected=true]{background:var(--accent);color:#06222a;border-color:var(--accent);font-weight:700}
 @media print{.bi .fig{max-width:300px}}
+.welcome{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 12px}
 </style></head><body>
 <div class="top"><div class="in">
 <div class="brand">Unit 3 - Web Applications<small>Programming &amp; AI - Term 1</small></div>
@@ -226,7 +227,7 @@ footer.credits a{color:var(--accent)}
 <div class="wrap">
 <div id="lesbar" class="lesbar hidden"><b id="lesname"></b><button class="tab2" data-v="explain">Explanation</button><button class="tab2" data-v="questions">Questions</button><button class="tab2" data-v="essays">Essays</button><button class="tab2" data-v="cards">Flashcards</button><button class="tab2" data-v="home">All lessons</button></div>
 <div id="leshero" class="leshero hidden"><h2 id="lesh-title"></h2><div class="lchips" id="lesh-chips"></div></div>
-<div class="hero"><h1>Unit 3 - Web Applications</h1>
+<div id="welcome" class="welcome">Welcome Muhammad</div><div class="hero"><h1>Unit 3 - Web Applications</h1>
 <p>Programming &amp; AI, Term 1 - Unit 3, lessons 3-1 to 3-3. English with the book&#x27;s Arabic beside it.</p>
 <span class="chip">18 added-depth sections</span><div class="chips">
 <span class="chip">3 lessons</span>
@@ -4770,6 +4771,7 @@ function applyScope(){
   $$('.tab2').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view?'true':'false'));
   const fl=$('#fles'); if(fl){fl.value=L?('3-'+L):'';}
   const hero=$('.hero'); if(hero) hero.classList.toggle('hidden',!!L);
+  const wl=$('#welcome'); if(wl) wl.classList.toggle('hidden',!!L);
   const lh=$('#leshero');
   if(lh){lh.classList.toggle('hidden',!L);
     if(L&&LESMETA[L]){$('#lesh-title').textContent='Lesson 3-'+L+' · '+LESMETA[L].title;
