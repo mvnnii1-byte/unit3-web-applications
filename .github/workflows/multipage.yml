@@ -18,12 +18,14 @@ jobs:
         run: |
           set -e
           for pair in \
-            "11-index.html:index.html" \
+            "14-index.html:index.html" \
             "7-unit3.html:unit3.html" \
             "6-unit1.html:unit1.html" \
             "9-unit2.html:unit2.html" \
+            "12-unit4.html:unit4.html" \
             "8-unit1-information-technology-and-society-v2.pdf:unit1-information-technology-and-society.pdf" \
-            "10-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf"; do
+            "10-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
+            "13-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
             src="${pair%%:*}"; dst="${pair##*:}"
             if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
           done
@@ -31,7 +33,7 @@ jobs:
         run: |
           git config user.name "index-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add index.html unit1.html unit2.html unit3.html unit1-information-technology-and-society.pdf unit2-cybersecurity-and-network-protection.pdf
+          git add index.html unit1.html unit2.html unit3.html unit4.html unit1-information-technology-and-society.pdf unit2-cybersecurity-and-network-protection.pdf unit4-website-design-and-evaluation.pdf
           if git diff --cached --quiet; then echo "already current"; exit 0; fi
           git commit -m "publish multipage [skip multipage]"
           git push
