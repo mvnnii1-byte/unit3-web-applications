@@ -1,0 +1,31 @@
+name: publish multipage site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: ${{ !contains(github.event.head_commit.message, '[skip multipage]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: copy builds into their page names
+        run: |
+          set -e
+          for pair in "5-index.html:index.html" "7-unit3.html:unit3.html" "6-unit1.html:unit1.html" "8-unit1-information-technology-and-society-v2.pdf:unit1-information-technology-and-society.pdf"; do
+            src="${pair%%:*}"; dst="${pair##*:}"
+            if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
+          done
+      - name: commit and push
+        run: |
+          git config user.name "index-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html unit3.html unit1.html unit1-information-technology-and-society.pdf
+          if git diff --cached --quiet; then echo "already current"; exit 0; fi
+          git commit -m "publish multipage [skip multipage]"
+          git push
