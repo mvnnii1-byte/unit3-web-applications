@@ -3462,14 +3462,14 @@ function applyScope(){
   $$('#view-explain .lesson').forEach(e=>{e.style.display=(!L||e.dataset.lesson===L)?'':'none';});
   $$('#view-cards .card').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
   $$('#view-essays .ecard').forEach(e=>{const l=e.dataset.les;e.style.display=(!L||!l||l===L||l==='4-all')?'':'none';});
-  const bar=$('#lesbar'); if(bar){bar.classList.toggle('hidden',!L);$('#lesname').textContent=L?('Lesson 3-'+L):'';}
+  const bar=$('#lesbar'); if(bar){bar.classList.toggle('hidden',!L);$('#lesname').textContent=L?('Lesson 4-'+L):'';}
   $$('.tab2').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view?'true':'false'));
   const fl=$('#fles'); if(fl){fl.value=L?('4-'+L):'';}
   const hero=$('.hero'); if(hero) hero.classList.toggle('hidden',!!L);
   const wl=$('#welcome'); if(wl) wl.classList.toggle('hidden',!!L);
   const lh=$('#leshero');
   if(lh){lh.classList.toggle('hidden',!L);
-    if(L&&LESMETA[L]){$('#lesh-title').textContent='Lesson 3-'+L+' · '+LESMETA[L].title;
+    if(L&&LESMETA[L]){$('#lesh-title').textContent='Lesson 4-'+L+' · '+LESMETA[L].title;
       $('#lesh-chips').innerHTML=LESMETA[L].chips.map(c=>'<span class="chip">'+c+'</span>').join('');}}
   if(typeof filterQs==='function') filterQs();
 }
