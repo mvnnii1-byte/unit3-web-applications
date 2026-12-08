@@ -2712,12 +2712,14 @@ data-type="mcq" data-correct="0" data-wrong="">
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const LESMETA={"1": {"title": "Security Technologies", "chips": ["156 blocks", "40 questions", "24 essays", "8 flashcards"]}, "2": {"title": "Network Security", "chips": ["130 blocks", "39 questions", "22 essays", "8 flashcards"]}, "3": {"title": "Incident Response and Risk", "chips": ["136 blocks", "38 questions", "21 essays", "8 flashcards"]}};
 let view='home', LES=null;
+function essayCount(){const n=$$('#view-essays .ecard').filter(c=>c.style.display!=='none').length;const ec=$('#ecount'); if(ec)ec.textContent=n+' essay cards';}
 function applyScope(){
   const L=LES;
   $$('#view-explain .bi').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
   $$('#view-explain .lesson').forEach(e=>{e.style.display=(!L||e.dataset.lesson===L)?'':'none';});
   $$('#view-cards .card').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
-  $$('#view-essays .ecard').forEach(e=>{const l=e.dataset.les;e.style.display=(!L||!l||l===L||l==='2-all')?'':'none';});
+  $$('#view-essays .ecard').forEach(e=>{const l=(e.dataset.les||'').replace('2-','');e.style.display=(!L||!l||l===L||l==='all')?'':'none';});
+  essayCount();
   const bar=$('#lesbar'); if(bar){bar.classList.toggle('hidden',!L);$('#lesname').textContent=L?('Lesson 2-'+L):'';}
   $$('.tab2').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view?'true':'false'));
   const fl=$('#fles'); if(fl){fl.value=L?('2-'+L):'';}
@@ -2750,7 +2752,7 @@ $$('.ecard').forEach(c=>{ const b=$('.erev',c);
   const t=()=>{c.classList.toggle('open'); if(b)b.textContent=c.classList.contains('open')?'Hide the answer':'Tap to reveal the answer';};
   c.onclick=()=>t(); if(b) b.onclick=e=>{e.stopPropagation(); t();};
 });
-const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ $$('.ecard').forEach(c=>c.style.display=''); const ec=$('#ecount'); if(ec)ec.textContent=$$('.ecard').length+' essay cards'; };
+const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ LES=null; show('essays'); };
 $$('.go').forEach(b=>b.onclick=()=>show(b.dataset.v,b.dataset.les));
 show('home');
 $$('.opt').forEach(b=>b.onclick=()=>{

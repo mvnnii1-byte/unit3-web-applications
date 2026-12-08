@@ -3456,12 +3456,14 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Design thinki
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const LESMETA={"1": {"title": "Types and Characteristics of Media", "chips": ["142 blocks", "40 questions", "17 essays", "8 flashcards"]}, "2": {"title": "Information Design and User Experience for Websites", "chips": ["132 blocks", "40 questions", "21 essays", "9 flashcards"]}, "3": {"title": "Methods for Evaluating Websites", "chips": ["130 blocks", "35 questions", "27 essays", "8 flashcards"]}, "4": {"title": "The Iterative Improvement Process for Websites", "chips": ["135 blocks", "44 questions", "20 essays", "9 flashcards"]}};
 let view='home', LES=null;
+function essayCount(){const n=$$('#view-essays .ecard').filter(c=>c.style.display!=='none').length;const ec=$('#ecount'); if(ec)ec.textContent=n+' essay cards';}
 function applyScope(){
   const L=LES;
   $$('#view-explain .bi').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
   $$('#view-explain .lesson').forEach(e=>{e.style.display=(!L||e.dataset.lesson===L)?'':'none';});
   $$('#view-cards .card').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
-  $$('#view-essays .ecard').forEach(e=>{const l=e.dataset.les;e.style.display=(!L||!l||l===L||l==='4-all')?'':'none';});
+  $$('#view-essays .ecard').forEach(e=>{const l=(e.dataset.les||'').replace('4-','');e.style.display=(!L||!l||l===L||l==='all')?'':'none';});
+  essayCount();
   const bar=$('#lesbar'); if(bar){bar.classList.toggle('hidden',!L);$('#lesname').textContent=L?('Lesson 4-'+L):'';}
   $$('.tab2').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view?'true':'false'));
   const fl=$('#fles'); if(fl){fl.value=L?('4-'+L):'';}
@@ -3494,7 +3496,7 @@ $$('.ecard').forEach(c=>{ const b=$('.erev',c);
   const t=()=>{c.classList.toggle('open'); if(b)b.textContent=c.classList.contains('open')?'Hide the answer':'Tap to reveal the answer';};
   c.onclick=()=>t(); if(b) b.onclick=e=>{e.stopPropagation(); t();};
 });
-const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ $$('.ecard').forEach(c=>c.style.display=''); const ec=$('#ecount'); if(ec)ec.textContent=$$('.ecard').length+' essay cards'; };
+const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ LES=null; show('essays'); };
 $$('.go').forEach(b=>b.onclick=()=>show(b.dataset.v,b.dataset.les));
 show('home');
 $$('.opt').forEach(b=>b.onclick=()=>{
