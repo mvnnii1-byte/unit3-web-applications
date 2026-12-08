@@ -19,7 +19,7 @@ jobs:
           set -e
           for pair in \
             "1-19-0-index.html:index.html" \
-            "1-24-1-unit1.html:unit1.html" \
+            "1-25-1-unit1.html:unit1.html" \
             "3-21-2-unit2.html:unit2.html" \
             "4-22-3-unit3.html:unit3.html" \
             "5-23-4-unit4.html:unit4.html" \
