@@ -18,15 +18,14 @@ jobs:
         run: |
           set -e
           for pair in \
-            "5-17-index.html:index.html" \
-            "3-3-unit3.html:unit3.html" \
-            "1-1-unit1.html:unit1.html" \
-            "2-2-unit2.html:unit2.html" \
-            "4-4-unit4.html:unit4.html" \
-            "6-6-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
-            "7-7-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
-            "8-8-unit3-web-applications.pdf:unit3-web-applications.pdf" \
-            "9-9-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
+            "7-1-unit1.html:unit1.html" \
+            "8-2-unit2.html:unit2.html" \
+            "9-3-unit3.html:unit3.html" \
+            "10-4-unit4.html:unit4.html" \
+            "11-5-unit1-introduction-to-programming.pdf:unit1-information-technology-and-society.pdf" \
+            "12-6-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
+            "13-7-unit3-web-applications.pdf:unit3-web-applications.pdf" \
+            "14-8-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
             src="${pair%%:*}"; dst="${pair##*:}"
             if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
           done
@@ -34,7 +33,7 @@ jobs:
         run: |
           git config user.name "index-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add index.html unit1.html unit2.html unit3.html unit4.html unit1-information-technology-and-society.pdf unit2-cybersecurity-and-network-protection.pdf unit3-web-applications.pdf unit4-website-design-and-evaluation.pdf
+          git add unit1.html unit2.html unit3.html unit4.html unit1-information-technology-and-society.pdf unit2-cybersecurity-and-network-protection.pdf unit3-web-applications.pdf unit4-website-design-and-evaluation.pdf
           if git diff --cached --quiet; then echo "already current"; exit 0; fi
           git commit -m "publish multipage [skip multipage]"
           git push
