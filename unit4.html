@@ -16,8 +16,8 @@
   .bi.no-ar .en{border-right:0!important}
   .bi .fig{max-width:100%}
   .lesson{flex-direction:column;align-items:flex-start;gap:10px}
-  .lesson .lfig{width:100%;flex:0 0 auto;max-height:170px}
-  .lesson .lfig img{max-height:170px;object-fit:cover}
+  .lesson .lfig{width:100%;flex:0 0 auto}
+  .lesson .lfig img{width:100%;height:auto}
   .filters{flex-direction:column;align-items:stretch}
   .filters select,.filters input{width:100%}
   .q .opt{font-size:14px;padding:12px}
@@ -47,7 +47,18 @@ radial-gradient(circle at 88% 100%,rgba(63,224,205,.05),transparent 40%),var(--b
 color:var(--ink);direction:ltr;font-family:"DejaVu Sans","Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.7}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;
 background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
-.top{position:sticky;top:0;z-index:30;background:rgba(20,24,27,.94);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:1000;background:rgba(20,24,27,.98);border-bottom:1px solid var(--line)}
+.top .in{flex-wrap:nowrap;height:56px;align-items:center}
+.brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px}
+@media (max-width:520px){.brand small{display:none}.brand{font-size:14px}}
+.unitnav{position:sticky;top:56px;z-index:990;display:flex;gap:5px;align-items:center;padding:6px 10px;background:#101a20;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.unitnav::-webkit-scrollbar{display:none}
+.unitnav .nlink{flex:0 0 auto;font-size:12px;line-height:1;padding:7px 10px;border:1px solid var(--line2);border-radius:999px;color:var(--ink2);text-decoration:none;white-space:nowrap;font-weight:600}
+.unitnav .nlink.on{color:#06222a;background:var(--accent);border-color:var(--accent)}
+.opt.chosen{border-color:var(--accent);background:rgba(63,224,205,.10)}
+.lightbox{position:fixed;inset:0;background:rgba(3,8,12,.94);z-index:4000;display:flex;align-items:center;justify-content:center;padding:10px;cursor:zoom-out}
+.lightbox img{max-width:100%;max-height:100%;border-radius:8px}
+.fig img,.lfig img{width:100%;height:auto;max-width:100%;display:block;cursor:zoom-in}
 .top .in{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .brand{font-weight:700;color:#fff;font-size:15px}
 .brand small{display:block;font-weight:400;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -59,10 +70,10 @@ padding:7px 16px;font-size:13px;cursor:pointer}
 .dots{border:1px solid var(--line2);background:transparent;color:var(--ink);border-radius:12px;
 width:40px;height:36px;font-size:20px;line-height:1;cursor:pointer}
 .dots:hover{border-color:var(--accent);color:var(--accent)}
-.scrim{position:fixed;inset:0;background:rgba(4,10,14,.62);opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.scrim{position:fixed;inset:0;background:rgba(4,10,14,.62);opacity:0;pointer-events:none;transition:opacity .2s;z-index:2900}
 .scrim.on{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;right:0;height:100%;width:310px;max-width:86vw;background:#0d161c;
-border-left:1px solid var(--line2);z-index:61;transform:translateX(105%);transition:transform .24s ease;
+border-left:1px solid var(--line2);z-index:3000;transform:translateX(105%);transition:transform .24s ease;
 padding:16px 16px 28px;overflow-y:auto;box-shadow:-18px 0 40px rgba(0,0,0,.45)}
 .drawer.on{transform:translateX(0)}
 body.lock{overflow:hidden}
@@ -155,7 +166,7 @@ border-radius:9px;padding:8px 11px;font:inherit;font-size:13.5px}
 @media (max-width:760px){.card{min-height:auto}.card .t{font-size:17px}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .lesson{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.lesson .lfig{width:170px;flex:0 0 170px;margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b171d}
+.lesson .lfig{width:100%;flex:0 0 auto;margin:0 0 12px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b171d}
 .lesson .lfig img{width:100%;display:block}
 .lesson .lt{display:flex;flex-direction:column;gap:6px;flex:1;min-width:220px}
 .clearhl{align-self:flex-start;background:none;border:1px solid var(--line2);color:var(--muted);font-size:11px;padding:5px 11px;border-radius:999px;cursor:pointer;font-family:inherit}
@@ -203,11 +214,13 @@ footer.credits a{color:var(--accent)}
 <div class="brand">Unit 4 - Website Design and Evaluation<small>Programming &amp; AI - Term 1</small></div>
 <div class="tabs"><button id="mbtn" class="dots" aria-label="Open menu" aria-expanded="false">&#8943;</button></div>
 </div></div>
+<nav class="unitnav" aria-label="Units"><a class="nlink" href="index.html">All units</a><a class="nlink" href="unit1.html">U1</a><a class="nlink" href="unit2.html">U2</a><a class="nlink" href="unit3.html">U3</a><a class="nlink on" href="unit4.html">U4</a><a class="nlink" href="unit4-website-design-and-evaluation.pdf" target="_blank" rel="noopener">PDF</a></nav>
 <div id="scrim" class="scrim"></div>
 <aside id="drawer" class="drawer" aria-label="Menu">
 <div class="dtop"><span>Menu</span><button id="dclose" class="dots" aria-label="Close menu">&#215;</button></div>
 <div class="dsec"><div class="dlab">Unit</div>
 <button class="dlink go" data-v="home">Dashboard</button>
+<a class="dlink" href="index.html">All units</a>
 <button class="dlink go" data-v="explain">Explanation</button>
 <button class="dlink go" data-v="questions">Questions</button>
 <button class="dlink go" data-v="essays">Essays</button>
@@ -215,13 +228,13 @@ footer.credits a{color:var(--accent)}
 <a class="dlink" href="unit4-website-design-and-evaluation.pdf" target="_blank" rel="noopener">PDF</a>
 </div>
 <div class="dsec"><div class="dlab">Lessons</div>
-<button class="dlink go" data-v="home" data-l="1">4-1 · Types and Characteristics of Media</button><button class="dlink go" data-v="home" data-l="2">4-2 · Information Design and User Experience for Websites</button><button class="dlink go" data-v="home" data-l="3">4-3 · Methods for Evaluating Websites</button><button class="dlink go" data-v="home" data-l="4">4-4 · The Iterative Improvement Process for Websites</button>
+<button class="dlink go" data-v="explain" data-l="1">4-1 · Types and Characteristics of Media</button><button class="dlink go" data-v="explain" data-l="2">4-2 · Information Design and User Experience for Websites</button><button class="dlink go" data-v="explain" data-l="3">4-3 · Methods for Evaluating Websites</button><button class="dlink go" data-v="explain" data-l="4">4-4 · The Iterative Improvement Process for Websites</button>
 </div>
-<div class="dsec"><div class="dlab">This lesson</div>
-<button class="dlink go" data-v="explain" data-l="1">Explanation</button>
-<button class="dlink go" data-v="questions" data-l="1">Questions</button>
-<button class="dlink go" data-v="essays" data-l="1">Essays</button>
-<button class="dlink go" data-v="cards" data-l="1">Flashcards</button>
+<div class="dsec hidden" id="dthis"><div class="dlab">This lesson</div>
+<button class="dlink go" data-v="explain">Explanation</button>
+<button class="dlink go" data-v="questions">Questions</button>
+<button class="dlink go" data-v="essays">Essays</button>
+<button class="dlink go" data-v="cards">Flashcards</button>
 </div>
 </aside>
 <div class="wrap">
@@ -1872,7 +1885,7 @@ footer.credits a{color:var(--accent)}
 <section id="view-questions" class="view hidden">
 <div class="filters">
 <select id="fsrc"><option value="">All sources</option><option value="Sparkles Questions Book">Sparkles Questions Book</option></select>
-<select id="fles"><option value="">All lessons</option><option value="4-all">Unit 4 - Website Design and Evaluation - all lessons</option><option value="4-1">Lesson 4-1 - Types and Characteristics of Media</option><option value="4-2">Lesson 4-2 - Information Design and User Experience for Websites</option><option value="4-3">Lesson 4-3 - Methods for Evaluating Websites</option><option value="4-4">Lesson 4-4 - The Iterative Improvement Process for Websites</option><option value="3-all">Unit 3 - all lessons</option></select>
+<select id="fles"><option value="">All lessons</option><option value="4-all">Unit 4 - Website Design and Evaluation - all lessons</option><option value="4-1">Lesson 4-1 - Types and Characteristics of Media</option><option value="4-2">Lesson 4-2 - Information Design and User Experience for Websites</option><option value="4-3">Lesson 4-3 - Methods for Evaluating Websites</option><option value="4-4">Lesson 4-4 - The Iterative Improvement Process for Websites</option></select>
 <select id="ftyp"><option value="">All types</option><option value="mcq">Multiple choice</option>
 <option value="truefalse">True / False</option><option value="essay">Essay</option></select>
 <input id="fq" placeholder="Search questions">
@@ -2046,13 +2059,13 @@ data-type="truefalse" data-correct="1" data-wrong="">
 <p class="stem">Mark true (O) or false (X): Radio can be received only when the user watches a screen. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s radio row is audio received almost anywhere, including while doing other tasks; it does not require watching a screen. Source: Explanation Book, Lesson 4-1, Part A (the table of five media and the one-way/two-way line).</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="4-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q4.1-033</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each medium to its characteristic: (a) video and audio, reaches many at once, one-way; (b) audio only, received almost anywhere; (c) printed, readable without the Internet; (d) users post and share, two- way. [</p><button class="opt" data-k="0">A. Radio</button><button class="opt" data-k="1">B. SNS</button><button class="opt" data-k="2">C. TV</button><button class="opt" data-k="3">D. Newspaper]</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="4-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q4.1-034</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each purpose to a suitable medium: (a) inform many people at once; (b) provide detailed information; (c) deliver information directly to specific people. [</p><button class="opt" data-k="0">A. Website</button><button class="opt" data-k="1">B. Email or direct messages</button><button class="opt" data-k="2">C. TV or SNS ads]</button>
@@ -2286,7 +2299,7 @@ data-type="truefalse" data-correct="0" data-wrong="">
 <p class="stem">Mark true (O) or false (X): Proximity means grouping related information close together. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book defines proximity as placing related information close together so it is seen as one group. Source: Explanation Book, Lesson 4-2, Part A (persona and wireframe).</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="4-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q4.2-036</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each description to the principle: (a) highlight important information and indicate priority; (b) repeat the same style for a unified appearance; (c) align positions of elements for an organized look; (d) group related information close together. [</p><button class="opt" data-k="0">A. Contrast</button><button class="opt" data-k="1">B. Repetition</button><button class="opt" data-k="2">C. Alignment</button><button class="opt" data-k="3">D. Proximity]</button>
@@ -2490,7 +2503,7 @@ data-type="truefalse" data-correct="0" data-wrong="">
 <p class="stem">Mark true (O) or false (X): The bounce rate is the proportion of visits that ended after viewing only the first page. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book defines the bounce rate exactly that way: the proportion of visits that ended after viewing only the first page. Source: Explanation Book, Lesson 4-3, Part B (the web analytics indicators table).</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="4-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q4.3-034</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each description to the indicator: (a) the number of page views; (b) the proportion who left after only the first page; (c) the proportion who achieved a target. [</p><button class="opt" data-k="0">A. PV</button><button class="opt" data-k="1">B. Bounce rate</button><button class="opt" data-k="2">C. Conversion rate]</button>
@@ -2550,7 +2563,7 @@ data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;This reverses
 <p class="stem">Which pair correctly matches method and type?</p><button class="opt" data-k="0">A. Web analytics: qualitative; interviews: quantitative</button><button class="opt" data-k="1">B. Web analytics: quantitative; interviews: qualitative</button><button class="opt" data-k="2">C. Both quantitative</button><button class="opt" data-k="3">D. Both qualitative</button>
 <div class="ans"><b>Answer:</b> Web analytics: quantitative; interviews: qualitative<div class="why"><b>Why</b><p>The book&#x27;s table places web analytics under quantitative evaluation and interviews under qualitative evaluation. Source: Explanation Book, Lesson 4-3, Part A (qualitative and quantitative evaluation).</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="4-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q4.3-060</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Why must bounce rate be read with the tool&#x27;s definition?</p><button class="opt" data-k="0">A. It has no meaning</button><button class="opt" data-k="1">B. It is always zero</button><button class="opt" data-k="2">C. It is always the same</button><button class="opt" data-k="3">D. Different tools may calculate it differently</button>
@@ -2724,13 +2737,13 @@ data-type="truefalse" data-correct="1" data-wrong="">
 <p class="stem">Mark true (O) or false (X): The PDCA cycle is used only for websites. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book says PDCA is used widely in business improvement and quality management, not only for websites. Source: Explanation Book, Lesson 4-4, Part A (the PDCA cycle and the improvement process).</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="4-4"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q4.4-034</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each PDCA step to its website example: (a) set the goal to reduce bounce rate by 10%; (b) change the design of the homepage; (c) measure the bounce rate after the change; (d) consider revising headings or image placement. [</p><button class="opt" data-k="0">A. Plan</button><button class="opt" data-k="1">B. Do</button><button class="opt" data-k="2">C. Check</button><button class="opt" data-k="3">D. Act]</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="4-4"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q4.4-035</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span>[5 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each step of design thinking to its description: (a) understand the user&#x27;s challenges and needs; (b) clarify the problem to be solved; (c) generate many ideas; (d) quickly create a model of an idea; (e) have users try it. [</p><button class="opt" data-k="0">A. Prototype</button><button class="opt" data-k="1">B. Test</button><button class="opt" data-k="2">C. Empathize</button><button class="opt" data-k="3">D. Define E Ideate]</button>
@@ -2835,18 +2848,16 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Design thinki
 <section id="view-essays" class="view hidden">
 <div class="ehead"><p class="count" id="ecount"></p><button class="tab2" id="eall">Show all lessons</button></div>
 <div class="egrid">
-<div class="ecard" data-les="4-1">
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-010</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why an organization might use a website, TV, and SNS together rather than only one, to promote a new service. [6] Refer to: reach, depth, and spreading by word of mouth.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-011</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name two strengths of websites. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="4-1">
 <div class="emeta"><b>Q4.1-012</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
@@ -2859,96 +2870,82 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Design thinki
 <div class="eq">A website cannot be viewed without an (a) connection, and information does not reach users unless they actively (b) it. In practice, (c) media are often combined. Fill in (a)-(c). Extra coverage</div>
 <div class="ea"><b>Model answer</b><p>(a) Internet (b) access (c) multiple</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-035</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Give THREE strengths of a website. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-036</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Give THREE constraints of a website. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-037</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">What is the difference between a one-way and a two-way medium? Give one example of each. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-038</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Which medium would you choose to reach the most people at once, and which to let them respond to you?</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-039</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Why is it useful to combine media? Give an example. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-040</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Compare a website with a newspaper as media for announcing a school event. [6] Refer to: the type of information, updating, and access.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-041</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school wants to announce an event on a budget that rules out TV. Choose a media mix and justify it. Name one audience the mix might still miss.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-042</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A company wants to inform many people about a new product and also provide detailed specifications. [6] (a) Name a medium for reaching many people at once and give the reason. [2] (b) Name a medium for detailed information and give the reason. [2] (c) Describe how the two can be combined.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-051</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Complete: A website cannot be viewed without an ______ connection, and information does not reach users unless they actively ______ it.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-052</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A hospital wants to inform patients about new opening hours and let them ask questions. Name one medium for reaching many people quickly and one that allows two-way interaction, with a reason for each.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-053</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Which medium do you trust most for important news, and why? Give one reason related to a characteristic of that medium. Challenge</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-060</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A museum opens a new exhibition. Recommend a media plan with TV, a website and SNS, giving the role of each and one limitation of the website.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-1">
 <div class="emeta"><b>Q4.1-061</b><span>Lesson 4-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Compare radio and newspaper for a rural audience, covering information type, interaction and Internet need. Textbook-style practice</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="4-2">
 <div class="emeta"><b>Q4.2-002</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">A persona is a typical user image of those who will use the website, set up as a concrete person. (True / False)</div>
 <div class="ea"><b>Model answer</b><p>True</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-010</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why a designer creates a persona and a wireframe before choosing colors and fonts. [6] Refer to: the user&#x27;s needs and reaching agreement with stakeholders.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="4-2">
 <div class="emeta"><b>Q4.2-011</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
@@ -2979,102 +2976,87 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Design thinki
 <div class="eq">Create a (a), a typical user image set up as a concrete person. Next create a (b), a blueprint for placement and priority of information. To improve clarity, keep the (c) in mind: contrast, repetition, alignment, proximity. Fill in (a)-(c).</div>
 <div class="ea"><b>Model answer</b><p>(a) persona (b) wireframe (c) four principles of design (CRAP)</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-037</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the four principles of design (CRAP). [4]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-038</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Define persona and give an example of its details. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-039</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Why do designers decide where information goes (wireframe) before choosing colors and fonts? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-040</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Which principle groups related items together, and which makes the most important item stand out? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-041</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Give TWO techniques for contrast on a web page. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-042</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain how setting up a persona helps a designer. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-043</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain how a persona and a wireframe are used to plan a website before designing its appearance. [6] Refer to: user needs, placement and priority of information.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-044</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A shop page has the price far from the product image, headings in different fonts on each page, and a small purchase button the same color as the text. Name the principle broken in each case and suggest a fix.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-045</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A designer plans a web page for office workers who compare products on a smartphone during their commute. [6] (a) Name the tool that describes this typical user. [1] (b) Name the tool that fixes where information goes before color is chosen. [1] (c) Name two of the four design principles and one technique for each.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-053</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Complete: A ______ clarifies who the typical users are; a ______ decides placement and priority of information; the ______ principles improve clarity.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-054</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school wants to redesign a cluttered results page so parents can find their child&#x27;s grades quickly. Name the persona you would define, one wireframe decision, one CRAP principle, and say what each improves.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-055</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">On a website you find confusing, which CRAP principle seems most broken, and why? [2] Challenge</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-062</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school site is hard to use on phones for students who need quick timetable information. Explain how a persona, a wireframe and Contrast improve it.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-2">
 <div class="emeta"><b>Q4.2-063</b><span>Lesson 4-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain usability and accessibility, and show how ignoring accessibility excludes users. Link your answer to UCD. Textbook-style practice</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="4-3">
 <div class="emeta"><b>Q4.3-006</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">Heuristic evaluation is a method in which experts identify UI problems based on rules of thumb. (True / False)</div>
 <div class="ea"><b>Model answer</b><p>True</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-010</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why a website team should use both qualitative and quantitative evaluation rather than only one. [6] Refer to: what numbers show and what users&#x27; voices show.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="4-3">
 <div class="emeta"><b>Q4.3-011</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
@@ -3123,114 +3105,96 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Design thinki
 <div class="eq">Choose the best match. Interview users to hear their impressions and improvement requests [A Qualitative, B Quantitative] Extra coverage</div>
 <div class="ea"><b>Model answer</b><p>A Qualitative</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-035</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Classify each method: (a) usability testing; (b) web analytics; (c) interviews; (d) heuristic evaluation. [A Qualitative B Quantitative]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-036</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Give the abbreviation for the indicator that shows the number of times a page has been viewed, and the term for the method in which experts identify UI problems using rules of thumb.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-037</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name THREE quantitative indicators and state what each shows. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-038</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name THREE qualitative evaluation methods. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-039</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school&#x27;s new website gets many visits, but most people leave after the first page. Name one quantitative indicator that reveals this, and one qualitative method to find the cause.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-040</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Why do numbers alone not tell a team how to improve a site? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-041</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why a website team should use both qualitative and quantitative evaluation rather than only one. [6] Refer to: what numbers show and what users&#x27; voices show.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-042</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">An online bookstore has a high PV but a very low conversion rate. Explain what this suggests and which method would show why.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-043</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school website has a high bounce rate. [6] (a) State what the bounce rate shows. [2] (b) Name one qualitative method to find the cause. [2] (c) Suggest one change to test.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-051</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Mark true (O) or false (X): Heuristic evaluation is conducted by experts based on rules of thumb. (True / False)</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-052</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the three major evaluation perspectives of heuristic evaluation. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-053</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Complete: CVR is the proportion of visits that achieved a ______ action, such as a purchase or registration.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-054</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">If you could see only one metric, PV, bounce rate or CVR, which would you choose and why? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-055</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A page has a high bounce rate. Design a short qualitative test to find the cause and say what you would change first.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-056</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain how heuristic evaluation and usability testing help find the causes of problems that web analytics numbers reveal. Challenge</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-063</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">An online store has many visitors but few purchases. Design an evaluation with two quantitative and two qualitative methods and explain what each shows.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-3">
 <div class="emeta"><b>Q4.3-064</b><span>Lesson 4-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why a quantitative number alone cannot explain visitor behavior, and how combining methods improves the evaluation. Use bounce rate as an example. Textbook-style practice</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-013</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why a website team improves in repeated PDCA cycles instead of trying to build a perfect site in one go. [6] Refer to: measuring results and acting on them.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="4-4">
 <div class="emeta"><b>Q4.4-014</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
@@ -3261,90 +3225,76 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Design thinki
 <div class="eq">The (a) cycle repeats four steps: (b) sets goals; (c) executes the plan; (d) measures results; (e) considers improvement measures. Also (f), two patterns compared with data, is useful. Fill in (a)-(f). Extra coverage</div>
 <div class="ea"><b>Model answer</b><p>(a) PDCA (b) Plan (c) Do (d) Check (e) Act (f) A/B testing</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-036</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the four steps of the PDCA cycle. [4]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-037</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the five steps of design thinking in order. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-038</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain how A/B testing decides between two options. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-039</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Which PDCA step tells you whether your change actually worked, and how? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-040</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Why is website improvement repeated in cycles rather than done once? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-041</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain how the PDCA cycle can be used to reduce the bounce rate of a homepage. [6] Refer to: each of the four steps.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-042</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Describe the five steps of design thinking for improving a website&#x27;s sign-up page and say why the process can go back and forth.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-043</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A team compares two versions of a purchase button. [6] (a) Name the method. [1] (b) Explain how it works. [3] (c) State which PDCA step the comparison of results belongs to.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-055</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Complete: The first stage of design thinking is ______, and in the ______ stage the problem to be solved is clarified.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-056</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Why should only one element be changed in an A/B test? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-057</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">On an event sign-up page you A/B test one element. Choose the element, predict the winner and name the number that would show you were right or wrong.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-058</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why website improvement is a repeated cycle and how PDCA and A/B testing contribute. [6] Challenge</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-065</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A registration form has a 40% completion rate and the goal is 50%. Apply one full PDCA cycle. [6]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="4-4">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="4-4">
 <div class="emeta"><b>Q4.4-066</b><span>Lesson 4-4</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Design an A/B test for a low click rate on a purchase button: state the versions, the metric, how visits are split, and when to decide. PA R T 1 Information Technology and Society</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 </div>
 </section>
 <section id="view-cards" class="view hidden"><div class="grid">
@@ -3462,7 +3412,7 @@ function applyScope(){
   $$('#view-explain .bi').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
   $$('#view-explain .lesson').forEach(e=>{e.style.display=(!L||e.dataset.lesson===L)?'':'none';});
   $$('#view-cards .card').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
-  $$('#view-essays .ecard').forEach(e=>{const l=(e.dataset.les||'').replace('4-','');e.style.display=(!L||!l||l===L||l==='all')?'':'none';});
+  $$('#view-essays .ecard').forEach(e=>{const l=(e.dataset.les||'').replace('4-','');e.style.display=(!L||!l||l===L)?'':'none';});
   essayCount();
   const bar=$('#lesbar'); if(bar){bar.classList.toggle('hidden',!L);$('#lesname').textContent=L?('Lesson 4-'+L):'';}
   $$('.tab2').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view?'true':'false'));
@@ -3473,6 +3423,8 @@ function applyScope(){
   if(lh){lh.classList.toggle('hidden',!L);
     if(L&&LESMETA[L]){$('#lesh-title').textContent='Lesson 4-'+L+' · '+LESMETA[L].title;
       $('#lesh-chips').innerHTML=LESMETA[L].chips.map(c=>'<span class="chip">'+c+'</span>').join('');}}
+  const dt=$('#dthis'); if(dt){dt.classList.toggle('hidden',!L);
+    $$('#dthis .dlink').forEach(b=>{ if(L){b.dataset.l=L;} else {delete b.dataset.l;} });}
   if(typeof filterQs==='function') filterQs();
 }
 function show(v,L){
@@ -3481,6 +3433,7 @@ function show(v,L){
   $('#view-'+v).classList.remove('hidden');
   $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v?'true':'false'));
   applyScope();
+  window.scrollTo(0,0);
 }
 $$('.tab').forEach(t=>t.onclick=()=>show(t.dataset.v));
 $$('.tab2').forEach(t=>{if(t.dataset.v)t.onclick=()=>show(t.dataset.v)});
@@ -3493,15 +3446,24 @@ const _dc=$('#dclose'); if(_dc)_dc.onclick=()=>drw(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')drw(false)});
 $$('#drawer .dlink').forEach(b=>b.onclick=()=>{ if(b.classList.contains('go')) show(b.dataset.v, b.dataset.l||undefined); drw(false); });
 $$('.ecard').forEach(c=>{ const b=$('.erev',c);
-  const t=()=>{c.classList.toggle('open'); if(b)b.textContent=c.classList.contains('open')?'Hide the answer':'Tap to reveal the answer';};
-  c.onclick=()=>t(); if(b) b.onclick=e=>{e.stopPropagation(); t();};
+  if(!b) return;
+  const t=()=>{c.classList.toggle('open'); b.textContent=c.classList.contains('open')?'Hide the answer':'Tap to reveal the answer';};
+  c.onclick=()=>t(); b.onclick=e=>{e.stopPropagation(); t();};
 });
+$$('.lfig img,.fig img').forEach(img=>img.addEventListener('click',()=>{
+  const d=document.createElement('div'); d.className='lightbox';
+  const i2=document.createElement('img'); i2.src=img.getAttribute('src'); i2.alt=img.getAttribute('alt')||'';
+  d.appendChild(i2); document.body.appendChild(d);
+  d.addEventListener('click',()=>d.remove());
+}));
 const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ LES=null; show('essays'); };
 $$('.go').forEach(b=>b.onclick=()=>show(b.dataset.v,b.dataset.les));
 show('home');
 $$('.opt').forEach(b=>b.onclick=()=>{
   const q=b.closest('.q'); if(q.dataset.done)return; q.dataset.done='1'; q.classList.add('done');
-  const ok=+q.dataset.correct; $$('.opt',q).forEach((o,k)=>{
+  const ok=+q.dataset.correct;
+  if(ok<0){ b.classList.add('chosen'); return; }
+  $$('.opt',q).forEach((o,k)=>{
     if(k===ok)o.classList.add('right'); else if(o===b)o.classList.add('wrong');});
   const wn=$('.wn',q);
   if(wn&&b.dataset.k!==String(ok)){

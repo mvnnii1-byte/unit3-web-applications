@@ -16,8 +16,8 @@
   .bi.no-ar .en{border-right:0!important}
   .bi .fig{max-width:100%}
   .lesson{flex-direction:column;align-items:flex-start;gap:10px}
-  .lesson .lfig{width:100%;flex:0 0 auto;max-height:170px}
-  .lesson .lfig img{max-height:170px;object-fit:cover}
+  .lesson .lfig{width:100%;flex:0 0 auto}
+  .lesson .lfig img{width:100%;height:auto}
   .filters{flex-direction:column;align-items:stretch}
   .filters select,.filters input{width:100%}
   .q .opt{font-size:14px;padding:12px}
@@ -47,7 +47,18 @@ radial-gradient(circle at 88% 100%,rgba(63,224,205,.05),transparent 40%),var(--b
 color:var(--ink);direction:ltr;font-family:"DejaVu Sans","Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.7}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;
 background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
-.top{position:sticky;top:0;z-index:30;background:rgba(20,24,27,.94);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:1000;background:rgba(20,24,27,.98);border-bottom:1px solid var(--line)}
+.top .in{flex-wrap:nowrap;height:56px;align-items:center}
+.brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px}
+@media (max-width:520px){.brand small{display:none}.brand{font-size:14px}}
+.unitnav{position:sticky;top:56px;z-index:990;display:flex;gap:5px;align-items:center;padding:6px 10px;background:#101a20;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.unitnav::-webkit-scrollbar{display:none}
+.unitnav .nlink{flex:0 0 auto;font-size:12px;line-height:1;padding:7px 10px;border:1px solid var(--line2);border-radius:999px;color:var(--ink2);text-decoration:none;white-space:nowrap;font-weight:600}
+.unitnav .nlink.on{color:#06222a;background:var(--accent);border-color:var(--accent)}
+.opt.chosen{border-color:var(--accent);background:rgba(63,224,205,.10)}
+.lightbox{position:fixed;inset:0;background:rgba(3,8,12,.94);z-index:4000;display:flex;align-items:center;justify-content:center;padding:10px;cursor:zoom-out}
+.lightbox img{max-width:100%;max-height:100%;border-radius:8px}
+.fig img,.lfig img{width:100%;height:auto;max-width:100%;display:block;cursor:zoom-in}
 .top .in{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .brand{font-weight:700;color:#fff;font-size:15px}
 .brand small{display:block;font-weight:400;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -59,10 +70,10 @@ padding:7px 16px;font-size:13px;cursor:pointer}
 .dots{border:1px solid var(--line2);background:transparent;color:var(--ink);border-radius:12px;
 width:40px;height:36px;font-size:20px;line-height:1;cursor:pointer}
 .dots:hover{border-color:var(--accent);color:var(--accent)}
-.scrim{position:fixed;inset:0;background:rgba(4,10,14,.62);opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.scrim{position:fixed;inset:0;background:rgba(4,10,14,.62);opacity:0;pointer-events:none;transition:opacity .2s;z-index:2900}
 .scrim.on{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;right:0;height:100%;width:310px;max-width:86vw;background:#0d161c;
-border-left:1px solid var(--line2);z-index:61;transform:translateX(105%);transition:transform .24s ease;
+border-left:1px solid var(--line2);z-index:3000;transform:translateX(105%);transition:transform .24s ease;
 padding:16px 16px 28px;overflow-y:auto;box-shadow:-18px 0 40px rgba(0,0,0,.45)}
 .drawer.on{transform:translateX(0)}
 body.lock{overflow:hidden}
@@ -155,7 +166,7 @@ border-radius:9px;padding:8px 11px;font:inherit;font-size:13.5px}
 @media (max-width:760px){.card{min-height:auto}.card .t{font-size:17px}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .lesson{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.lesson .lfig{width:170px;flex:0 0 170px;margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b171d}
+.lesson .lfig{width:100%;flex:0 0 auto;margin:0 0 12px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b171d}
 .lesson .lfig img{width:100%;display:block}
 .lesson .lt{display:flex;flex-direction:column;gap:6px;flex:1;min-width:220px}
 .clearhl{align-self:flex-start;background:none;border:1px solid var(--line2);color:var(--muted);font-size:11px;padding:5px 11px;border-radius:999px;cursor:pointer;font-family:inherit}
@@ -203,11 +214,13 @@ footer.credits a{color:var(--accent)}
 <div class="brand">Unit 2 - Cybersecurity and Network Protection<small>Programming &amp; AI - Term 1</small></div>
 <div class="tabs"><button id="mbtn" class="dots" aria-label="Open menu" aria-expanded="false">&#8943;</button></div>
 </div></div>
+<nav class="unitnav" aria-label="Units"><a class="nlink" href="index.html">All units</a><a class="nlink" href="unit1.html">U1</a><a class="nlink on" href="unit2.html">U2</a><a class="nlink" href="unit3.html">U3</a><a class="nlink" href="unit4.html">U4</a><a class="nlink" href="unit2-cybersecurity-and-network-protection.pdf" target="_blank" rel="noopener">PDF</a></nav>
 <div id="scrim" class="scrim"></div>
 <aside id="drawer" class="drawer" aria-label="Menu">
 <div class="dtop"><span>Menu</span><button id="dclose" class="dots" aria-label="Close menu">&#215;</button></div>
 <div class="dsec"><div class="dlab">Unit</div>
 <button class="dlink go" data-v="home">Dashboard</button>
+<a class="dlink" href="index.html">All units</a>
 <button class="dlink go" data-v="explain">Explanation</button>
 <button class="dlink go" data-v="questions">Questions</button>
 <button class="dlink go" data-v="essays">Essays</button>
@@ -215,13 +228,13 @@ footer.credits a{color:var(--accent)}
 <a class="dlink" href="unit2-cybersecurity-and-network-protection.pdf" target="_blank" rel="noopener">PDF</a>
 </div>
 <div class="dsec"><div class="dlab">Lessons</div>
-<button class="dlink go" data-v="home" data-l="1">2-1 · Security Technologies</button><button class="dlink go" data-v="home" data-l="2">2-2 · Network Security</button><button class="dlink go" data-v="home" data-l="3">2-3 · Incident Response and Risk</button>
+<button class="dlink go" data-v="explain" data-l="1">2-1 · Security Technologies</button><button class="dlink go" data-v="explain" data-l="2">2-2 · Network Security</button><button class="dlink go" data-v="explain" data-l="3">2-3 · Incident Response and Risk</button>
 </div>
-<div class="dsec"><div class="dlab">This lesson</div>
-<button class="dlink go" data-v="explain" data-l="1">Explanation</button>
-<button class="dlink go" data-v="questions" data-l="1">Questions</button>
-<button class="dlink go" data-v="essays" data-l="1">Essays</button>
-<button class="dlink go" data-v="cards" data-l="1">Flashcards</button>
+<div class="dsec hidden" id="dthis"><div class="dlab">This lesson</div>
+<button class="dlink go" data-v="explain">Explanation</button>
+<button class="dlink go" data-v="questions">Questions</button>
+<button class="dlink go" data-v="essays">Essays</button>
+<button class="dlink go" data-v="cards">Flashcards</button>
 </div>
 </aside>
 <div class="wrap">
@@ -1518,7 +1531,7 @@ footer.credits a{color:var(--accent)}
 <section id="view-questions" class="view hidden">
 <div class="filters">
 <select id="fsrc"><option value="">All sources</option><option value="Sparkles Questions Book">Sparkles Questions Book</option></select>
-<select id="fles"><option value="">All lessons</option><option value="2-all">Unit 2 - Cybersecurity and Network Protection - all lessons</option><option value="2-1">Lesson 2-1 - Security Technologies</option><option value="2-2">Lesson 2-2 - Network Security</option><option value="2-3">Lesson 2-3 - Incident Response and Risk</option><option value="3-all">Unit 3 - all lessons</option></select>
+<select id="fles"><option value="">All lessons</option><option value="2-all">Unit 2 - Cybersecurity and Network Protection - all lessons</option><option value="2-1">Lesson 2-1 - Security Technologies</option><option value="2-2">Lesson 2-2 - Network Security</option><option value="2-3">Lesson 2-3 - Incident Response and Risk</option></select>
 <select id="ftyp"><option value="">All types</option><option value="mcq">Multiple choice</option>
 <option value="truefalse">True / False</option><option value="essay">Essay</option></select>
 <input id="fq" placeholder="Search questions">
@@ -1614,151 +1627,151 @@ data-type="mcq" data-correct="0" data-wrong="{&quot;0&quot;: &quot;A password pl
 <p class="stem">Choose the one that is NOT an appropriate example of multi-factor authentication.</p><button class="opt" data-k="0">A. Password + smartphone notification</button><button class="opt" data-k="1">B. Password + secret question</button><button class="opt" data-k="2">C. Fingerprint + smart card</button><button class="opt" data-k="3">D. Password + SMS authentication Extra coverage</button>
 <div class="ans"><b>Answer:</b> B Password + secret question<div class="why"><b>Why</b><p>The book marks password plus secret question as the wrong example: both are knowledge factors, so it is not multi-factor. The book&#x27;s exam-tip list names exactly this combination.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-024</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which cryptographic method does HTTPS use to let the browser and server share a common key safely?</p><button class="opt" data-k="0">A. Common-key cryptography</button><button class="opt" data-k="1">B. Public-key cryptography</button><button class="opt" data-k="2">C. A digital signature</button><button class="opt" data-k="3">D. Multi-factor authentication</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-025</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">After the common key is shared, which method does HTTPS use to exchange data?</p><button class="opt" data-k="0">A. Common-key cryptography</button><button class="opt" data-k="1">B. Public-key cryptography</button><button class="opt" data-k="2">C. Digital certificate</button><button class="opt" data-k="3">D. Two-step passwords</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-026</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Why is common-key cryptography used for the data itself in HTTPS?</p><button class="opt" data-k="0">A. It needs no key</button><button class="opt" data-k="1">B. It verifies the server certificate</button><button class="opt" data-k="2">C. It exchanges large amounts of data quickly</button><button class="opt" data-k="3">D. It replaces the certificate authority</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-027</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which technology verifies that the communication partner is authentic?</p><button class="opt" data-k="0">A. Encryption</button><button class="opt" data-k="1">B. Digital signature</button><button class="opt" data-k="2">C. Multi-factor authentication</button><button class="opt" data-k="3">D. Digital certificate</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-028</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which technology detects data tampering and prevents the sender from denying having sent the data?</p><button class="opt" data-k="0">A. Digital signature</button><button class="opt" data-k="1">B. Encryption</button><button class="opt" data-k="2">C. Digital certificate</button><button class="opt" data-k="3">D. One-time password</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-030</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which login combination is multi-factor authentication?</p><button class="opt" data-k="0">A. A password and a second password</button><button class="opt" data-k="1">B. A password and a one-time code sent to a smartphone</button><button class="opt" data-k="2">C. A password and a PIN</button><button class="opt" data-k="3">D. Two security questions</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-031</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which threat is HTTPS NOT designed to protect against by itself?</p><button class="opt" data-k="0">A. Eavesdropping</button><button class="opt" data-k="1">B. Tampering</button><button class="opt" data-k="2">C. Impersonation</button><button class="opt" data-k="3">D. Private data being read from an unprotected storage system</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-032</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">In HTTPS, who creates the common key used for communication?</p><button class="opt" data-k="0">A. The browser</button><button class="opt" data-k="1">B. The certificate authority</button><button class="opt" data-k="2">C. The server administrator</button><button class="opt" data-k="3">D. The user typing a password</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-035</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which statement about the padlock in the browser address bar is the most careful?</p><button class="opt" data-k="0">A. It proves the shop is honest</button><button class="opt" data-k="1">B. It means no data is ever sent</button><button class="opt" data-k="2">C. It proves the products are good quality</button><button class="opt" data-k="3">D. It indicates the connection is protected, not that the business is trustworthy</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-036</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): HTTPS exchanges all data using public-key cryptography. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-037</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Setting two passwords is an example of multi-factor authentication. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-038</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each need to the most appropriate security technology: (a) prevent communication content from being read by third parties; (b) verify that data has not been altered; (c) verify that the partner is authentic. [</p><button class="opt" data-k="0">A. Encryption</button><button class="opt" data-k="1">B. Digital signature</button><button class="opt" data-k="2">C. Digital certificate]</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-039</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each service to the authentication used: (a) online banking; (b) company laptop login; (c) online shopping. [</p><button class="opt" data-k="0">A. Smart card + fingerprint</button><button class="opt" data-k="1">B. Password + one-time code from 3-D Secure</button><button class="opt" data-k="2">C. Password + one-time password]</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-050</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which statement about non-repudiation is correct?</p><button class="opt" data-k="0">A. The sender cannot deny having sent the data</button><button class="opt" data-k="1">B. The receiver cannot read the data</button><button class="opt" data-k="2">C. The website cannot be accessed</button><button class="opt" data-k="3">D. The password cannot be changed</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-051</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which technology is mainly used to prevent unauthorized logins?</p><button class="opt" data-k="0">A. Digital signature</button><button class="opt" data-k="1">B. Digital certificate</button><button class="opt" data-k="2">C. Multi-factor authentication</button><button class="opt" data-k="3">D. Common-key cryptography</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-052</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Why are several security technologies combined?</p><button class="opt" data-k="0">A. To make the system colorful</button><button class="opt" data-k="1">B. To address different threats at the same time</button><button class="opt" data-k="2">C. To remove the need for authentication</button><button class="opt" data-k="3">D. To shorten passwords</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-053</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which threat can encryption help to prevent?</p><button class="opt" data-k="0">A. Eavesdropping</button><button class="opt" data-k="1">B. Hardware failure</button><button class="opt" data-k="2">C. Forgetting a password</button><button class="opt" data-k="3">D. Unauthorized login only</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-054</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which is NOT an appropriate description of security technologies?</p><button class="opt" data-k="0">A. Encryption prevents communication content from being read by third parties</button><button class="opt" data-k="1">B. Digital signatures improve communication speed</button><button class="opt" data-k="2">C. Digital certificates verify that the partner is authentic</button><button class="opt" data-k="3">D. Combining technologies addresses various threats</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-055</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">For which pair are the factors knowledge and biometric?</p><button class="opt" data-k="0">A. Password and one-time password</button><button class="opt" data-k="1">B. Password and fingerprint</button><button class="opt" data-k="2">C. Face recognition and smart card</button><button class="opt" data-k="3">D. Password and SMS</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-056</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Face recognition plus a smart card combine which factors?</p><button class="opt" data-k="0">A. Knowledge and possession</button><button class="opt" data-k="1">B. Knowledge and biometric</button><button class="opt" data-k="2">C. Biometric and possession</button><button class="opt" data-k="3">D. Two knowledge factors</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-057</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What does the browser do with the digital certificate when shopping online?</p><button class="opt" data-k="0">A. It confirms the destination is the genuine shopping site</button><button class="opt" data-k="1">B. It creates a new password</button><button class="opt" data-k="2">C. It sends a fingerprint</button><button class="opt" data-k="3">D. It removes encryption</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-059</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): HTTPS is HTTP over a secure TLS connection. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-060</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): With HTTPS the browser does not verify the certificate. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-067</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Why does HTTPS not use public-key cryptography for all the data?</p><button class="opt" data-k="0">A. It cannot encrypt anything</button><button class="opt" data-k="1">B. It is slow for large amounts of data, so it is used only to share the common key safely</button><button class="opt" data-k="2">C. It is less secure than common-key</button><button class="opt" data-k="3">D. It needs no keys</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-070</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">An order is received with a digital signature, but verification fails. What is the most reasonable conclusion?</p><button class="opt" data-k="0">A. The data is surely correct</button><button class="opt" data-k="1">B. The data may have been altered or the sender may not be genuine</button><button class="opt" data-k="2">C. The server is down</button><button class="opt" data-k="3">D. The certificate is expired and nothing else</button>
@@ -1836,163 +1849,163 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Network entry
 <p class="stem">Choose the best match. Separating public-facing servers from the internal network using a DMZ [</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints]</button>
 <div class="ans"><b>Answer:</b> C Server placement<div class="why"><b>Why</b><p>Separating public-facing servers from the internal network with a DMZ is the book&#x27;s Layer 3, server placement.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-021</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which system allows or denies communication at the entry/exit point of a network based on rules set in advance?</p><button class="opt" data-k="0">A. VPN</button><button class="opt" data-k="1">B. DMZ</button><button class="opt" data-k="2">C. Antivirus software</button><button class="opt" data-k="3">D. Firewall</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-022</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What does a VPN create over the Internet?</p><button class="opt" data-k="0">A. A copy of the internal database</button><button class="opt" data-k="1">B. An encrypted virtual private line (tunnel)</button><button class="opt" data-k="2">C. A zone for public servers</button><button class="opt" data-k="3">D. A list of allowed websites</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-023</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Why is a public web server placed in a DMZ?</p><button class="opt" data-k="0">A. So that an attack on it cannot reach the internal network</button><button class="opt" data-k="1">B. So that no firewall is needed</button><button class="opt" data-k="2">C. So that everyone can edit the database</button><button class="opt" data-k="3">D. So that it needs no updates</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-024</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which is NOT an appropriate use of a VPN?</p><button class="opt" data-k="0">A. Connecting safely from home to the organization network</button><button class="opt" data-k="1">B. Connecting offices in different locations safely</button><button class="opt" data-k="2">C. Automatically deleting files infected with viruses</button><button class="opt" data-k="3">D. Reducing eavesdropping on public Wi-Fi</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-025</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which concept layers multiple security measures so that if one is breached the next still protects the system?</p><button class="opt" data-k="0">A. Zero trust</button><button class="opt" data-k="1">B. Perimeter</button><button class="opt" data-k="2">C. Common-key cryptography</button><button class="opt" data-k="3">D. Defense in depth</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-027</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Installing antivirus software and keeping the OS updated belongs to which layer of defense in depth?</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Endpoints</button><button class="opt" data-k="3">D. Server placement</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-028</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Why has protecting only the perimeter become insufficient?</p><button class="opt" data-k="0">A. Cloud services and remote work have blurred the boundary between inside and outside</button><button class="opt" data-k="1">B. Firewalls no longer exist</button><button class="opt" data-k="2">C. VPNs have been banned</button><button class="opt" data-k="3">D. All servers are now public</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-030</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which design best matches zero trust?</p><button class="opt" data-k="0">A. Anyone inside the office network is trusted</button><button class="opt" data-k="1">B. Identity verification and permission checks are performed every time, even from inside</button><button class="opt" data-k="2">C. Only passwords are checked once a year</button><button class="opt" data-k="3">D. Public servers are placed inside the internal network</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-031</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Blocking unauthorized communication with a firewall is which layer of defense in depth?</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Server placement</button><button class="opt" data-k="3">D. Endpoints</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-032</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which statement about a firewall is correct?</p><button class="opt" data-k="0">A. It encrypts files on every endpoint</button><button class="opt" data-k="1">B. It exposes all servers to the outside</button><button class="opt" data-k="2">C. It allows access to the web server but can deny direct external access to the database server</button><button class="opt" data-k="3">D. It replaces the VPN</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-033</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A DMZ is a system that exposes all servers to the outside. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-035</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each description to the term: (a) creates an encrypted virtual private line over the Internet; (b) an area where servers exposed to the outside are placed separately from the internal network; (c) allows or denies communication based on rules set in advance. [</p><button class="opt" data-k="0">A. Firewall</button><button class="opt" data-k="1">B. VPN</button><button class="opt" data-k="2">C. DMZ]</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-036</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each measure to its layer: (a) blocking unauthorized communication with a firewall; (b) encrypting communication with a VPN; (c) installing antivirus software; (d) separating public servers with a DMZ. [</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Server placement</button><button class="opt" data-k="3">D. Endpoints]</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-046</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What is the main idea of strong network security?</p><button class="opt" data-k="0">A. A single barrier</button><button class="opt" data-k="1">B. Antivirus only</button><button class="opt" data-k="2">C. Removing all access</button><button class="opt" data-k="3">D. Layering several security measures</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-047</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Where is a firewall installed?</p><button class="opt" data-k="0">A. At the entry/exit point of a network</button><button class="opt" data-k="1">B. Only on the database server</button><button class="opt" data-k="2">C. Inside a printer</button><button class="opt" data-k="3">D. Only on mobile phones</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-048</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What is the most appropriate reason for providing a DMZ?</p><button class="opt" data-k="0">A. To improve the speed of the network</button><button class="opt" data-k="1">B. To expose all servers to the outside</button><button class="opt" data-k="2">C. To prevent damage to the internal network even if a public-facing server is attacked</button><button class="opt" data-k="3">D. To detect and remove viruses automatically</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-049</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which best describes zero trust?</p><button class="opt" data-k="0">A. Access from within the organization is safe so verification is unnecessary</button><button class="opt" data-k="1">B. A firewall alone is sufficient</button><button class="opt" data-k="2">C. No communication is trusted and every access is verified</button><button class="opt" data-k="3">D. Only access from outside needs monitoring</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-050</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which is an endpoint security measure?</p><button class="opt" data-k="0">A. Installing antivirus software and keeping the OS updated</button><button class="opt" data-k="1">B. Creating a DMZ</button><button class="opt" data-k="2">C. Encrypting a VPN tunnel</button><button class="opt" data-k="3">D. Blocking traffic with a firewall</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-051</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What is the &quot;perimeter&quot; in the lesson?</p><button class="opt" data-k="0">A. A VPN tunnel</button><button class="opt" data-k="1">B. The old boundary based on the idea that inside is safe and outside is dangerous</button><button class="opt" data-k="2">C. A public web server</button><button class="opt" data-k="3">D. An endpoint</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-052</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">How do defense in depth and zero trust work together?</p><button class="opt" data-k="0">A. They allow all internal communication</button><button class="opt" data-k="1">B. They rely on one barrier</button><button class="opt" data-k="2">C. They remove endpoint protection</button><button class="opt" data-k="3">D. They protect through layered defenses and verification of every access</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-053</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Defense in depth relies on using only one security measure. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-054</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A VPN is used only to connect devices within the same building. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-055</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A VPN helps protect data on public Wi-Fi. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-061</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Employees work from cafes on public Wi-Fi. Which measure protects the communication path?</p><button class="opt" data-k="0">A. A DMZ</button><button class="opt" data-k="1">B. An antivirus only</button><button class="opt" data-k="2">C. A larger firewall rule list</button><button class="opt" data-k="3">D. A VPN, which creates an encrypted virtual private line</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-063</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which assignment of measures to defense-in-depth layers is correct?</p><button class="opt" data-k="0">A. Entry: VPN; path: DMZ; server placement: antivirus; endpoints: firewall</button><button class="opt" data-k="1">B. Entry: DMZ; path: firewall; server placement: VPN; endpoints: updates</button><button class="opt" data-k="2">C. Entry: antivirus; path: updates; server placement: firewall; endpoints: VPN</button><button class="opt" data-k="3">D. Entry: firewall; path: VPN; server placement: DMZ; endpoints: antivirus and OS updates</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-064</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">After the move to cloud services and remote work, why is perimeter-only security not enough?</p><button class="opt" data-k="0">A. Firewalls no longer exist</button><button class="opt" data-k="1">B. The boundary between inside and outside has become blurred</button><button class="opt" data-k="2">C. Employees stopped using passwords</button><button class="opt" data-k="3">D. The Internet is slower</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-065</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">An office user is on the internal network and is trusted automatically. Which approach does this contradict?</p><button class="opt" data-k="0">A. Zero trust, which verifies identity and permission every time, even from inside</button><button class="opt" data-k="1">B. Defense in depth</button><button class="opt" data-k="2">C. A DMZ</button><button class="opt" data-k="3">D. Encryption</button>
@@ -2058,169 +2071,169 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Data encrypte
 <p class="stem">Choose the one that is NOT an appropriate example of a security incident.</p><button class="opt" data-k="0">A. Data encrypted by ransomware</button><button class="opt" data-k="1">B. Customer information leaked through unauthorized access</button><button class="opt" data-k="2">C. A software update performed to add new features</button><button class="opt" data-k="3">D. A web service unavailable due to an attack</button>
 <div class="ans"><b>Answer:</b> C A software update performed to add new features<div class="why"><b>Why</b><p>The book&#x27;s exam-mistake list names a software update that adds features: no damage occurred, so it is not a security incident.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-018</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Establishing response procedures in advance, in preparation for incidents, is which stage?</p><button class="opt" data-k="0">A. Preparation</button><button class="opt" data-k="1">B. Detection</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Recovery</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-019</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Disconnecting a malware-infected computer from the network belongs to which stage?</p><button class="opt" data-k="0">A. Preparation</button><button class="opt" data-k="1">B. Eradication</button><button class="opt" data-k="2">C. Containment</button><button class="opt" data-k="3">D. Recovery</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-020</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Removing the malware and correcting the weakness that allowed it is which stage?</p><button class="opt" data-k="0">A. Containment</button><button class="opt" data-k="1">B. Eradication</button><button class="opt" data-k="2">C. Detection</button><button class="opt" data-k="3">D. Preparation</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-021</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Restoring a clean system from backup is which stage?</p><button class="opt" data-k="0">A. Containment</button><button class="opt" data-k="1">B. Detection</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Recovery</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-022</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which is the final stage of incident response?</p><button class="opt" data-k="0">A. Prevention of recurrence</button><button class="opt" data-k="1">B. Recovery</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Containment</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-024</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which two factors determine the size of a risk?</p><button class="opt" data-k="0">A. Cost and speed</button><button class="opt" data-k="1">B. Impact and likelihood</button><button class="opt" data-k="2">C. Impact only</button><button class="opt" data-k="3">D. Likelihood only</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-025</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Threat P has impact 3 and likelihood 5; Threat Q has impact 4 and likelihood 3. Using risk size = impact x likelihood, which should be addressed first?</p><button class="opt" data-k="0">A. Q, with a size of 12</button><button class="opt" data-k="1">B. Both, since the sizes are equal</button><button class="opt" data-k="2">C. Q, because impact alone decides</button><button class="opt" data-k="3">D. P, with a size of 15</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-026</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which is NOT an example of a security incident?</p><button class="opt" data-k="0">A. Data encrypted by a ransomware infection</button><button class="opt" data-k="1">B. Customer information leaked through unauthorized access</button><button class="opt" data-k="2">C. A software update that adds new features</button><button class="opt" data-k="3">D. A web service made unavailable by an attack on the server</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-027</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which statement best describes risk assessment?</p><button class="opt" data-k="0">A. Risks with both high impact and high likelihood should be addressed first</button><button class="opt" data-k="1">B. Only risks with large impact need attention</button><button class="opt" data-k="2">C. All risks must be addressed at the same time</button><button class="opt" data-k="3">D. Only risks with high likelihood need attention</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-028</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which is the correct order of the first four stages of incident response?</p><button class="opt" data-k="0">A. Detection, eradication, containment, recovery</button><button class="opt" data-k="1">B. Preparation, detection, containment, eradication</button><button class="opt" data-k="2">C. Containment, preparation, detection, eradication</button><button class="opt" data-k="3">D. Preparation, containment, detection, recovery</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-029</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Why must containment be done before eradication?</p><button class="opt" data-k="0">A. To prevent the spread of damage before removing the cause</button><button class="opt" data-k="1">B. Because eradication needs no preparation</button><button class="opt" data-k="2">C. Because containment restores the system</button><button class="opt" data-k="3">D. Because eradication is the last stage</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-030</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): The size of a risk can be determined by impact alone. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-031</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A security incident is a situation in which actual damage occurs due to an information security problem. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-032</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Match each action to its stage: (a) establishing response procedures in advance; (b) disconnecting a malware-infected computer from the network; (c) removing the malware infection; (d) analyzing the cause and taking measures so it does not recur. [</p><button class="opt" data-k="0">A. Preparation</button><button class="opt" data-k="1">B. Containment</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Prevention of recurrence]</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-042</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which is an example of a security incident?</p><button class="opt" data-k="0">A. Changing a password</button><button class="opt" data-k="1">B. Updating software</button><button class="opt" data-k="2">C. Backing up files</button><button class="opt" data-k="3">D. A leak of personal data</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-043</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What does the Detection stage do?</p><button class="opt" data-k="0">A. Removes the cause</button><button class="opt" data-k="1">B. Discovers and confirms the incident</button><button class="opt" data-k="2">C. Returns the system to normal</button><button class="opt" data-k="3">D. Prepares procedures in advance</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-044</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What does the Containment stage aim to do?</p><button class="opt" data-k="0">A. Limit the scope of impact and prevent damage from spreading</button><button class="opt" data-k="1">B. Remove the malware</button><button class="opt" data-k="2">C. Restore the backup</button><button class="opt" data-k="3">D. Increase the likelihood of repetition</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-045</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What does the Recovery stage aim to do?</p><button class="opt" data-k="0">A. Prevent all future incidents</button><button class="opt" data-k="1">B. Prepare response procedures</button><button class="opt" data-k="2">C. Return systems and services to a safe, normal operating state</button><button class="opt" data-k="3">D. Remove the cause</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-046</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What is the impact of a risk?</p><button class="opt" data-k="0">A. How probable it is</button><button class="opt" data-k="1">B. The amount of damage if the risk actually occurs</button><button class="opt" data-k="2">C. The number of staff</button><button class="opt" data-k="3">D. The cost of backups</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-047</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What is the likelihood of a risk?</p><button class="opt" data-k="0">A. The amount of damage</button><button class="opt" data-k="1">B. The speed of recovery</button><button class="opt" data-k="2">C. The number of incidents</button><button class="opt" data-k="3">D. The probability that the risk will actually occur</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-048</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">What is a service outage?</p><button class="opt" data-k="0">A. A service becoming unavailable, for example because of an attack on the server</button><button class="opt" data-k="1">B. A password change</button><button class="opt" data-k="2">C. A software update</button><button class="opt" data-k="3">D. A backup</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-049</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): The first stage of incident response is Recovery. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-050</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Eradication should come before Containment to prevent damage from spreading. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-051</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): The prevention of recurrence stage aims to increase the likelihood of the incident happening again. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="truefalse" data-correct="0" data-wrong="">
+data-type="truefalse" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-052</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Eradication means removing the cause of the problem and fixing the exploited vulnerability. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-059</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Risk P: impact 3, likelihood 2. Risk Q: impact 2, likelihood 2. Risk R: impact 1, likelihood 3. Which is the correct priority order?</p><button class="opt" data-k="0">A. Q, R, P</button><button class="opt" data-k="1">B. R, Q, P</button><button class="opt" data-k="2">C. P, R, Q</button><button class="opt" data-k="3">D. P (6), then Q (4), then R (3)</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-061</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">In a real response the team finds a second infected device during eradication. What is the correct action?</p><button class="opt" data-k="0">A. Ignore it until recovery</button><button class="opt" data-k="1">B. Return to detection and containment for that device, because stages can overlap or repeat</button><button class="opt" data-k="2">C. Skip the stages</button><button class="opt" data-k="3">D. Finish the report only</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-062</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
 <p class="stem">Which stage involves writing response procedures before anything happens?</p><button class="opt" data-k="0">A. Preparation</button><button class="opt" data-k="1">B. Detection</button><button class="opt" data-k="2">C. Recovery</button><button class="opt" data-k="3">D. Eradication</button>
@@ -2229,12 +2242,11 @@ data-type="mcq" data-correct="0" data-wrong="">
 <section id="view-essays" class="view hidden">
 <div class="ehead"><p class="count" id="ecount"></p><button class="tab2" id="eall">Show all lessons</button></div>
 <div class="egrid">
-<div class="ecard" data-les="2-1">
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-008</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why HTTPS uses public-key cryptography to share the key but common-key cryptography to exchange the data. [6] Refer to: security and speed.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="2-1">
 <div class="emeta"><b>Q2.1-009</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
@@ -2265,120 +2277,101 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="eq">Briefly explain why common-key cryptography is used rather than public-key for data communication. [2]</div>
 <div class="ea"><b>Model answer</b><p>Common-key is faster for large amounts of data. (2)</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-040</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the three factors of authentication and give one example of each. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-041</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why a second factor sent to a phone can keep an account safe even if the password is leaked. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-042</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">State the three stages of HTTPS communication. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-043</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Give TWO threats that HTTPS protects users from. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-044</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A shop changes its login from HTTP to HTTPS. Which threat does this reduce, and which technology checks that the destination is the genuine shop?</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-045</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A digitally signed order is changed during communication. What can the receiver detect, and what name is given to the sender not being able to deny sending it?</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-046</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A student says that authentication, encryption and digital signatures all do the same job. Explain the main purpose of each.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-047</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why HTTPS uses public-key cryptography to share the key but common-key cryptography to exchange the data. [6] Refer to: security and speed.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-048</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Describe how encryption, a digital certificate, multi-factor authentication and a digital signature are combined when buying a product online.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-049</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">An online bank allows login with a password and a one-time password. [6] (a) Identify the two factors. [2] (b) Explain what happens if the password is leaked. [2] (c) State what would NOT make the login multi- factor.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-058</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Mark true (O) or false (X): Digital signatures are a technology that improves communication speed. (True / False)</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-061</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the procedure by which a browser and a server establish a secure connection using TLS. [1]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-062</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Complete: HTTPS combines common-key cryptography and ______ cryptography; the second is used to share keys ______, and the first to exchange large data ______.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-063</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A small online shop wants to secure customer login and payment. Name two security technologies it should use, say where each helps, and identify one threat that could remain.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-064</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Suggest one extra security measure an online shop could add and one threat it would still not remove. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-065</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain how an online shop combines HTTPS, a digital certificate and multi-factor authentication, and which threat each addresses. Challenge</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-072</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">An online shop uses HTTPS, shows a valid certificate, asks for password plus a one-time code, and signs order records. (a) State what the certificate proves and what it does not prove. (b) Match each of the four technologies to one threat. (c) Explain why the shop still needs more than one technology.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-1">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-1">
 <div class="emeta"><b>Q2.1-073</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Describe the three stages of the TLS handshake in order, naming which type of cryptography is used at each stage and why. Textbook-style practice</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-010</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why layering several security measures (defense in depth) protects an organization better than relying on a firewall alone. [6] Refer to: what happens if one measure is breached.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="2-2">
 <div class="emeta"><b>Q2.2-011</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
@@ -2409,114 +2402,97 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="eq">A (a) is installed at the entry/exit point of the network. Public servers are placed in a (b). Remote work communication is encrypted using a (c). Layering multiple measures is called (d). Fill in (a)-(d). Extra coverage</div>
 <div class="ea"><b>Model answer</b><p>(a) firewall (b) DMZ (c) VPN (d) defense in depth</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-034</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Mark true (O) or false (X): Using a VPN can reduce the risk of eavesdropping even on public Wi-Fi. (True / False)</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-037</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Give the three-letter abbreviations of: the technology that creates an encrypted private line over the Internet, and the area where public servers are placed separately from the internal network.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-038</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">State TWO main uses of a VPN. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-039</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the four layers of defense in depth and give one measure for each. [4]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-040</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why it is safer to place a public web server in a DMZ than inside the internal network. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-041</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A manager says staff connected by VPN need unrestricted access because the tunnel is encrypted. Explain the mistake using zero trust.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-042</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school network has a firewall but computers run unpatched software. Explain why the firewall alone is not a complete solution and suggest one more layer.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-043</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why layering several security measures (defense in depth) protects an organization better than relying on a firewall alone. [6] Refer to what happens if one measure is breached.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-044</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Compare the traditional perimeter approach with zero trust. [6]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-045</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A company has a public website, staff who work from home, and a confidential customer database. [6] (a) Where should the public website server be placed, and why? [2] (b) Which technology should remote staff use, and what does it reduce? [2] (c) Give one endpoint measure.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-056</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Fill in: To protect a network, a ______ blocks unauthorized communication by rules, public servers are placed in a ______, and remote workers use a ______. Layering measures like this is called ______.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-057</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">State what VPN stands for and what it uses to protect communication. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-058</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A company in your city sets up an office network with a public website, staff who work from home and confidential customer data. Recommend a layered design with two reasons why it is safer than a single firewall.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-059</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A hospital moves patient records to a cloud service and lets doctors access them from home. Suggest two measures using zero trust and defense in depth and say where each helps; name one risk that could remain. Challenge</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-066</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A company has a public website, remote staff and a confidential customer database. Propose one measure for each layer of defense in depth and justify the DMZ placement.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-2">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-2">
 <div class="emeta"><b>Q2.2-067</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A manager says: &quot;We use zero trust, so we do not need a firewall or VPN.&quot; Evaluate the claim. [6] Textbook-style practice</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="2-3">
 <div class="emeta"><b>Q2.3-004</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">In incident response, it is important to first prevent the spread of damage before removing the cause. (True / False)</div>
 <div class="ea"><b>Model answer</b><p>True</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-011</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why the six stages of incident response must be carried out in order, using recovery and eradication as an example. [6] Refer to: what happens if the cause is not removed.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 <div class="ecard" data-les="2-3">
 <div class="emeta"><b>Q2.3-012</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
@@ -2547,90 +2523,76 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="eq">Reorder risks (a-d) from highest to lowest priority (impact x likelihood): a Impact 3, Likelihood 3; b Impact 1, Likelihood 3; c Impact 3, Likelihood 2; d Impact 1, Likelihood 1. Extra coverage</div>
 <div class="ea"><b>Model answer</b><p>a (9) &gt; c (6) &gt; b (3) &gt; d (1)</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-033</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the six stages of incident response in order. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-034</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">State the formula for the size of a risk and define each factor. [3]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-035</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Order these risks from highest to lowest priority: (a) impact 3, likelihood 3; (b) impact 1, likelihood 3; (c) impact 3, likelihood 2; (d) impact 1, likelihood 1.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-036</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why containment comes before eradication. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-037</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A team recovers from backup before removing the cause of a malware infection. What can happen? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-038</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Why is it difficult to address all risks at once, and what should be done? [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-039</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Explain why the six stages of incident response must be carried out in order, using recovery and eradication as an example. [6] Refer to: what happens if the cause is not removed.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-040</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school&#x27;s records system is hit by ransomware: files are encrypted and staff are locked out. Starting from detection, explain the stages still to carry out and what each means for this incident.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-041</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">An online shop has just detected that customer data was leaked. [6] (a) Name the next two stages and say why. [4] (b) Name one risk it should prioritize afterward and give the rule for prioritizing.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-053</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Fill in: Risk size = ______ x ______. [2]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-054</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Name the stage that analyzes the cause so that the same incident does not occur again. [1]</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-055</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">An online shop has detected a customer data leak. Name the next two stages and say why, and one risk to prioritize afterward.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-056</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">Two risks: (i) another ransomware attack; (ii) a brief power cut. Estimate impact and likelihood for each and say which to address first. Challenge</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
-<div class="ecard" data-les="2-3">
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
+<div class="ecard noanswer" data-les="2-3">
 <div class="emeta"><b>Q2.3-063</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip none">no answer in the book</span></div>
 <div class="eq">A school finds a ransomware message on its records server. (a) Classify the event. (b) Give the first four response stages in order with one action each. (c) Explain why recovery must wait for eradication.</div>
-<div class="ea"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div>
-<button class="erev">Tap to reveal the answer</button></div>
+<div class="ea show"><b>Model answer</b><p><i class="noans">The book does not give an answer for this question.</i></p></div></div>
 </div>
 </section>
 <section id="view-cards" class="view hidden"><div class="grid">
@@ -2718,7 +2680,7 @@ function applyScope(){
   $$('#view-explain .bi').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
   $$('#view-explain .lesson').forEach(e=>{e.style.display=(!L||e.dataset.lesson===L)?'':'none';});
   $$('#view-cards .card').forEach(e=>{e.style.display=(!L||!e.dataset.lesson||e.dataset.lesson===L)?'':'none';});
-  $$('#view-essays .ecard').forEach(e=>{const l=(e.dataset.les||'').replace('2-','');e.style.display=(!L||!l||l===L||l==='all')?'':'none';});
+  $$('#view-essays .ecard').forEach(e=>{const l=(e.dataset.les||'').replace('2-','');e.style.display=(!L||!l||l===L)?'':'none';});
   essayCount();
   const bar=$('#lesbar'); if(bar){bar.classList.toggle('hidden',!L);$('#lesname').textContent=L?('Lesson 2-'+L):'';}
   $$('.tab2').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view?'true':'false'));
@@ -2729,6 +2691,8 @@ function applyScope(){
   if(lh){lh.classList.toggle('hidden',!L);
     if(L&&LESMETA[L]){$('#lesh-title').textContent='Lesson 2-'+L+' · '+LESMETA[L].title;
       $('#lesh-chips').innerHTML=LESMETA[L].chips.map(c=>'<span class="chip">'+c+'</span>').join('');}}
+  const dt=$('#dthis'); if(dt){dt.classList.toggle('hidden',!L);
+    $$('#dthis .dlink').forEach(b=>{ if(L){b.dataset.l=L;} else {delete b.dataset.l;} });}
   if(typeof filterQs==='function') filterQs();
 }
 function show(v,L){
@@ -2737,6 +2701,7 @@ function show(v,L){
   $('#view-'+v).classList.remove('hidden');
   $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v?'true':'false'));
   applyScope();
+  window.scrollTo(0,0);
 }
 $$('.tab').forEach(t=>t.onclick=()=>show(t.dataset.v));
 $$('.tab2').forEach(t=>{if(t.dataset.v)t.onclick=()=>show(t.dataset.v)});
@@ -2749,15 +2714,24 @@ const _dc=$('#dclose'); if(_dc)_dc.onclick=()=>drw(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')drw(false)});
 $$('#drawer .dlink').forEach(b=>b.onclick=()=>{ if(b.classList.contains('go')) show(b.dataset.v, b.dataset.l||undefined); drw(false); });
 $$('.ecard').forEach(c=>{ const b=$('.erev',c);
-  const t=()=>{c.classList.toggle('open'); if(b)b.textContent=c.classList.contains('open')?'Hide the answer':'Tap to reveal the answer';};
-  c.onclick=()=>t(); if(b) b.onclick=e=>{e.stopPropagation(); t();};
+  if(!b) return;
+  const t=()=>{c.classList.toggle('open'); b.textContent=c.classList.contains('open')?'Hide the answer':'Tap to reveal the answer';};
+  c.onclick=()=>t(); b.onclick=e=>{e.stopPropagation(); t();};
 });
+$$('.lfig img,.fig img').forEach(img=>img.addEventListener('click',()=>{
+  const d=document.createElement('div'); d.className='lightbox';
+  const i2=document.createElement('img'); i2.src=img.getAttribute('src'); i2.alt=img.getAttribute('alt')||'';
+  d.appendChild(i2); document.body.appendChild(d);
+  d.addEventListener('click',()=>d.remove());
+}));
 const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ LES=null; show('essays'); };
 $$('.go').forEach(b=>b.onclick=()=>show(b.dataset.v,b.dataset.les));
 show('home');
 $$('.opt').forEach(b=>b.onclick=()=>{
   const q=b.closest('.q'); if(q.dataset.done)return; q.dataset.done='1'; q.classList.add('done');
-  const ok=+q.dataset.correct; $$('.opt',q).forEach((o,k)=>{
+  const ok=+q.dataset.correct;
+  if(ok<0){ b.classList.add('chosen'); return; }
+  $$('.opt',q).forEach((o,k)=>{
     if(k===ok)o.classList.add('right'); else if(o===b)o.classList.add('wrong');});
   const wn=$('.wn',q);
   if(wn&&b.dataset.k!==String(ok)){
