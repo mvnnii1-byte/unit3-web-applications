@@ -1,9 +1,9 @@
 # How to rebuild this site
 
-The source ships as `booksite-source.zip` at the root of this repository, because the GitHub
+The source ships as `1-booksite-source.zip` at the root of this repository, because the GitHub
 upload page cannot carry folders. Unpack it at the repository root:
 
-    unzip booksite-source.zip
+    unzip 1-booksite-source.zip
 
 That gives you a `booksite/` folder containing the generator, the content data for the four
 units and the Answers Book key. Full instructions are in `booksite/README-BUILD.md`. The
