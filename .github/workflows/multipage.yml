@@ -1,13 +1,10 @@
 name: publish multipage site
-
 on:
   push:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   publish:
     if: ${{ !contains(github.event.head_commit.message, '[skip multipage]') }}
@@ -19,7 +16,6 @@ jobs:
           set -e
           for pair in \
             "1-unit1-build.html:unit1.html" \
-            
             "2-unit2-build.html:unit2.html" \
             "3-unit3-build.html:unit3.html" \
             "2-unit4-build7.html:unit4.html" \
