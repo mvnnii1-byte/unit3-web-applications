@@ -18,15 +18,15 @@ jobs:
         run: |
           set -e
           for pair in \
-            "5-17-index.html:index.html" \
+            "12-17-index.html:index.html" \
             "3-3-unit3.html:unit3.html" \
             "1-1-unit1.html:unit1.html" \
-            "2-2-unit2.html:unit2.html" \
-            "4-4-unit4.html:unit4.html" \
+            "10-2-unit2.html:unit2.html" \
+            "11-4-unit4.html:unit4.html" \
             "6-6-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
-            "7-7-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
+            "13-7-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
             "8-8-unit3-web-applications.pdf:unit3-web-applications.pdf" \
-            "9-9-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
+            "14-9-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
             src="${pair%%:*}"; dst="${pair##*:}"
             if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
           done
