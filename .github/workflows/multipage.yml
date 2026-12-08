@@ -18,15 +18,15 @@ jobs:
         run: |
           set -e
           for pair in \
-            "1-0-index.html:index.html" \
-            "2-1-unit1.html:unit1.html" \
-            "3-2-unit2.html:unit2.html" \
-            "4-3-unit3.html:unit3.html" \
-            "5-4-unit4.html:unit4.html" \
-            "6-5-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
-            "7-6-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
-            "8-7-unit3-web-applications.pdf:unit3-web-applications.pdf" \
-            "9-8-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
+            "10-0-index.html:index.html" \
+            "11-1-unit1.html:unit1.html" \
+            "12-2-unit2.html:unit2.html" \
+            "13-3-unit3.html:unit3.html" \
+            "14-4-unit4.html:unit4.html" \
+            "15-5-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
+            "16-6-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
+            "17-7-unit3-web-applications.pdf:unit3-web-applications.pdf" \
+            "18-8-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
             src="${pair%%:*}"; dst="${pair##*:}"
             if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
           done
