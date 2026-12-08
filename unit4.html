@@ -48,10 +48,10 @@ color:var(--ink);direction:ltr;font-family:"DejaVu Sans","Segoe UI",system-ui,sa
 body::before{content:"";position:fixed;inset:0;pointer-events:none;
 background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
 .top{position:sticky;top:0;z-index:1000;background:rgba(20,24,27,.98);border-bottom:1px solid var(--line)}
-.top .in{flex-wrap:nowrap;height:56px;align-items:center}
+.top .in{flex-wrap:nowrap;height:56px;padding:0 18px;align-items:center}
 .brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px}
 @media (max-width:520px){.brand small{display:none}.brand{font-size:14px}}
-.unitnav{position:sticky;top:56px;z-index:990;display:flex;gap:5px;align-items:center;padding:6px 10px;background:#101a20;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.unitnav{position:sticky;top:57px;z-index:990;display:flex;gap:5px;align-items:center;padding:6px 10px;background:#101a20;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
 .unitnav::-webkit-scrollbar{display:none}
 .unitnav .nlink{flex:0 0 auto;font-size:12px;line-height:1;padding:7px 10px;border:1px solid var(--line2);border-radius:999px;color:var(--ink2);text-decoration:none;white-space:nowrap;font-weight:600}
 .unitnav .nlink.on{color:#06222a;background:var(--accent);border-color:var(--accent)}
