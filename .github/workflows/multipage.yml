@@ -19,8 +19,8 @@ jobs:
           set -e
           for pair in \
             "14-index.html:index.html" \
-            "14-49-unit3.html:unit3.html" \
-            "9-43-unit1.html:unit1.html" \
+            "16-51-unit3.html:unit3.html" \
+            "15-50-unit1.html:unit1.html" \
             "10-44-unit2.html:unit2.html" \
             "12-46-unit4.html:unit4.html" \
             "8-unit1-information-technology-and-society-v2.pdf:unit1-information-technology-and-society.pdf" \
