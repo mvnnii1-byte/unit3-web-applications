@@ -18,11 +18,11 @@ jobs:
             "1-unit1-build.html:unit1.html" \
             "3-unit2-build15.html:unit2.html" \
             "3-unit3-build.html:unit3.html" \
-            "4-unit4-build9.html:unit4.html" \
-            "1-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
-            "2-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
-            "3-unit3-web-applications.pdf:unit3-web-applications.pdf" \
-            "4-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
+            "3-4-unit4-build9.html:unit4.html" \
+            "8-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
+            "5-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
+            "6-unit3-web-applications.pdf:unit3-web-applications.pdf" \
+            "7-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
             src="${pair%%:*}"; dst="${pair##*:}"
             if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
           done
