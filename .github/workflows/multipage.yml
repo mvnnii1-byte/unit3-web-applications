@@ -21,7 +21,7 @@ jobs:
             "1-unit1-build.html:unit1.html" \
             "2-unit2-build.html:unit2.html" \
             "3-unit3-build.html:unit3.html" \
-            "1-unit4-build2.html:unit4.html" \
+            "2-unit4-build3.html:unit4.html" \
             "1-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
             "2-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
             "3-unit3-web-applications.pdf:unit3-web-applications.pdf" \
