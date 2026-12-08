@@ -18,11 +18,11 @@ jobs:
         run: |
           set -e
           for pair in \
-            "19-0-index.html:index.html" \
-            "20-1-unit1.html:unit1.html" \
-            "21-2-unit2.html:unit2.html" \
-            "22-3-unit3.html:unit3.html" \
-            "23-4-unit4.html:unit4.html" \
+            "1-19-0-index.html:index.html" \
+            "2-20-1-unit1.html:unit1.html" \
+            "3-21-2-unit2.html:unit2.html" \
+            "4-22-3-unit3.html:unit3.html" \
+            "5-23-4-unit4.html:unit4.html" \
             "15-5-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
             "16-6-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
             "17-7-unit3-web-applications.pdf:unit3-web-applications.pdf" \
