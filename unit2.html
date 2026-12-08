@@ -1528,91 +1528,91 @@ data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-001</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">HTTPS communication uses both public-key cryptography and common-key cryptography. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book&#x27;s worked example marks this true: HTTPS uses public-key cryptography to share the common key safely and common-key cryptography to carry the data.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-002</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">HTTPS communication exchanges all data using public-key cryptography. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s worked example marks this false: only the key exchange uses public-key cryptography, because using it for all the data would be slow; the data itself is encrypted with the common key.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-003</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Multi-factor authentication is a method that combines two or more of the three factors of authentication. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book defines multi-factor authentication as combining two or more of the three factors: knowledge, possession and biometric.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-004</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">An example of multi-factor authentication is setting two passwords. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s worked example marks this false: two passwords are both knowledge factors, so that is two-step authentication with the same factor, not multi-factor.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;A digital signature detects tampering or sender impersonation; it does not stop a third party reading the content.&quot;, &quot;2&quot;: &quot;A digital certificate verifies that the partner is authentic; it does not hide the content.&quot;}">
 <div class="meta"><b>Q2.1-005</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. I want to prevent communication content from being read by third parties. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate]</button>
-<div class="ans"><b>Answer:</b> A Encryption</div></div>
+<div class="ans"><b>Answer:</b> A Encryption<div class="why"><b>Why</b><p>The book&#x27;s table gives encryption the effect of preventing content from being read by third parties, which is what eavesdropping protection means.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="1" data-wrong="">
+data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Encryption prevents content being read by third parties; it does not by itself prove the data arrived unchanged.&quot;, &quot;2&quot;: &quot;A digital certificate verifies that the partner is authentic, which is a different job from detecting altered data.&quot;}">
 <div class="meta"><b>Q2.1-006</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. I want to verify that data has not been altered during communication. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate]</button>
-<div class="ans"><b>Answer:</b> B Digital signature</div></div>
+<div class="ans"><b>Answer:</b> B Digital signature<div class="why"><b>Why</b><p>The book&#x27;s table gives the digital signature the job of detecting tampering or sender impersonation, so it is what tells you the data was not altered on the way.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="2" data-wrong="">
+data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Encryption prevents reading, not impersonation.&quot;, &quot;1&quot;: &quot;A digital signature detects tampering or impersonation of the sender, not the authenticity of the partner as a whole.&quot;}">
 <div class="meta"><b>Q2.1-007</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. I want to verify that the communication partner is authentic. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate]</button>
-<div class="ans"><b>Answer:</b> C Digital certificate</div></div>
+<div class="ans"><b>Answer:</b> C Digital certificate<div class="why"><b>Why</b><p>The book&#x27;s table gives the digital certificate the job of verifying that the partner is authentic, which is exactly checking that the communication partner is genuine.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;Knowledge plus biometric would need something you are, such as a fingerprint, and a one-time password is not that.&quot;, &quot;2&quot;: &quot;Biometric plus possession leaves out the password, which is knowledge.&quot;}">
 <div class="meta"><b>Q2.1-012</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Password + one-time password [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
-<div class="ans"><b>Answer:</b> A Knowledge + possession</div></div>
+<div class="ans"><b>Answer:</b> A Knowledge + possession<div class="why"><b>Why</b><p>A password is knowledge and a one-time password is possession (something you have), which is the book&#x27;s own example of knowledge plus possession.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="0" data-wrong="{&quot;0&quot;: &quot;Knowledge plus possession would need something you have, such as a phone or a smart card; a fingerprint is not possession.&quot;, &quot;2&quot;: &quot;Biometric plus possession leaves out the password, which is knowledge.&quot;}">
 <div class="meta"><b>Q2.1-013</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Password + fingerprint authentication [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
-<div class="ans"><b>Answer:</b> B Knowledge + biometric</div></div>
+<div class="ans"><b>Answer:</b> B Knowledge + biometric<div class="why"><b>Why</b><p>A password is knowledge and a fingerprint is biometric, so the pair is knowledge plus biometric.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;Knowledge plus biometric would need something you are, such as a fingerprint.&quot;, &quot;2&quot;: &quot;Biometric plus possession leaves out the password, which is knowledge.&quot;}">
 <div class="meta"><b>Q2.1-014</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Password + SMS authentication [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
-<div class="ans"><b>Answer:</b> A Knowledge + possession</div></div>
+<div class="ans"><b>Answer:</b> A Knowledge + possession<div class="why"><b>Why</b><p>A password is knowledge and SMS authentication reaches a phone you have, so the pair is knowledge plus possession, which is the book&#x27;s SNS example.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="2" data-wrong="">
+data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Knowledge plus possession would need something you know, such as a password or PIN.&quot;, &quot;1&quot;: &quot;Knowledge plus biometric would need something you know; a smart card is possession, not knowledge.&quot;}">
 <div class="meta"><b>Q2.1-015</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Face recognition + smart card [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
-<div class="ans"><b>Answer:</b> C Biometric + possession</div></div>
+<div class="ans"><b>Answer:</b> C Biometric + possession<div class="why"><b>Why</b><p>Face recognition is biometric and a smart card is possession, which is the book&#x27;s company laptop example of biometric plus possession.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="1" data-wrong="">
+data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;This is the book&#x27;s own description of encryption: it prevents content being read by third parties.&quot;, &quot;2&quot;: &quot;This is the book&#x27;s own description of a digital certificate: it verifies the partner is authentic.&quot;, &quot;3&quot;: &quot;The book&#x27;s lesson is built on combining technologies so that different threats are each covered.&quot;}">
 <div class="meta"><b>Q2.1-016</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the one that is NOT an appropriate description of combinations of security technologies.</p><button class="opt" data-k="0">A. Encryption prevents content being read by third parties.</button><button class="opt" data-k="1">B. Digital signatures improve communication speed.</button><button class="opt" data-k="2">C. Digital certificates verify the partner is authentic.</button><button class="opt" data-k="3">D. Combining technologies addresses various threats.</button>
-<div class="ans"><b>Answer:</b> B Digital signatures improve communication speed</div></div>
+<div class="ans"><b>Answer:</b> B Digital signatures improve communication speed<div class="why"><b>Why</b><p>The book gives digital signatures the job of detecting tampering or sender impersonation, never of making communication faster, so this statement is the wrong one.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="1" data-wrong="">
+data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Encryption stops third parties reading the content; it does not tell you the data was changed.&quot;, &quot;2&quot;: &quot;A digital certificate verifies the partner&#x27;s identity, not whether the data itself changed.&quot;, &quot;3&quot;: &quot;Multi-factor authentication protects logins, not data travelling over the connection.&quot;}">
 <div class="meta"><b>Q2.1-020</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Data is altered during communication. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate,</button><button class="opt" data-k="3">D. Multi-factor authentication]</button>
-<div class="ans"><b>Answer:</b> B Digital signature</div></div>
+<div class="ans"><b>Answer:</b> B Digital signature<div class="why"><b>Why</b><p>A digital signature is what detects tampering or sender impersonation, so altered data is caught by it.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;A digital signature detects tampering and impersonation; it does not stop the content being read.&quot;, &quot;2&quot;: &quot;A digital certificate proves the partner is authentic; it does not hide the content.&quot;, &quot;3&quot;: &quot;Multi-factor authentication guards account logins, not the data in transit.&quot;}">
 <div class="meta"><b>Q2.1-022</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Communication content is intercepted by a third party. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate,</button><button class="opt" data-k="3">D. Multi-factor authentication]</button>
-<div class="ans"><b>Answer:</b> A Encryption</div></div>
+<div class="ans"><b>Answer:</b> A Encryption<div class="why"><b>Why</b><p>Encryption prevents content from being read by third parties, which covers a third party intercepting the communication.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="0" data-wrong="">
+data-type="mcq" data-correct="0" data-wrong="{&quot;0&quot;: &quot;A password plus a smartphone notification pairs knowledge with possession, so it is a valid multi-factor example.&quot;, &quot;2&quot;: &quot;A fingerprint plus a smart card pairs biometric with possession, two different factors, so it is valid.&quot;, &quot;3&quot;: &quot;A password plus SMS authentication pairs knowledge with possession, the book&#x27;s own SNS example, so it is valid.&quot;}">
 <div class="meta"><b>Q2.1-023</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the one that is NOT an appropriate example of multi-factor authentication.</p><button class="opt" data-k="0">A. Password + smartphone notification</button><button class="opt" data-k="1">B. Password + secret question</button><button class="opt" data-k="2">C. Fingerprint + smart card</button><button class="opt" data-k="3">D. Password + SMS authentication Extra coverage</button>
-<div class="ans"><b>Answer:</b> B Password + secret question</div></div>
+<div class="ans"><b>Answer:</b> B Password + secret question<div class="why"><b>Why</b><p>The book marks password plus secret question as the wrong example: both are knowledge factors, so it is not multi-factor. The book&#x27;s exam-tip list names exactly this combination.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-024</b><span>Lesson 2-1</span>
