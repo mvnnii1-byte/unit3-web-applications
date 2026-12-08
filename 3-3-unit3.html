@@ -151,6 +151,7 @@ color:var(--ink);border-radius:10px;padding:9px 14px;margin:6px 0;font:inherit;f
 .ans{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:9px;font-size:14.5px;color:var(--ink2)}
 .q.done .ans{display:block}
 .why{margin-top:9px;border-left:3px solid var(--accent);padding-left:11px}
+.wnote{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8a6d1f;border:1px solid #d8c48a;border-radius:999px;padding:1px 7px;margin-left:8px;vertical-align:1px}
 .why b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
 .why p{margin:0 0 4px;color:var(--ink2);font-size:14px;line-height:1.6}
 .why .wn{border-top:1px dashed var(--line);padding-top:5px;color:var(--warn)}
@@ -253,9 +254,9 @@ footer.credits a{color:var(--accent)}
 <span class="chip">7 mock-exam essay cards</span>
 <span class="chip">18 flashcards</span>
 </div></div>
-<section id="view-home" class="view"><div class="homegrid"><div class="lcard"><div class="ln">Lesson 1</div><h3>The Overall Structure of Web Applications</h3><div class="lchips"><span class="chip">137 blocks</span><span class="chip">98 questions</span><span class="chip">66 essays</span><span class="chip">6 flashcards</span></div><div class="lgo"><button class="go" data-les="1" data-v="explain">Explanation</button><button class="go" data-les="1" data-v="questions">Questions</button><button class="go" data-les="1" data-v="essays">Essays</button><button class="go" data-les="1" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 2</div><h3>Web Application Communication</h3><div class="lchips"><span class="chip">130 blocks</span><span class="chip">90 questions</span><span class="chip">73 essays</span><span class="chip">6 flashcards</span></div><div class="lgo"><button class="go" data-les="2" data-v="explain">Explanation</button><button class="go" data-les="2" data-v="questions">Questions</button><button class="go" data-les="2" data-v="essays">Essays</button><button class="go" data-les="2" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 3</div><h3>Fundamentals of Frontend Technology</h3><div class="lchips"><span class="chip">135 blocks</span><span class="chip">106 questions</span><span class="chip">74 essays</span><span class="chip">6 flashcards</span></div><div class="lgo"><button class="go" data-les="3" data-v="explain">Explanation</button><button class="go" data-les="3" data-v="questions">Questions</button><button class="go" data-les="3" data-v="essays">Essays</button><button class="go" data-les="3" data-v="cards">Flashcards</button></div></div></div></section>
+<section id="view-home" class="view"><div class="homegrid"><div class="lcard"><div class="ln">Lesson 1</div><h3>The Overall Structure of Web Applications</h3><div class="lchips"><span class="chip">137 blocks</span><span class="chip">96 questions</span><span class="chip">68 essays</span><span class="chip">6 flashcards</span></div><div class="lgo"><button class="go" data-les="1" data-v="explain">Explanation</button><button class="go" data-les="1" data-v="questions">Questions</button><button class="go" data-les="1" data-v="essays">Essays</button><button class="go" data-les="1" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 2</div><h3>Web Application Communication</h3><div class="lchips"><span class="chip">130 blocks</span><span class="chip">89 questions</span><span class="chip">74 essays</span><span class="chip">6 flashcards</span></div><div class="lgo"><button class="go" data-les="2" data-v="explain">Explanation</button><button class="go" data-les="2" data-v="questions">Questions</button><button class="go" data-les="2" data-v="essays">Essays</button><button class="go" data-les="2" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 3</div><h3>Fundamentals of Frontend Technology</h3><div class="lchips"><span class="chip">135 blocks</span><span class="chip">104 questions</span><span class="chip">76 essays</span><span class="chip">6 flashcards</span></div><div class="lgo"><button class="go" data-les="3" data-v="explain">Explanation</button><button class="go" data-les="3" data-v="questions">Questions</button><button class="go" data-les="3" data-v="essays">Essays</button><button class="go" data-les="3" data-v="cards">Flashcards</button></div></div></div></section>
 <section id="view-explain" class="view hidden">
-<div class="lesson" data-lesson="1"><figure class="lfig"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMzAwIiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiMxMDFkMjQiLz48ZGVmcz48bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMCBMMTAgNSBMMCAxMCB6IiBmaWxsPSIjOGZhOGFkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjQwIiB5PSIzMCIgd2lkdGg9IjM4MCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSJyZ2JhKDg3LDIyNCwyMTYsLjEwKSIgc3Ryb2tlPSIjNTdlMGQ4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjIzMC4wIiB5PSI2NC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNkZmY1ZjIiPkZyb250ZW5kIMK3IHdoYXQgdGhlIHVzZXIgc2VlczwvdGV4dD48cmVjdCB4PSI0MCIgeT0iMTIwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjYwIiByeD0iMTAiIGZpbGw9InJnYmEoODcsMjI0LDIxNiwuMTApIiBzdHJva2U9IiM1N2UwZDgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHRleHQgeD0iMjMwLjAiIHk9IjE1NC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNkZmY1ZjIiPkJhY2tlbmQgwrcgd2hhdCBkZWNpZGVzPC90ZXh0PjxyZWN0IHg9IjQwIiB5PSIyMTAiIHdpZHRoPSIzODAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0icmdiYSg4NywyMjQsMjE2LC4xMCkiIHN0cm9rZT0iIzU3ZTBkOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSIyMzAuMCIgeT0iMjQ0LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iI2RmZjVmMiI+RGF0YWJhc2Ugwrcgd2hhdCBpcyBzdG9yZWQ8L3RleHQ+PGxpbmUgeDE9IjIzMCIgeTE9IjkwIiB4Mj0iMjMwIiB5Mj0iMTE4IiBzdHJva2U9IiM4ZmE4YWQiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+PGxpbmUgeDE9IjIzMCIgeTE9IjE4MCIgeDI9IjIzMCIgeTI9IjIwOCIgc3Ryb2tlPSIjOGZhOGFkIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhKSIvPjxsaW5lIHgxPSIxODAiIHkxPSIyMDgiIHgyPSIxODAiIHkyPSIxODAiIHN0cm9rZT0iIzhmYThhZCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYSkiLz48bGluZSB4MT0iMTgwIiB5MT0iMTE4IiB4Mj0iMTgwIiB5Mj0iOTAiIHN0cm9rZT0iIzhmYThhZCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYSkiLz48L3N2Zz4=" alt="Figure for Lesson 1: The Overall Structure of Web Applications"></figure><div class="lt"><span class="n">Lesson 1</span><h2>The Overall Structure of Web Applications</h2><button class="clearhl" data-lesson="1">Clear highlights</button></div></div>
+<div class="lesson" data-lesson="1"><figure class="lfig"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMzAwIiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiMxMDFkMjQiLz48ZGVmcz48bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMCBMMTAgNSBMMCAxMCB6IiBmaWxsPSIjZGZmNWYyIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjQwIiB5PSIzMCIgd2lkdGg9IjM4MCIgaGVpZ2h0PSI2MCIgcng9IjEwIiBmaWxsPSJyZ2JhKDg3LDIyNCwyMTYsLjEwKSIgc3Ryb2tlPSIjNTdlMGQ4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjIzMC4wIiB5PSI2NC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNkZmY1ZjIiPkZyb250ZW5kIMK3IHdoYXQgdGhlIHVzZXIgc2VlczwvdGV4dD48cmVjdCB4PSI0MCIgeT0iMTIwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjYwIiByeD0iMTAiIGZpbGw9InJnYmEoODcsMjI0LDIxNiwuMTApIiBzdHJva2U9IiM1N2UwZDgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHRleHQgeD0iMjMwLjAiIHk9IjE1NC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNkZmY1ZjIiPkJhY2tlbmQgwrcgd2hhdCBkZWNpZGVzPC90ZXh0PjxyZWN0IHg9IjQwIiB5PSIyMTAiIHdpZHRoPSIzODAiIGhlaWdodD0iNjAiIHJ4PSIxMCIgZmlsbD0icmdiYSg4NywyMjQsMjE2LC4xMCkiIHN0cm9rZT0iIzU3ZTBkOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSIyMzAuMCIgeT0iMjQ0LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxMyIgZmlsbD0iI2RmZjVmMiI+RGF0YWJhc2Ugwrcgd2hhdCBpcyBzdG9yZWQ8L3RleHQ+PGxpbmUgeDE9IjIzMCIgeTE9IjkwIiB4Mj0iMjMwIiB5Mj0iMTE4IiBzdHJva2U9IiNkZmY1ZjIiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+PGxpbmUgeDE9IjIzMCIgeTE9IjE4MCIgeDI9IjIzMCIgeTI9IjIwOCIgc3Ryb2tlPSIjZGZmNWYyIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhKSIvPjxsaW5lIHgxPSIxODAiIHkxPSIyMDgiIHgyPSIxODAiIHkyPSIxODAiIHN0cm9rZT0iI2RmZjVmMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYSkiLz48bGluZSB4MT0iMTgwIiB5MT0iMTE4IiB4Mj0iMTgwIiB5Mj0iOTAiIHN0cm9rZT0iI2RmZjVmMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYSkiLz48L3N2Zz4=" alt="Figure for Lesson 1: The Overall Structure of Web Applications"></figure><div class="lt"><span class="n">Lesson 1</span><h2>The Overall Structure of Web Applications</h2><button class="clearhl" data-lesson="1">Clear highlights</button></div></div>
 <details class="intro"><summary>Lesson intro · what you will learn and what to remember (5)</summary>
 <div class="bi k-learn compact" id="b1-0" data-lesson="1">
 <div class="en"><span class="lbl">1. What you will learn today</span><ol class="steps"><li>Explain what a web application is, and name its three tiers: frontend, backend and database.</li><li>Describe the role of each tier with an example.</li><li>Trace how the three tiers cooperate to answer a user action, for example a product search.</li></ol><p class="meta">Time · about 40 minutes · Key words: web application, frontend, backend, database, three-tier architecture</p>
@@ -668,7 +669,7 @@ footer.credits a{color:var(--accent)}
 <div class="bi k-body no-ar" id="b1-223" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 3-1 · EXAM TOOLKIT</span><p>not yet · nearly · I can teach it. Re-do the and rows tomorrow.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
-<div class="lesson" data-lesson="2"><figure class="lfig"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMjYwIiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjI2MCI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIyNjAiIGZpbGw9IiMxMDFkMjQiLz48ZGVmcz48bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMCBMMTAgNSBMMCAxMCB6IiBmaWxsPSIjOGZhOGFkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjMwIiB5PSI5MCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI4MCIgcng9IjEwIiBmaWxsPSJyZ2JhKDg3LDIyNCwyMTYsLjEwKSIgc3Ryb2tlPSIjNTdlMGQ4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjEwNS4wIiB5PSIxMzQuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjZGZmNWYyIj5Ccm93c2VyIChjbGllbnQpPC90ZXh0PjxyZWN0IHg9IjI4MCIgeT0iOTAiIHdpZHRoPSIxNTAiIGhlaWdodD0iODAiIHJ4PSIxMCIgZmlsbD0icmdiYSg4NywyMjQsMjE2LC4xMCkiIHN0cm9rZT0iIzU3ZTBkOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSIzNTUuMCIgeT0iMTM0LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2RmZjVmMiI+U2VydmVyPC90ZXh0PjxsaW5lIHgxPSIxODIiIHkxPSIxMTgiIHgyPSIyNzgiIHkyPSIxMTgiIHN0cm9rZT0iIzhmYThhZCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYSkiLz48bGluZSB4MT0iMjc4IiB5MT0iMTQ4IiB4Mj0iMTgyIiB5Mj0iMTQ4IiBzdHJva2U9IiM4ZmE4YWQiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+PHRleHQgeD0iMjMwIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU3ZTBkOCI+cmVxdWVzdDwvdGV4dD48dGV4dCB4PSIyMzAiIHk9IjE2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjZThiMDRiIj5yZXNwb25zZTwvdGV4dD48L3N2Zz4=" alt="Figure for Lesson 2: Web Application Communication"></figure><div class="lt"><span class="n">Lesson 2</span><h2>Web Application Communication</h2><button class="clearhl" data-lesson="2">Clear highlights</button></div></div>
+<div class="lesson" data-lesson="2"><figure class="lfig"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMjYwIiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjI2MCI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIyNjAiIGZpbGw9IiMxMDFkMjQiLz48ZGVmcz48bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMCBMMTAgNSBMMCAxMCB6IiBmaWxsPSIjZGZmNWYyIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjMwIiB5PSI5MCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI4MCIgcng9IjEwIiBmaWxsPSJyZ2JhKDg3LDIyNCwyMTYsLjEwKSIgc3Ryb2tlPSIjNTdlMGQ4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjEwNS4wIiB5PSIxMzQuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjZGZmNWYyIj5Ccm93c2VyIChjbGllbnQpPC90ZXh0PjxyZWN0IHg9IjI4MCIgeT0iOTAiIHdpZHRoPSIxNTAiIGhlaWdodD0iODAiIHJ4PSIxMCIgZmlsbD0icmdiYSg4NywyMjQsMjE2LC4xMCkiIHN0cm9rZT0iIzU3ZTBkOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSIzNTUuMCIgeT0iMTM0LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2RmZjVmMiI+U2VydmVyPC90ZXh0PjxsaW5lIHgxPSIxODIiIHkxPSIxMTgiIHgyPSIyNzgiIHkyPSIxMTgiIHN0cm9rZT0iI2RmZjVmMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYSkiLz48bGluZSB4MT0iMjc4IiB5MT0iMTQ4IiB4Mj0iMTgyIiB5Mj0iMTQ4IiBzdHJva2U9IiNkZmY1ZjIiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+PHRleHQgeD0iMjMwIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU3ZTBkOCI+cmVxdWVzdDwvdGV4dD48dGV4dCB4PSIyMzAiIHk9IjE2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsIiBmb250LXNpemU9IjExIiBmaWxsPSIjZThiMDRiIj5yZXNwb25zZTwvdGV4dD48L3N2Zz4=" alt="Figure for Lesson 2: Web Application Communication"></figure><div class="lt"><span class="n">Lesson 2</span><h2>Web Application Communication</h2><button class="clearhl" data-lesson="2">Clear highlights</button></div></div>
 <details class="intro"><summary>Lesson intro · what you will learn and what to remember (4)</summary>
 <div class="bi k-learn compact" id="b2-0" data-lesson="2">
 <div class="en"><span class="lbl">1. What you will learn today</span><ol class="steps"><li>Explain the client-server model and the difference . HTTPS HTTP between HTTP and HTTPS.</li><li>Describe HTTP requests (GET, POST) and responses response )POST GET( request (status codes 200, 404, 500).</li><li>Explain the role of an API and of JSON. . JSON API</li></ol><p class="meta">Time · about 45 minutes · Key words: client, server, HTTP, HTTPS, GET, POST, status code, API, JSON</p>
@@ -1062,7 +1063,7 @@ footer.credits a{color:var(--accent)}
 <div class="bi k-body no-ar" id="b2-219" data-lesson="2">
 <div class="en"><span class="lbl">LESSON 3-2 · EXAM TOOLKIT</span><p>not yet · nearly · I can teach it. Re-do the and rows tomorrow.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
-<div class="lesson" data-lesson="3"><figure class="lfig"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMjUwIiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjI1MCI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIyNTAiIGZpbGw9IiMxMDFkMjQiLz48ZGVmcz48bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMCBMMTAgNSBMMCAxMCB6IiBmaWxsPSIjOGZhOGFkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjMwIiB5PSIzMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIxMiIgZmlsbD0iIzBiMTcxZCIgc3Ryb2tlPSIjNTdlMGQ4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjxyZWN0IHg9IjMwIiB5PSIzMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyNiIgcng9IjEyIiBmaWxsPSJyZ2JhKDg3LDIyNCwyMTYsLjE0KSIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iNDMiIHI9IjUiIGZpbGw9IiNlMDZjNmMiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjQzIiByPSI1IiBmaWxsPSIjZThiMDRiIi8+PGNpcmNsZSBjeD0iODgiIGN5PSI0MyIgcj0iNSIgZmlsbD0iIzU3ZTBkOCIvPjxyZWN0IHg9IjEyMCIgeT0iMzYiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTQiIHJ4PSI3IiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LC4wNikiLz48dGV4dCB4PSI2MCIgeT0iMTEwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2RmZjVmMiI+aHR0cHM6Ly9leGFtcGxlLmNvbTwvdGV4dD48cmVjdCB4PSI2MCIgeT0iMTI2IiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0icmdiYSg4NywyMjQsMjE2LC4yNSkiLz48cmVjdCB4PSI2MCIgeT0iMTQ2IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwuMTApIi8+PC9zdmc+" alt="Figure for Lesson 3: Fundamentals of Frontend Technology"></figure><div class="lt"><span class="n">Lesson 3</span><h2>Fundamentals of Frontend Technology</h2><button class="clearhl" data-lesson="3">Clear highlights</button></div></div>
+<div class="lesson" data-lesson="3"><figure class="lfig"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMjUwIiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjI1MCI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIyNTAiIGZpbGw9IiMxMDFkMjQiLz48ZGVmcz48bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjkiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMCBMMTAgNSBMMCAxMCB6IiBmaWxsPSIjZGZmNWYyIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjMwIiB5PSIzMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIxMiIgZmlsbD0iIzBiMTcxZCIgc3Ryb2tlPSIjNTdlMGQ4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjxyZWN0IHg9IjMwIiB5PSIzMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyNiIgcng9IjEyIiBmaWxsPSJyZ2JhKDg3LDIyNCwyMTYsLjE0KSIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iNDMiIHI9IjUiIGZpbGw9IiNlMDZjNmMiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjQzIiByPSI1IiBmaWxsPSIjZThiMDRiIi8+PGNpcmNsZSBjeD0iODgiIGN5PSI0MyIgcj0iNSIgZmlsbD0iIzU3ZTBkOCIvPjxyZWN0IHg9IjEyMCIgeT0iMzYiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTQiIHJ4PSI3IiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LC4wNikiLz48dGV4dCB4PSI2MCIgeT0iMTEwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2RmZjVmMiI+aHR0cHM6Ly9leGFtcGxlLmNvbTwvdGV4dD48cmVjdCB4PSI2MCIgeT0iMTI2IiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0icmdiYSg4NywyMjQsMjE2LC4yNSkiLz48cmVjdCB4PSI2MCIgeT0iMTQ2IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwuMTApIi8+PC9zdmc+" alt="Figure for Lesson 3: Fundamentals of Frontend Technology"></figure><div class="lt"><span class="n">Lesson 3</span><h2>Fundamentals of Frontend Technology</h2><button class="clearhl" data-lesson="3">Clear highlights</button></div></div>
 <details class="intro"><summary>Lesson intro · what you will learn and what to remember (5)</summary>
 <div class="bi k-learn compact" id="b3-0" data-lesson="3">
 <div class="en"><span class="lbl">1. What you will learn today</span><ol><li>Explain the separate roles of HTML, CSS and JavaScript JavaScript CSS HTML in building a web page.</li><li>Describe how semantic HTML, responsive design and frameworks improve a modern frontend. responsive design semantic HTML frameworks Time · about 45 minutes · Key words: HTML, CSS, JavaScript, semantic HTML, accessibility, SEO, responsive design, mobile- first, framework</li></ol>
@@ -1690,18 +1691,6 @@ data-type="truefalse" data-correct="1" data-wrong="{&quot;1&quot;: &quot;The boo
 <p class="stem">Mark true (O) or false (X): A web application operates with the frontend alone.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>A web application also processes data and stores it, using three tiers.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-1"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q3.1-042</b><span>Lesson 3-1</span>
-<span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each description to its tier: (a) server-side processing that users do not see; (b) the screen users interact with directly; (c) organizes, stores and manages data. [1]</p><button class="opt" data-k="0">A. Frontend</button><button class="opt" data-k="1">B. Backend</button><button class="opt" data-k="2">C. Database</button>
-<div class="ans"><b>Answer:</b> a-B, b-A, c-C (3)<div class="why"><b>Why</b><p>The frontend is the screen component that users see directly; it runs in the browser and accepts input.</p><p class="wn" hidden></p></div></div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="3-1"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q3.1-043</b><span>Lesson 3-1</span>
-<span>Sparkles Questions Book</span><span>[6 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Assign each to a tier of an e-commerce site: (a) product listing page; (b) stock checking; (c) storage of customer information; (d) cart screen; (e) payment processing; (f) storage of order history. [1]</p><button class="opt" data-k="0">A. Frontend</button><button class="opt" data-k="1">B. Backend</button><button class="opt" data-k="2">C. Database</button>
-<div class="ans"><b>Answer:</b> a-A, b-B, c-C, d-A, e-B, f-C (6)<div class="why"><b>Why</b><p>The frontend is the screen component that users see directly; it runs in the browser and accepts input.</p><p class="wn" hidden></p></div></div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="3-1"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.1-053</b><span>Lesson 3-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
@@ -1747,13 +1736,13 @@ data-type="truefalse" data-correct="0" data-wrong="">
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.1-064</b><span>Lesson 3-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. user taps &quot;like&quot; on a post. The post count shown rises and the post later appears to followers. Which assignment of work is correct? A Frontend stores the like; database decides who sees it; backend shows the button</button><button class="opt" data-k="1">B. Database shows the button; backend stores the like; frontend decides the audience</button><button class="opt" data-k="2">C. Frontend: shows the button and sends the action; backend: decides who sees it; database: stores the like</button><button class="opt" data-k="3">D. All three do identical work</button>
+<p class="stem">A user taps &quot;like&quot; on a post. The post count shown rises and the post later appears to followers. Which assignment of work is correct?</p><button class="opt" data-k="0">A. Frontend stores the like; database decides who sees it; backend shows the button</button><button class="opt" data-k="1">B. Database shows the button; backend stores the like; frontend decides the audience</button><button class="opt" data-k="2">C. Frontend: shows the button and sends the action; backend: decides who sees it; database: stores the like</button><button class="opt" data-k="3">D. All three do identical work</button>
 <div class="ans"><b>Answer:</b> C Frontend: shows the button and sends the action; backend: decides who sees it; database: stores the like<div class="why"><b>Why</b><p>A Frontend: Screen the user sees; runs in the browser; takes input (L3-1) · B Database: Organizes, stores and manages data (L3-1)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-1"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q3.1-065</b><span>Lesson 3-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. shop page loads, but search returns nothing even though products exist. Which tier is the first suspect, and why? A Frontend, because pages never display</button><button class="opt" data-k="1">B. CSS only</button><button class="opt" data-k="2">C. The monitor</button><button class="opt" data-k="3">D. Backend or database, because the page (frontend) displayed normally</button>
+<p class="stem">A shop page loads, but search returns nothing even though products exist. Which tier is the first suspect, and why?</p><button class="opt" data-k="0">A. Frontend, because pages never display</button><button class="opt" data-k="1">B. CSS only</button><button class="opt" data-k="2">C. The monitor</button><button class="opt" data-k="3">D. Backend or database, because the page (frontend) displayed normally</button>
 <div class="ans"><b>Answer:</b> D Backend or database, because the page (frontend) displayed normally<div class="why"><b>Why</b><p>A Frontend: Screen the user sees; runs in the browser; takes input (L3-1)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-1"
 data-type="mcq" data-correct="0" data-wrong="">
@@ -1861,7 +1850,7 @@ data-type="mcq" data-correct="3" data-wrong="{&quot;0&quot;: &quot;The book give
 data-type="mcq" data-correct="2" data-wrong="{&quot;3&quot;: &quot;The book gives that to the https: HTTPS is HTTP with TLS encryption added, so the communication content is encrypted and the risk of it being read by third parties is reduced.&quot;}">
 <div class="meta"><b>Q3.2-025</b><span>Lesson 3-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. browser receives status code 404. What does it mean? A The request succeeded</button><button class="opt" data-k="1">B. A problem occurred on the server</button><button class="opt" data-k="2">C. The page was not found (the URL does not exist)</button><button class="opt" data-k="3">D. The connection is encrypted</button>
+<p class="stem">A browser receives status code 404. What does it mean?</p><button class="opt" data-k="0">A. The request succeeded</button><button class="opt" data-k="1">B. A problem occurred on the server</button><button class="opt" data-k="2">C. The page was not found (the URL does not exist)</button><button class="opt" data-k="3">D. The connection is encrypted</button>
 <div class="ans"><b>Answer:</b> C The page was not found (the URL does not exist)<div class="why"><b>Why</b><p>404 means the requested page does not exist.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-2"
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;The book gives that to the s200: 200 means the request succeeded.&quot;, &quot;2&quot;: &quot;The book gives that to the s404: 404 means the requested page does not exist.&quot;, &quot;3&quot;: &quot;The book gives that to the post: POST sends data to the server.&quot;}">
@@ -1892,7 +1881,7 @@ data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.2-030</b><span>Lesson 3-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">In the JSON object {&quot;room&quot;: &quot;B12&quot;, &quot;available&quot;: true, &quot;capacity&quot;: 4}, which value belongs to the key &quot;available&quot;?</p><button class="opt" data-k="0">A. &quot;room&quot;</button><button class="opt" data-k="1">B. &quot;B12&quot;</button><button class="opt" data-k="2">C. true D4</button>
-<div class="ans"><b>Answer:</b> C true</div></div>
+<div class="ans"><b>Answer:</b> C true<div class="why"><b>Why</b><p>The book&#x27;s JSON reply example shows each entry as a name and its value, such as &quot;city&quot;: &quot;Cairo&quot;, so the value that belongs to the key &quot;available&quot; is true. Source: Explanation Book, Lesson 3-2, Part C (API and JSON), p166</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-2"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.2-031</b><span>Lesson 3-2</span>
@@ -1923,12 +1912,6 @@ data-type="truefalse" data-correct="0" data-wrong="">
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): The client is the side that requests data or processing, and the server returns the response.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The client is the side that requests data or processing from the server; a browser or a smartphone app is a client.</p><p class="wn" hidden></p></div></div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="3-2"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q3.2-036</b><span>Lesson 3-2</span>
-<span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each description to the term: (a) the protocol for exchanging data between web browsers and servers; (b) a system for exchanging data between different pieces of software; (c) HTTP with added encryption. [1]</p><button class="opt" data-k="0">A. HTTP</button><button class="opt" data-k="1">B. API</button><button class="opt" data-k="2">C. HTTPS</button>
-<div class="ans"><b>Answer:</b> a-A, b-B, c-C (3)<div class="why"><b>Why</b><p>HTTPS is HTTP with TLS encryption added, so the communication content is encrypted and the risk of it being read by third parties is reduced.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-2"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.2-047</b><span>Lesson 3-2</span>
@@ -1987,25 +1970,25 @@ data-type="truefalse" data-correct="1" data-wrong="">
 data-type="mcq" data-correct="2" data-wrong="{&quot;1&quot;: &quot;The book gives that to the get: GET retrieves data from the server.&quot;, &quot;3&quot;: &quot;The book gives that to the http: HTTP (HyperText Transfer Protocol) is a communication protocol for exchanging data between clients and servers.&quot;}">
 <div class="meta"><b>Q3.2-060</b><span>Lesson 3-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. login form sends a username and password. Which method and protocol are appropriate? A GET over HTTP</button><button class="opt" data-k="1">B. GET over CSS</button><button class="opt" data-k="2">C. POST over HTTPS</button><button class="opt" data-k="3">D. POST over plain HTTP</button>
+<p class="stem">A login form sends a username and password. Which method and protocol are appropriate?</p><button class="opt" data-k="0">A. GET over HTTP</button><button class="opt" data-k="1">B. GET over CSS</button><button class="opt" data-k="2">C. POST over HTTPS</button><button class="opt" data-k="3">D. POST over plain HTTP</button>
 <div class="ans"><b>Answer:</b> C POST over HTTPS<div class="why"><b>Why</b><p>HTTPS is HTTP with TLS encryption added, so the communication content is encrypted and the risk of it being read by third parties is reduced.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-2"
 data-type="mcq" data-correct="0" data-wrong="{&quot;2&quot;: &quot;The book gives that to the server: The server receives requests, processes them and returns responses.&quot;, &quot;3&quot;: &quot;The book gives that to the https: HTTPS is HTTP with TLS encryption added, so the communication content is encrypted and the risk of it being read by third parties is reduced.&quot;}">
 <div class="meta"><b>Q3.2-061</b><span>Lesson 3-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. browser requests /shop/old-page and the server answers 404. What does it mean? A The requested URL does not exist on the server</button><button class="opt" data-k="1">B. The request succeeded</button><button class="opt" data-k="2">C. A server-side crash occurred</button><button class="opt" data-k="3">D. The page was encrypted</button>
+<p class="stem">A browser requests /shop/old-page and the server answers 404. What does it mean?</p><button class="opt" data-k="0">A. The requested URL does not exist on the server</button><button class="opt" data-k="1">B. The request succeeded</button><button class="opt" data-k="2">C. A server-side crash occurred</button><button class="opt" data-k="3">D. The page was encrypted</button>
 <div class="ans"><b>Answer:</b> A The requested URL does not exist on the server<div class="why"><b>Why</b><p>404 means the requested page does not exist.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-2"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.2-062</b><span>Lesson 3-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. request returns 500. Where should the developer look first? A At the user&#x27;s screen size</button><button class="opt" data-k="1">B. At the server side, because a problem occurred there</button><button class="opt" data-k="2">C. At the CSS file</button><button class="opt" data-k="3">D. At the user&#x27;s keyboard</button>
+<p class="stem">A request returns 500. Where should the developer look first?</p><button class="opt" data-k="0">A. At the user&#x27;s screen size</button><button class="opt" data-k="1">B. At the server side, because a problem occurred there</button><button class="opt" data-k="2">C. At the CSS file</button><button class="opt" data-k="3">D. At the user&#x27;s keyboard</button>
 <div class="ans"><b>Answer:</b> B At the server side, because a problem occurred there<div class="why"><b>Why</b><p>The server receives requests, processes them and returns responses.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-2"
 data-type="mcq" data-correct="3" data-wrong="{&quot;2&quot;: &quot;The book gives that to the post: POST sends data to the server.&quot;}">
 <div class="meta"><b>Q3.2-063</b><span>Lesson 3-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. response returns 200 over plain HTTP. Which conclusion is justified? A The data was encrypted</button><button class="opt" data-k="1">B. The site is secure</button><button class="opt" data-k="2">C. The method was POST</button><button class="opt" data-k="3">D. The processing succeeded, but this does not prove the communication was encrypted</button>
+<p class="stem">A response returns 200 over plain HTTP. Which conclusion is justified?</p><button class="opt" data-k="0">A. The data was encrypted</button><button class="opt" data-k="1">B. The site is secure</button><button class="opt" data-k="2">C. The method was POST</button><button class="opt" data-k="3">D. The processing succeeded, but this does not prove the communication was encrypted</button>
 <div class="ans"><b>Answer:</b> D The processing succeeded, but this does not prove the communication was encrypted<div class="why"><b>Why</b><p>HTTPS is HTTP with TLS encryption added, so the communication content is encrypted and the risk of it being read by third parties is reduced.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-2"
 data-type="mcq" data-correct="0" data-wrong="">
@@ -2024,97 +2007,97 @@ data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-001</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the one that most appropriately describes a framework.</p><button class="opt" data-k="0">A. language for defining structure</button><button class="opt" data-k="1">B. structure for making web application development more efficient</button><button class="opt" data-k="2">C. technology for encrypting data</button><button class="opt" data-k="3">D. design concept for different screen sizes</button>
-<div class="ans"><b>Answer:</b> B structure for making web application development more efficient</div></div>
+<div class="ans"><b>Answer:</b> B structure for making web application development more efficient<div class="why"><b>Why</b><p>The book defines a framework as providing commonly used functions and components in advance so web application development is more efficient, and its common-mistakes box says a framework is not a language. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186 and p187</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-002</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the most appropriate reason responsive design is needed.</p><button class="opt" data-k="0">A. To improve display speed</button><button class="opt" data-k="1">B. Because websites are accessed from various devices such as PCs, smartphones, and tablets</button><button class="opt" data-k="2">C. To raise search rankings</button><button class="opt" data-k="3">D. To add behavior</button>
-<div class="ans"><b>Answer:</b> B Because websites are accessed from various devices such as PCs, smartphones, and tablets</div></div>
+<div class="ans"><b>Answer:</b> B Because websites are accessed from various devices such as PCs, smartphones, and tablets<div class="why"><b>Why</b><p>The book says responsive design is needed because a site is accessed from PCs, smartphones and tablets, and one page has to be easy to view on any device. Source: Explanation Book, Lesson 3-3, Part B (responsive design), p183 and p186</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-003</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">HTML is a technology that defines the structure (skeleton) of a web page.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book&#x27;s role table gives HTML the job of defining the structure, or skeleton, of a page: headings, paragraphs, images, links. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p181</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-004</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">CSS is a technology that adds behavior to a web page.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s common-mistakes box marks &quot;CSS adds behavior to the page&quot; as wrong: CSS adds appearance and JavaScript adds behavior. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p182</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-005</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Responsive design is a concept in which the layout is automatically adjusted according to different screen sizes.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book defines responsive design as automatically adjusting the layout to different screen sizes. Source: Explanation Book, Lesson 3-3, Part B (responsive design), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-006</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Using a framework eliminates the need to write all code from scratch and allows efficient development.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book says a framework provides functions and components in advance, so developers do not need to write all the code from scratch. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186 and p187</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-007</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Defines the structure of a web page [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> A HTML</div></div>
+<div class="ans"><b>Answer:</b> A HTML<div class="why"><b>Why</b><p>The book&#x27;s role table gives HTML the structure of the page. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p181</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-008</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Specifies the appearance of a web page [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> B CSS</div></div>
+<div class="ans"><b>Answer:</b> B CSS<div class="why"><b>Why</b><p>The book&#x27;s role table gives CSS the appearance: colors, layout, size, fonts. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p181</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-009</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Adds behavior and interactivity to a web page [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> C JavaScript</div></div>
+<div class="ans"><b>Answer:</b> C JavaScript<div class="why"><b>Why</b><p>The book&#x27;s role table gives JavaScript behavior and interactivity, such as reacting to a button. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p181</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-015</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the one that is NOT an appropriate benefit of semantic HTML.</p><button class="opt" data-k="0">A. Screen readers can understand the structure.</button><button class="opt" data-k="1">B. Search engines can understand the content.</button><button class="opt" data-k="2">C. The display speed of a page necessarily becomes faster.</button><button class="opt" data-k="3">D. Information is easier to convey to visually impaired users.</button>
-<div class="ans"><b>Answer:</b> C The display speed of a page necessarily becomes faster</div></div>
+<div class="ans"><b>Answer:</b> C The display speed of a page necessarily becomes faster<div class="why"><b>Why</b><p>The book&#x27;s benefit table gives semantic HTML accessibility and SEO only, and its out-of-curriculum note says it does not guarantee a faster page; the &quot;NOT a benefit&quot; option is the speed claim. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183 and p184</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-017</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Describing the structure of headings and paragraphs [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> A HTML</div></div>
+<div class="ans"><b>Answer:</b> A HTML<div class="why"><b>Why</b><p>The book&#x27;s exercise answer puts describing the structure of headings and paragraphs under HTML. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-018</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Changing the color and size of text [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> B CSS</div></div>
+<div class="ans"><b>Answer:</b> B CSS<div class="why"><b>Why</b><p>The book&#x27;s exercise answer puts changing the color and size of text under CSS, which specifies appearance. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-019</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Updating part of the screen when a button is pressed [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> C JavaScript</div></div>
+<div class="ans"><b>Answer:</b> C JavaScript<div class="why"><b>Why</b><p>The book&#x27;s exercise answer puts updating part of the screen when a button is pressed under JavaScript, which adds behavior. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-020</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Placing images and links [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> A HTML</div></div>
+<div class="ans"><b>Answer:</b> A HTML<div class="why"><b>Why</b><p>The book&#x27;s exercise answer puts placing images and links under HTML, which defines structure. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-021</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Setting the background color of the entire page [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> B CSS</div></div>
+<div class="ans"><b>Answer:</b> B CSS<div class="why"><b>Why</b><p>The book&#x27;s exercise answer puts setting the background color of the whole page under CSS, which specifies appearance. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-022</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Validating the contents entered into a form [1]</p><button class="opt" data-k="0">A. HTML,</button><button class="opt" data-k="1">B. CSS,</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> C JavaScript</div></div>
+<div class="ans"><b>Answer:</b> C JavaScript<div class="why"><b>Why</b><p>The book&#x27;s exercise answer puts validating the contents entered into a form under JavaScript, which adds behavior. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-023</b><span>Lesson 3-3</span>
@@ -2156,19 +2139,19 @@ data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q3.3-029</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which is NOT an appropriate benefit of semantic HTML?</p><button class="opt" data-k="0">A. Screen readers can understand the page structure</button><button class="opt" data-k="1">B. Search engines can more easily understand the content</button><button class="opt" data-k="2">C. Information is easier to convey to users with visual impairments</button><button class="opt" data-k="3">D. The display speed of a page necessarily becomes faster</button>
-<div class="ans"><b>Answer:</b> D The display speed of a page necessarily becomes faster</div></div>
+<div class="ans"><b>Answer:</b> D The display speed of a page necessarily becomes faster<div class="why"><b>Why</b><p>The book&#x27;s benefit table lists accessibility and SEO, and its out-of-curriculum note says semantic HTML does not guarantee a faster page, so the speed claim is the one that does not belong. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183 and p184</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-030</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Why is responsive design needed?</p><button class="opt" data-k="0">A. Because websites are accessed from various devices such as PCs, smartphones and tablets</button><button class="opt" data-k="1">B. To add behavior to web pages</button><button class="opt" data-k="2">C. To encrypt data</button><button class="opt" data-k="3">D. To store data</button>
-<div class="ans"><b>Answer:</b> A Because websites are accessed from various devices such as PCs, smartphones and tablets</div></div>
+<div class="ans"><b>Answer:</b> A Because websites are accessed from various devices such as PCs, smartphones and tablets<div class="why"><b>Why</b><p>The book says responsive design is needed because websites are accessed from various devices such as PCs, smartphones and tablets. Source: Explanation Book, Lesson 3-3, Part B (responsive design), p183 and p186</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-031</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which describes a framework?</p><button class="opt" data-k="0">A. A language that defines the structure of a page</button><button class="opt" data-k="1">B. A structure that makes web application development more efficient</button><button class="opt" data-k="2">C. A technology for encrypting data</button><button class="opt" data-k="3">D. A design concept for different screen sizes</button>
-<div class="ans"><b>Answer:</b> B A structure that makes web application development more efficient</div></div>
+<div class="ans"><b>Answer:</b> B A structure that makes web application development more efficient<div class="why"><b>Why</b><p>The book defines a framework as a structure providing commonly used functions and components that makes web application development more efficient. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186 and p188</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-032</b><span>Lesson 3-3</span>
@@ -2180,121 +2163,109 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-033</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which tags are semantic HTML elements that help a screen reader understand a page?</p><button class="opt" data-k="0">A. &lt;header&gt;, &lt;nav&gt; and &lt;main&gt;</button><button class="opt" data-k="1">B. Plain boxes only</button><button class="opt" data-k="2">C. Only colors</button><button class="opt" data-k="3">D. Only images</button>
-<div class="ans"><b>Answer:</b> A &lt;header&gt;, &lt;nav&gt; and &lt;main&gt;</div></div>
+<div class="ans"><b>Answer:</b> A &lt;header&gt;, &lt;nav&gt; and &lt;main&gt;<div class="why"><b>Why</b><p>The book names the semantic tags: header at the top, nav for navigation, main for the body, footer at the bottom, and says screen readers then understand the structure. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q3.3-034</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which of the following is an example of a framework named in the lesson?</p><button class="opt" data-k="0">A. HTTP</button><button class="opt" data-k="1">B. JSON</button><button class="opt" data-k="2">C. GET</button><button class="opt" data-k="3">D. React</button>
-<div class="ans"><b>Answer:</b> D React</div></div>
+<div class="ans"><b>Answer:</b> D React<div class="why"><b>Why</b><p>The book&#x27;s framework table names React, Vue and Next.js, with React developed by Meta. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-035</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): CSS is the technology that adds behavior to a web page.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s common-mistakes box marks &quot;CSS adds behavior to the page&quot; as wrong: CSS specifies appearance and JavaScript adds behavior. Source: Explanation Book, Lesson 3-3, Part A (HTML, CSS and JavaScript), p182</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-036</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Using a framework removes the need to write all code from scratch and allows efficient development.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="3-3"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q3.3-037</b><span>Lesson 3-3</span>
-<span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each role to the technology: (a) defines the structure of a web page; (b) specifies its appearance; (c) adds behavior and interactivity. [1]</p><button class="opt" data-k="0">A. HTML</button><button class="opt" data-k="1">B. CSS</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> a-A, b-B, c-C (3)</div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="3-3"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q3.3-038</b><span>Lesson 3-3</span>
-<span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each task to the technology: (a) describing headings and paragraphs; (b) changing the color and size of text; (c) updating part of the screen when a button is pressed; (d) placing images and links. [1]</p><button class="opt" data-k="0">A. HTML</button><button class="opt" data-k="1">B. CSS</button><button class="opt" data-k="2">C. JavaScript</button>
-<div class="ans"><b>Answer:</b> a-A, b-B, c-C, d-A (4)</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book says a framework provides ready-made functions and components, so developers do not need to write all code from scratch. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-048</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which HTML element commonly defines the header of a page?</p><button class="opt" data-k="0">A. &lt;main&gt;</button><button class="opt" data-k="1">B. &lt;nav&gt;</button><button class="opt" data-k="2">C. &lt;header&gt;</button><button class="opt" data-k="3">D. &lt;footer&gt;</button>
-<div class="ans"><b>Answer:</b> C &lt;header&gt;</div></div>
+<div class="ans"><b>Answer:</b> C &lt;header&gt;<div class="why"><b>Why</b><p>The book&#x27;s semantic tag list puts header at the top of the page. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-049</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which element is commonly used for navigation?</p><button class="opt" data-k="0">A. &lt;main&gt;</button><button class="opt" data-k="1">B. &lt;nav&gt;</button><button class="opt" data-k="2">C. &lt;header&gt;</button><button class="opt" data-k="3">D. &lt;footer&gt;</button>
-<div class="ans"><b>Answer:</b> B &lt;nav&gt;</div></div>
+<div class="ans"><b>Answer:</b> B &lt;nav&gt;<div class="why"><b>Why</b><p>The book&#x27;s semantic tag list gives nav the job of navigation. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-050</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is accessibility?</p><button class="opt" data-k="0">A. Making the Internet faster</button><button class="opt" data-k="1">B. Making a page usable by everyone, including people with impairments</button><button class="opt" data-k="2">C. Improving website colors</button><button class="opt" data-k="3">D. Creating the server</button>
-<div class="ans"><b>Answer:</b> B Making a page usable by everyone, including people with impairments</div></div>
+<div class="ans"><b>Answer:</b> B Making a page usable by everyone, including people with impairments<div class="why"><b>Why</b><p>The book&#x27;s accessibility benefit says screen readers can understand the page, so people with visual impairments get the information. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-051</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What does SEO stand for?</p><button class="opt" data-k="0">A. Interface design</button><button class="opt" data-k="1">B. Server programming</button><button class="opt" data-k="2">C. Search Engine Optimization</button><button class="opt" data-k="3">D. Network security</button>
-<div class="ans"><b>Answer:</b> C Search Engine Optimization</div></div>
+<div class="ans"><b>Answer:</b> C Search Engine Optimization<div class="why"><b>Why</b><p>The book gives SEO as Search Engine Optimization, meaning search engines understand the content. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183 and p185</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q3.3-052</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is a benefit of using frameworks?</p><button class="opt" data-k="0">A. Increasing repetitive work</button><button class="opt" data-k="1">B. Eliminating CSS</button><button class="opt" data-k="2">C. Eliminating HTML</button><button class="opt" data-k="3">D. Reducing repetitive work in development</button>
-<div class="ans"><b>Answer:</b> D Reducing repetitive work in development</div></div>
+<div class="ans"><b>Answer:</b> D Reducing repetitive work in development<div class="why"><b>Why</b><p>The book says a framework supplies commonly used functions and components in advance, which makes development more efficient and removes the need to write all code from scratch. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-053</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which approach prioritizes small screens such as smartphones from the design stage?</p><button class="opt" data-k="0">A. Mobile-first</button><button class="opt" data-k="1">B. Desktop-only</button><button class="opt" data-k="2">C. Print-first</button><button class="opt" data-k="3">D. Server-first</button>
-<div class="ans"><b>Answer:</b> A Mobile-first</div></div>
+<div class="ans"><b>Answer:</b> A Mobile-first<div class="why"><b>Why</b><p>The book defines mobile-first as designing for small screens first. Source: Explanation Book, Lesson 3-3, Part B (responsive design), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-054</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): &lt;nav&gt; is commonly used for the main content.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s semantic tag list gives nav the job of navigation and main the body of the page, so nav is not the main content. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-055</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Semantic HTML guarantees a higher search ranking.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s note says semantic HTML helps search engines understand the page but does not guarantee a higher rank. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML), p184</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-056</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Responsive design is intended only for computers.</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book defines responsive design as adjusting the layout to different screen sizes across PC, smartphone and tablet. Source: Explanation Book, Lesson 3-3, Part B (responsive design), p183</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-060</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. page has correct headings and colors but a button does not update a counter. What is investigated first? A HTML structure</button><button class="opt" data-k="1">B. JavaScript, which controls behavior</button><button class="opt" data-k="2">C. CSS colors</button><button class="opt" data-k="3">D. The database</button>
+<p class="stem">A page has correct headings and colors but a button does not update a counter. What is investigated first?</p><button class="opt" data-k="0">A. HTML structure</button><button class="opt" data-k="1">B. JavaScript, which controls behavior</button><button class="opt" data-k="2">C. CSS colors</button><button class="opt" data-k="3">D. The database</button>
 <div class="ans"><b>Answer:</b> B JavaScript, which controls behavior<div class="why"><b>Why</b><p>A HTML: Structure (skeleton) (L3-3)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q3.3-061</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. site uses &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;. What can be concluded and what cannot? A It makes the layout adapt to phones; it does not help screen readers</button><button class="opt" data-k="1">B. Nothing can be concluded</button><button class="opt" data-k="2">C. It protects the database</button><button class="opt" data-k="3">D. Screen readers and search engines understand the structure better; it does not make the layout adapt to phones</button>
-<div class="ans"><b>Answer:</b> D Screen readers and search engines understand the structure better; it does not make the layout adapt to phones</div></div>
+<p class="stem">A site uses &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;. What can be concluded and what cannot?</p><button class="opt" data-k="0">A. It makes the layout adapt to phones; it does not help screen readers</button><button class="opt" data-k="1">B. Nothing can be concluded</button><button class="opt" data-k="2">C. It protects the database</button><button class="opt" data-k="3">D. Screen readers and search engines understand the structure better; it does not make the layout adapt to phones</button>
+<div class="ans"><b>Answer:</b> D Screen readers and search engines understand the structure better; it does not make the layout adapt to phones<div class="why"><b>Why</b><p>The book&#x27;s benefits of semantic HTML are accessibility, because screen readers understand the structure, and SEO; the responsive layout is a separate concept that adjusts to screen size. Source: Explanation Book, Lesson 3-3, Part B (semantic HTML and responsive design), p183 and p184</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q3.3-062</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem"></p><button class="opt" data-k="0">A. club site must be easy on a phone first and then adapt to larger screens. Which approach is this? A Desktop-only design</button><button class="opt" data-k="1">B. Backend design</button><button class="opt" data-k="2">C. Mobile-first with responsive design</button><button class="opt" data-k="3">D. Database design</button>
+<p class="stem">A club site must be easy on a phone first and then adapt to larger screens. Which approach is this?</p><button class="opt" data-k="0">A. Desktop-only design</button><button class="opt" data-k="1">B. Backend design</button><button class="opt" data-k="2">C. Mobile-first with responsive design</button><button class="opt" data-k="3">D. Database design</button>
 <div class="ans"><b>Answer:</b> C Mobile-first with responsive design<div class="why"><b>Why</b><p>B Backend: Server-side processing; decides; not visible (L3-1) · D Database: Organizes, stores and manages data (L3-1)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q3.3-063</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which tool suits a large web application needing efficient partial updates and faster page display?</p><button class="opt" data-k="0">A. Plain HTML only</button><button class="opt" data-k="1">B. Vue only</button><button class="opt" data-k="2">C. CSS only</button><button class="opt" data-k="3">D. Next.js</button>
-<div class="ans"><b>Answer:</b> D Next.js</div></div>
+<div class="ans"><b>Answer:</b> D Next.js<div class="why"><b>Why</b><p>The book&#x27;s framework table says Next.js includes React features plus mechanisms that speed up page display. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q3.3-064</b><span>Lesson 3-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which tool suits a simple application built gradually from small features?</p><button class="opt" data-k="0">A. Next.js</button><button class="opt" data-k="1">B. Vue</button><button class="opt" data-k="2">C. A database</button><button class="opt" data-k="3">D. A firewall</button>
-<div class="ans"><b>Answer:</b> B Vue</div></div>
+<div class="ans"><b>Answer:</b> B Vue<div class="why"><b>Why</b><p>The book&#x27;s framework table says Vue has a simple structure and lets web applications be built step by step from small features. Source: Explanation Book, Lesson 3-3, Part C (frameworks), p186</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="3-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q3.3-065</b><span>Lesson 3-3</span>
@@ -3434,6 +3405,18 @@ data-type="mcq" data-correct="1" data-wrong="">
 <div class="ea"><b>Model answer</b><p>(a) frontend (b) backend (c) database</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
 <div class="ecard" data-les="3-1">
+<div class="emeta"><b>Q3.1-042</b><span>Lesson 3-1</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each description to its tier: (a) server-side processing that users do not see; (b) the screen users interact with directly; (c) organizes, stores and manages data. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-B, b-A, c-C (3)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="3-1">
+<div class="emeta"><b>Q3.1-043</b><span>Lesson 3-1</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Assign each to a tier of an e-commerce site: (a) product listing page; (b) stock checking; (c) storage of customer information; (d) cart screen; (e) payment processing; (f) storage of order history. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-A, b-B, c-C, d-A, e-B, f-C (6)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="3-1">
 <div class="emeta"><b>Q3.1-044</b><span>Lesson 3-1</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">What is a web application? Name its three tiers.</div>
@@ -3590,6 +3573,12 @@ data-type="mcq" data-correct="1" data-wrong="">
 <div class="ea"><b>Model answer</b><p>B POST</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
 <div class="ecard" data-les="3-2">
+<div class="emeta"><b>Q3.2-036</b><span>Lesson 3-2</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each description to the term: (a) the protocol for exchanging data between web browsers and servers; (b) a system for exchanging data between different pieces of software; (c) HTTP with added encryption. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-A, b-B, c-C (3)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="3-2">
 <div class="emeta"><b>Q3.2-037</b><span>Lesson 3-2</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">Match each operation to its HTTP method: (a) displaying a web page; (b) submitting a login form; (c) displaying search results; (d) submitting a contact form. [A GET B POST]</div>
@@ -3720,6 +3709,18 @@ data-type="mcq" data-correct="1" data-wrong="">
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">Web pages are mainly composed of (a), which defines the structure; (b), which specifies the appearance; and (c), which adds behavior and interactivity. Adjusting the layout to different screen sizes is called (d). Fill in (a)-(d).</div>
 <div class="ea"><b>Model answer</b><p>(a) HTML (b) CSS (c) JavaScript (d) responsive design</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="3-3">
+<div class="emeta"><b>Q3.3-037</b><span>Lesson 3-3</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each role to the technology: (a) defines the structure of a web page; (b) specifies its appearance; (c) adds behavior and interactivity. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-A, b-B, c-C (3)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="3-3">
+<div class="emeta"><b>Q3.3-038</b><span>Lesson 3-3</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each task to the technology: (a) describing headings and paragraphs; (b) changing the color and size of text; (c) updating part of the screen when a button is pressed; (d) placing images and links. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-A, b-B, c-C, d-A (4)</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
 <div class="ecard" data-les="3-3">
 <div class="emeta"><b>Q3.3-039</b><span>Lesson 3-3</span>

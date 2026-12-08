@@ -151,6 +151,7 @@ color:var(--ink);border-radius:10px;padding:9px 14px;margin:6px 0;font:inherit;f
 .ans{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:9px;font-size:14.5px;color:var(--ink2)}
 .q.done .ans{display:block}
 .why{margin-top:9px;border-left:3px solid var(--accent);padding-left:11px}
+.wnote{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8a6d1f;border:1px solid #d8c48a;border-radius:999px;padding:1px 7px;margin-left:8px;vertical-align:1px}
 .why b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
 .why p{margin:0 0 4px;color:var(--ink2);font-size:14px;line-height:1.6}
 .why .wn{border-top:1px dashed var(--line);padding-top:5px;color:var(--warn)}
@@ -248,12 +249,12 @@ footer.credits a{color:var(--accent)}
 <span class="chip">3 lessons</span>
 <span class="chip">422 explanation blocks</span>
 <span class="chip">81 with the book's Arabic</span>
-<span class="chip">117 objective questions</span>
-<span class="chip">67 essay questions</span>
+<span class="chip">136 objective questions</span>
+<span class="chip">68 essay questions</span>
 
 <span class="chip">24 flashcards</span>
 </div></div>
-<section id="view-home" class="view"><div class="homegrid"><div class="lcard"><div class="ln">Lesson 1</div><h3>Security Technologies</h3><div class="lchips"><span class="chip">156 blocks</span><span class="chip">40 questions</span><span class="chip">24 essays</span><span class="chip">8 flashcards</span></div><div class="lgo"><button class="go" data-les="1" data-v="explain">Explanation</button><button class="go" data-les="1" data-v="questions">Questions</button><button class="go" data-les="1" data-v="essays">Essays</button><button class="go" data-les="1" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 2</div><h3>Network Security</h3><div class="lchips"><span class="chip">130 blocks</span><span class="chip">39 questions</span><span class="chip">22 essays</span><span class="chip">8 flashcards</span></div><div class="lgo"><button class="go" data-les="2" data-v="explain">Explanation</button><button class="go" data-les="2" data-v="questions">Questions</button><button class="go" data-les="2" data-v="essays">Essays</button><button class="go" data-les="2" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 3</div><h3>Incident Response and Risk</h3><div class="lchips"><span class="chip">136 blocks</span><span class="chip">38 questions</span><span class="chip">21 essays</span><span class="chip">8 flashcards</span></div><div class="lgo"><button class="go" data-les="3" data-v="explain">Explanation</button><button class="go" data-les="3" data-v="questions">Questions</button><button class="go" data-les="3" data-v="essays">Essays</button><button class="go" data-les="3" data-v="cards">Flashcards</button></div></div></div></section>
+<section id="view-home" class="view"><div class="homegrid"><div class="lcard"><div class="ln">Lesson 1</div><h3>Security Technologies</h3><div class="lchips"><span class="chip">156 blocks</span><span class="chip">47 questions</span><span class="chip">26 essays</span><span class="chip">8 flashcards</span></div><div class="lgo"><button class="go" data-les="1" data-v="explain">Explanation</button><button class="go" data-les="1" data-v="questions">Questions</button><button class="go" data-les="1" data-v="essays">Essays</button><button class="go" data-les="1" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 2</div><h3>Network Security</h3><div class="lchips"><span class="chip">130 blocks</span><span class="chip">43 questions</span><span class="chip">24 essays</span><span class="chip">8 flashcards</span></div><div class="lgo"><button class="go" data-les="2" data-v="explain">Explanation</button><button class="go" data-les="2" data-v="questions">Questions</button><button class="go" data-les="2" data-v="essays">Essays</button><button class="go" data-les="2" data-v="cards">Flashcards</button></div></div><div class="lcard"><div class="ln">Lesson 3</div><h3>Incident Response and Risk</h3><div class="lchips"><span class="chip">136 blocks</span><span class="chip">41 questions</span><span class="chip">23 essays</span><span class="chip">8 flashcards</span></div><div class="lgo"><button class="go" data-les="3" data-v="explain">Explanation</button><button class="go" data-les="3" data-v="questions">Questions</button><button class="go" data-les="3" data-v="essays">Essays</button><button class="go" data-les="3" data-v="cards">Flashcards</button></div></div></div></section>
 <section id="view-explain" class="view hidden">
 <div class="lesson" data-lesson="1"><div class="lt"><span class="n">Lesson 1</span><h2>Security Technologies</h2><button class="clearhl" data-lesson="1">Clear highlights</button></div></div>
 <details class="intro"><summary>Lesson intro · what you will learn and what to remember (2)</summary>
@@ -1612,11 +1613,23 @@ data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;This is the b
 <p class="stem">Choose the one that is NOT an appropriate description of combinations of security technologies.</p><button class="opt" data-k="0">A. Encryption prevents content being read by third parties.</button><button class="opt" data-k="1">B. Digital signatures improve communication speed.</button><button class="opt" data-k="2">C. Digital certificates verify the partner is authentic.</button><button class="opt" data-k="3">D. Combining technologies addresses various threats.</button>
 <div class="ans"><b>Answer:</b> B Digital signatures improve communication speed<div class="why"><b>Why</b><p>The book gives digital signatures the job of detecting tampering or sender impersonation, never of making communication faster, so this statement is the wrong one.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="3" data-wrong="">
+<div class="meta"><b>Q2.1-019</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">Choose the best match. A password is leaked and unauthorized login occurs.</p><button class="opt" data-k="0">A. Encryption</button><button class="opt" data-k="1">B. Digital signature</button><button class="opt" data-k="2">C. Digital certificate</button><button class="opt" data-k="3">D. Multi-factor authentication</button>
+<div class="ans"><b>Answer:</b> D Multi-factor authentication</div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Encryption stops third parties reading the content; it does not tell you the data was changed.&quot;, &quot;2&quot;: &quot;A digital certificate verifies the partner&#x27;s identity, not whether the data itself changed.&quot;, &quot;3&quot;: &quot;Multi-factor authentication protects logins, not data travelling over the connection.&quot;}">
 <div class="meta"><b>Q2.1-020</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. Data is altered during communication. [1]</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate,</button><button class="opt" data-k="3">D. Multi-factor authentication</button>
 <div class="ans"><b>Answer:</b> B Digital signature<div class="why"><b>Why</b><p>A digital signature is what detects tampering or sender impersonation, so altered data is caught by it.</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.1-021</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">Choose the best match. A user is led to a fake website.</p><button class="opt" data-k="0">A. Encryption</button><button class="opt" data-k="1">B. Digital signature</button><button class="opt" data-k="2">C. Digital certificate</button><button class="opt" data-k="3">D. Multi-factor authentication</button>
+<div class="ans"><b>Answer:</b> C Digital certificate</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;A digital signature detects tampering and impersonation; it does not stop the content being read.&quot;, &quot;2&quot;: &quot;A digital certificate proves the partner is authentic; it does not hide the content.&quot;, &quot;3&quot;: &quot;Multi-factor authentication guards account logins, not the data in transit.&quot;}">
 <div class="meta"><b>Q2.1-022</b><span>Lesson 2-1</span>
@@ -1646,7 +1659,7 @@ data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.1-026</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Why is common-key cryptography used for the data itself in HTTPS?</p><button class="opt" data-k="0">A. It needs no key</button><button class="opt" data-k="1">B. It verifies the server certificate</button><button class="opt" data-k="2">C. It exchanges large amounts of data quickly</button><button class="opt" data-k="3">D. It replaces the certificate authority</button>
-<div class="ans"><b>Answer:</b> C It exchanges large amounts of data quickly</div></div>
+<div class="ans"><b>Answer:</b> C It exchanges large amounts of data quickly<div class="why"><b>Why</b><p>The book&#x27;s why box says public-key shares the key safely but is slow, while common-key is fast, so common-key carries the data. Source: Explanation Book, Lesson 2-1, Part A (why HTTPS uses both kinds of cryptography), p85</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.1-027</b><span>Lesson 2-1</span>
@@ -1660,59 +1673,65 @@ data-type="mcq" data-correct="0" data-wrong="">
 <p class="stem">Which technology detects data tampering and prevents the sender from denying having sent the data?</p><button class="opt" data-k="0">A. Digital signature</button><button class="opt" data-k="1">B. Encryption</button><button class="opt" data-k="2">C. Digital certificate</button><button class="opt" data-k="3">D. One-time password</button>
 <div class="ans"><b>Answer:</b> A Digital signature<div class="why"><b>Why</b><p>C Digital certificate: Verifies that the communication partner is authentic. (L2-1)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.1-029</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A fingerprint used for login belongs to which of the three factors of authentication?</p><button class="opt" data-k="0">A. Knowledge</button><button class="opt" data-k="1">B. Possession</button><button class="opt" data-k="2">C. Biometric</button><button class="opt" data-k="3">D. Certificate</button>
+<div class="ans"><b>Answer:</b> C Biometric<div class="why"><b>Why</b><p>D Certificate: Shows the website is genuine (L2-1)</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-030</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which login combination is multi-factor authentication?</p><button class="opt" data-k="0">A. A password and a second password</button><button class="opt" data-k="1">B. A password and a one-time code sent to a smartphone</button><button class="opt" data-k="2">C. A password and a PIN</button><button class="opt" data-k="3">D. Two security questions</button>
-<div class="ans"><b>Answer:</b> B A password and a one-time code sent to a smartphone</div></div>
+<div class="ans"><b>Answer:</b> B A password and a one-time code sent to a smartphone<div class="why"><b>Why</b><p>The book defines MFA as combining two or more different factors, and its banking example is a password (knowledge) plus a one-time password (possession). A second password, a PIN or two security questions are all knowledge, the same factor twice. Source: Explanation Book, Lesson 2-1, Part B (authentication and MFA), p86 and p87</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.1-031</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which threat is HTTPS NOT designed to protect against by itself?</p><button class="opt" data-k="0">A. Eavesdropping</button><button class="opt" data-k="1">B. Tampering</button><button class="opt" data-k="2">C. Impersonation</button><button class="opt" data-k="3">D. Private data being read from an unprotected storage system</button>
-<div class="ans"><b>Answer:</b> D Private data being read from an unprotected storage system</div></div>
+<div class="ans"><b>Answer:</b> D Private data being read from an unprotected storage system<div class="why"><b>Why</b><p>The book lists the three protections HTTPS gives: encryption against eavesdropping, tamper detection, and verification of the partner against impersonation. Reading private data out of an unprotected storage system is not one of them. Source: Explanation Book, Lesson 2-1, Part A (how HTTPS works), p83</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-032</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">In HTTPS, who creates the common key used for communication?</p><button class="opt" data-k="0">A. The browser</button><button class="opt" data-k="1">B. The certificate authority</button><button class="opt" data-k="2">C. The server administrator</button><button class="opt" data-k="3">D. The user typing a password</button>
-<div class="ans"><b>Answer:</b> A The browser</div></div>
+<div class="ans"><b>Answer:</b> A The browser<div class="why"><b>Why</b><p>The book&#x27;s handshake table says the browser creates the common key for communication, encrypts it with the server&#x27;s public key and sends it. Source: Explanation Book, Lesson 2-1, Part A (how HTTPS works), p83</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.1-033</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A smart card plus fingerprint is used to log in to a company laptop. Which factors are combined?</p><button class="opt" data-k="0">A. Knowledge and possession</button><button class="opt" data-k="1">B. Knowledge and biometric</button><button class="opt" data-k="2">C. Possession and biometric</button><button class="opt" data-k="3">D. Two possession factors</button>
+<div class="ans"><b>Answer:</b> C Possession and biometric</div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="1" data-wrong="">
+<div class="meta"><b>Q2.1-034</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A login uses a password and an answer to a security question. Why is this not multi-factor authentication?</p><button class="opt" data-k="0">A. It uses no secret</button><button class="opt" data-k="1">B. Both are knowledge factors</button><button class="opt" data-k="2">C. Both are biometric factors</button><button class="opt" data-k="3">D. It cannot be submitted online</button>
+<div class="ans"><b>Answer:</b> B Both are knowledge factors</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.1-035</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which statement about the padlock in the browser address bar is the most careful?</p><button class="opt" data-k="0">A. It proves the shop is honest</button><button class="opt" data-k="1">B. It means no data is ever sent</button><button class="opt" data-k="2">C. It proves the products are good quality</button><button class="opt" data-k="3">D. It indicates the connection is protected, not that the business is trustworthy</button>
-<div class="ans"><b>Answer:</b> D It indicates the connection is protected, not that the business is trustworthy</div></div>
+<div class="ans"><b>Answer:</b> D It indicates the connection is protected, not that the business is trustworthy<div class="why"><b>Why</b><p>The book&#x27;s common-mistakes box says a padlock does not mean the site is honest: HTTPS protects the connection, it does not prove the site&#x27;s claims are true. Source: Explanation Book, Lesson 2-1, Part A (how HTTPS works), p84</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-036</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): HTTPS exchanges all data using public-key cryptography. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s common-mistakes box marks &quot;HTTPS sends all data with public-key cryptography&quot; as wrong: public-key shares the key and common-key carries the data. Source: Explanation Book, Lesson 2-1, Part A (how HTTPS works), p84</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-037</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Setting two passwords is an example of multi-factor authentication. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q2.1-038</b><span>Lesson 2-1</span>
-<span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each need to the most appropriate security technology: (a) prevent communication content from being read by third parties; (b) verify that data has not been altered; (c) verify that the partner is authentic. [1]</p><button class="opt" data-k="0">A. Encryption</button><button class="opt" data-k="1">B. Digital signature</button><button class="opt" data-k="2">C. Digital certificate</button>
-<div class="ans"><b>Answer:</b> a-A, b-B, c-C (3)</div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q2.1-039</b><span>Lesson 2-1</span>
-<span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each service to the authentication used: (a) online banking; (b) company laptop login; (c) online shopping. [1]</p><button class="opt" data-k="0">A. Smart card + fingerprint</button><button class="opt" data-k="1">B. Password + one-time code from 3-D Secure</button><button class="opt" data-k="2">C. Password + one-time password</button>
-<div class="ans"><b>Answer:</b> a-C, b-A, c-B (3)</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book says two passwords are both knowledge factors, so it is two-step authentication with the same factor, not multi-factor. Source: Explanation Book, Lesson 2-1, Part B (authentication and MFA), p87</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-050</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which statement about non-repudiation is correct?</p><button class="opt" data-k="0">A. The sender cannot deny having sent the data</button><button class="opt" data-k="1">B. The receiver cannot read the data</button><button class="opt" data-k="2">C. The website cannot be accessed</button><button class="opt" data-k="3">D. The password cannot be changed</button>
-<div class="ans"><b>Answer:</b> A The sender cannot deny having sent the data</div></div>
+<div class="ans"><b>Answer:</b> A The sender cannot deny having sent the data<div class="why"><b>Why</b><p>The book&#x27;s technology table says the digital signature means the sender cannot deny sending, which is non-repudiation. Source: Explanation Book, Lesson 2-1, Part C (combining security technologies), p89</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.1-051</b><span>Lesson 2-1</span>
@@ -1724,13 +1743,13 @@ data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-052</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Why are several security technologies combined?</p><button class="opt" data-k="0">A. To make the system colorful</button><button class="opt" data-k="1">B. To address different threats at the same time</button><button class="opt" data-k="2">C. To remove the need for authentication</button><button class="opt" data-k="3">D. To shorten passwords</button>
-<div class="ans"><b>Answer:</b> B To address different threats at the same time</div></div>
+<div class="ans"><b>Answer:</b> B To address different threats at the same time<div class="why"><b>Why</b><p>The book&#x27;s enrichment note says one technology covers one threat, and its common-mistakes box says security comes from combining technologies. Source: Explanation Book, Lesson 2-1, Part C (combining security technologies), p89 and p90</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-053</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which threat can encryption help to prevent?</p><button class="opt" data-k="0">A. Eavesdropping</button><button class="opt" data-k="1">B. Hardware failure</button><button class="opt" data-k="2">C. Forgetting a password</button><button class="opt" data-k="3">D. Unauthorized login only</button>
-<div class="ans"><b>Answer:</b> A Eavesdropping</div></div>
+<div class="ans"><b>Answer:</b> A Eavesdropping<div class="why"><b>Why</b><p>The book&#x27;s remember line pairs eavesdropping with encryption: encryption prevents content being read by third parties. Source: Explanation Book, Lesson 2-1, Part C (combining security technologies), p89</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-054</b><span>Lesson 2-1</span>
@@ -1742,43 +1761,67 @@ data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-055</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">For which pair are the factors knowledge and biometric?</p><button class="opt" data-k="0">A. Password and one-time password</button><button class="opt" data-k="1">B. Password and fingerprint</button><button class="opt" data-k="2">C. Face recognition and smart card</button><button class="opt" data-k="3">D. Password and SMS</button>
-<div class="ans"><b>Answer:</b> B Password and fingerprint</div></div>
+<div class="ans"><b>Answer:</b> B Password and fingerprint<div class="why"><b>Why</b><p>The book&#x27;s factor table puts a password under knowledge and a fingerprint under biometric. Source: Explanation Book, Lesson 2-1, Part B (authentication and MFA), p86</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.1-056</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Face recognition plus a smart card combine which factors?</p><button class="opt" data-k="0">A. Knowledge and possession</button><button class="opt" data-k="1">B. Knowledge and biometric</button><button class="opt" data-k="2">C. Biometric and possession</button><button class="opt" data-k="3">D. Two knowledge factors</button>
-<div class="ans"><b>Answer:</b> C Biometric and possession</div></div>
+<div class="ans"><b>Answer:</b> C Biometric and possession<div class="why"><b>Why</b><p>The book&#x27;s factor table puts face recognition under biometric and a smart card under possession. Source: Explanation Book, Lesson 2-1, Part B (authentication and MFA), p86</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-057</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What does the browser do with the digital certificate when shopping online?</p><button class="opt" data-k="0">A. It confirms the destination is the genuine shopping site</button><button class="opt" data-k="1">B. It creates a new password</button><button class="opt" data-k="2">C. It sends a fingerprint</button><button class="opt" data-k="3">D. It removes encryption</button>
-<div class="ans"><b>Answer:</b> A It confirms the destination is the genuine shopping site</div></div>
+<div class="ans"><b>Answer:</b> A It confirms the destination is the genuine shopping site<div class="why"><b>Why</b><p>The book&#x27;s handshake stage one says the browser checks the server through a certificate authority, so the certificate confirms the destination is the genuine site. Source: Explanation Book, Lesson 2-1, Part A (how HTTPS works), p83</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.1-059</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): HTTPS is HTTP over a secure TLS connection. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book defines HTTPS as a protocol that adds TLS encryption to HTTP. Source: Explanation Book, Lesson 2-1, Part A (how HTTPS works), p83</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-060</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): With HTTPS the browser does not verify the certificate. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s handshake stage one has the browser check the server&#x27;s digital certificate through a certificate authority. Source: Explanation Book, Lesson 2-1, Part A (how HTTPS works), p83</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.1-066</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A browser has verified a site certificate and encrypted a common key with the server public key. Who can read that key, and why?</p><button class="opt" data-k="0">A. Anyone, because the public key is public</button><button class="opt" data-k="1">B. Only the browser, because it created the key</button><button class="opt" data-k="2">C. Only the server, because only its private key can decrypt it</button><button class="opt" data-k="3">D. Only the certificate authority</button>
+<div class="ans"><b>Answer:</b> C Only the server, because only its private key can decrypt it</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-067</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Why does HTTPS not use public-key cryptography for all the data?</p><button class="opt" data-k="0">A. It cannot encrypt anything</button><button class="opt" data-k="1">B. It is slow for large amounts of data, so it is used only to share the common key safely</button><button class="opt" data-k="2">C. It is less secure than common-key</button><button class="opt" data-k="3">D. It needs no keys</button>
-<div class="ans"><b>Answer:</b> B It is slow for large amounts of data, so it is used only to share the common key safely</div></div>
+<div class="ans"><b>Answer:</b> B It is slow for large amounts of data, so it is used only to share the common key safely<div class="why"><b>Why</b><p>The book&#x27;s why box says public-key cryptography shares the key safely but is slow, so it is used only for the handshake and the fast common-key method carries the data. Source: Explanation Book, Lesson 2-1, Part A (why HTTPS uses both kinds of cryptography), p85</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="0" data-wrong="">
+<div class="meta"><b>Q2.1-068</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A login needs a password and a security question. A student says this is multi-factor authentication. Evaluate.</p><button class="opt" data-k="0">A. Incorrect: both are knowledge factors, so it is not two different categories</button><button class="opt" data-k="1">B. Correct: two items means MFA</button><button class="opt" data-k="2">C. Correct: questions are possession</button><button class="opt" data-k="3">D. Incorrect: a password is possession</button>
+<div class="ans"><b>Answer:</b> A Incorrect: both are knowledge factors, so it is not two different categories</div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="3" data-wrong="">
+<div class="meta"><b>Q2.1-069</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A user&#x27;s password leaks, but the account is not opened. Which setup explains this?</p><button class="opt" data-k="0">A. A longer URL</button><button class="opt" data-k="1">B. A faster server</button><button class="opt" data-k="2">C. A bigger screen</button><button class="opt" data-k="3">D. A second factor such as a one-time code on the user&#x27;s smartphone was required</button>
+<div class="ans"><b>Answer:</b> D A second factor such as a one-time code on the user&#x27;s smartphone was required</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.1-070</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">An order is received with a digital signature, but verification fails. What is the most reasonable conclusion?</p><button class="opt" data-k="0">A. The data is surely correct</button><button class="opt" data-k="1">B. The data may have been altered or the sender may not be genuine</button><button class="opt" data-k="2">C. The server is down</button><button class="opt" data-k="3">D. The certificate is expired and nothing else</button>
-<div class="ans"><b>Answer:</b> B The data may have been altered or the sender may not be genuine</div></div>
+<div class="ans"><b>Answer:</b> B The data may have been altered or the sender may not be genuine<div class="why"><b>Why</b><p>The book says the digital signature detects tampering or sender impersonation, so a signature that fails verification means the data may have been altered or the sender may not be genuine. Source: Explanation Book, Lesson 2-1, Part C (combining security technologies), p89</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-1"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.1-071</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A sender later says &quot;I never sent that order&quot;. Which property of a digital signature prevents the denial?</p><button class="opt" data-k="0">A. Compression</button><button class="opt" data-k="1">B. Availability</button><button class="opt" data-k="2">C. Non-repudiation</button><button class="opt" data-k="3">D. Encryption of the title</button>
+<div class="ans"><b>Answer:</b> C Non-repudiation</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;A DMZ is about separation, not speed; the book never gives it a performance role.&quot;, &quot;1&quot;: &quot;That is the book&#x27;s common mistake about the DMZ: it separates public servers from the internal network, it does not expose everything.&quot;, &quot;3&quot;: &quot;Detecting and removing viruses is an endpoint measure (antivirus), not a DMZ.&quot;}">
 <div class="meta"><b>Q2.2-001</b><span>Lesson 2-2</span>
@@ -1816,11 +1859,23 @@ data-type="truefalse" data-correct="0" data-wrong="">
 <p class="stem">Defense in depth is the concept of layering multiple security measures. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
 <div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book defines defense in depth as layering multiple measures so that even if one is breached, the next still protects the system.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
+data-type="mcq" data-correct="1" data-wrong="">
+<div class="meta"><b>Q2.2-007</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">Choose the best match. A technology that creates an encrypted virtual private line over the Internet for safe connection from a remote location</p><button class="opt" data-k="0">A. Firewall</button><button class="opt" data-k="1">B. VPN</button><button class="opt" data-k="2">C. DMZ</button>
+<div class="ans"><b>Answer:</b> B VPN</div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;A firewall allows or denies traffic by rules at the network entry point; it is not a zone for servers.&quot;, &quot;1&quot;: &quot;A VPN is an encrypted tunnel for remote connections, not a place to put public servers.&quot;}">
 <div class="meta"><b>Q2.2-008</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Choose the best match. An area where servers exposed to the outside are placed separately from the internal network [1]</p><button class="opt" data-k="0">A. Firewall,</button><button class="opt" data-k="1">B. VPN,</button><button class="opt" data-k="2">C. DMZ</button>
 <div class="ans"><b>Answer:</b> C DMZ<div class="why"><b>Why</b><p>The DMZ is the area where servers exposed to the outside, such as web and mail servers, are placed separately from the internal network.</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
+data-type="mcq" data-correct="0" data-wrong="">
+<div class="meta"><b>Q2.2-009</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">Choose the best match. A system that allows or denies communication based on rules set in advance</p><button class="opt" data-k="0">A. Firewall</button><button class="opt" data-k="1">B. VPN</button><button class="opt" data-k="2">C. DMZ</button>
+<div class="ans"><b>Answer:</b> A Firewall</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Connecting safely from home to the organization&#x27;s network is the book&#x27;s remote work use of a VPN.&quot;, &quot;1&quot;: &quot;Connecting offices in different locations safely is the book&#x27;s branch-connection use of a VPN.&quot;, &quot;3&quot;: &quot;Encrypting communication on public Wi-Fi is exactly what the book says a VPN does, which is why it cuts the eavesdropping risk.&quot;}">
 <div class="meta"><b>Q2.2-015</b><span>Lesson 2-2</span>
@@ -1856,25 +1911,25 @@ data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.2-021</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which system allows or denies communication at the entry/exit point of a network based on rules set in advance?</p><button class="opt" data-k="0">A. VPN</button><button class="opt" data-k="1">B. DMZ</button><button class="opt" data-k="2">C. Antivirus software</button><button class="opt" data-k="3">D. Firewall</button>
-<div class="ans"><b>Answer:</b> D Firewall</div></div>
+<div class="ans"><b>Answer:</b> D Firewall<div class="why"><b>Why</b><p>The book defines a firewall as installed at the entry/exit point of a network, allowing or denying communication based on rules set in advance. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.2-022</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What does a VPN create over the Internet?</p><button class="opt" data-k="0">A. A copy of the internal database</button><button class="opt" data-k="1">B. An encrypted virtual private line (tunnel)</button><button class="opt" data-k="2">C. A zone for public servers</button><button class="opt" data-k="3">D. A list of allowed websites</button>
-<div class="ans"><b>Answer:</b> B An encrypted virtual private line (tunnel)</div></div>
+<div class="ans"><b>Answer:</b> B An encrypted virtual private line (tunnel)<div class="why"><b>Why</b><p>The book defines a VPN as creating an encrypted virtual private line, a tunnel, over the Internet. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.2-023</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Why is a public web server placed in a DMZ?</p><button class="opt" data-k="0">A. So that an attack on it cannot reach the internal network</button><button class="opt" data-k="1">B. So that no firewall is needed</button><button class="opt" data-k="2">C. So that everyone can edit the database</button><button class="opt" data-k="3">D. So that it needs no updates</button>
-<div class="ans"><b>Answer:</b> A So that an attack on it cannot reach the internal network</div></div>
+<div class="ans"><b>Answer:</b> A So that an attack on it cannot reach the internal network<div class="why"><b>Why</b><p>The book says a DMZ places public servers separately from the internal network so that if a public server is attacked, damage to the internal network is prevented. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.2-024</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which is NOT an appropriate use of a VPN?</p><button class="opt" data-k="0">A. Connecting safely from home to the organization network</button><button class="opt" data-k="1">B. Connecting offices in different locations safely</button><button class="opt" data-k="2">C. Automatically deleting files infected with viruses</button><button class="opt" data-k="3">D. Reducing eavesdropping on public Wi-Fi</button>
-<div class="ans"><b>Answer:</b> C Automatically deleting files infected with viruses</div></div>
+<div class="ans"><b>Answer:</b> C Automatically deleting files infected with viruses<div class="why"><b>Why</b><p>The book&#x27;s VPN uses are remote work, connecting branches, and encrypting communication so eavesdropping on public Wi-Fi is reduced. Its common-mistakes box marks &quot;a VPN deletes viruses&quot; as wrong, because antivirus protects endpoints. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103 and p104</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.2-025</b><span>Lesson 2-2</span>
@@ -1882,11 +1937,17 @@ data-type="mcq" data-correct="3" data-wrong="">
 <p class="stem">Which concept layers multiple security measures so that if one is breached the next still protects the system?</p><button class="opt" data-k="0">A. Zero trust</button><button class="opt" data-k="1">B. Perimeter</button><button class="opt" data-k="2">C. Common-key cryptography</button><button class="opt" data-k="3">D. Defense in depth</button>
 <div class="ans"><b>Answer:</b> D Defense in depth<div class="why"><b>Why</b><p>A Zero trust: Trust nothing, verify every access (L2-2) · B Perimeter: The old inside-is-safe boundary (L2-2)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
+data-type="mcq" data-correct="1" data-wrong="">
+<div class="meta"><b>Q2.2-026</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A laptop is already connected to the school&#x27;s internal network. What does zero trust require?</p><button class="opt" data-k="0">A. No further checks, because it is inside</button><button class="opt" data-k="1">B. Identity and permissions are still verified for each access</button><button class="opt" data-k="2">C. Administrator rights are granted automatically</button><button class="opt" data-k="3">D. The laptop is blocked from the internet</button>
+<div class="ans"><b>Answer:</b> B Identity and permissions are still verified for each access</div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.2-027</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Installing antivirus software and keeping the OS updated belongs to which layer of defense in depth?</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Endpoints</button><button class="opt" data-k="3">D. Server placement</button>
-<div class="ans"><b>Answer:</b> C Endpoints</div></div>
+<div class="ans"><b>Answer:</b> C Endpoints<div class="why"><b>Why</b><p>The book&#x27;s layer table puts antivirus and OS updates on the endpoints layer, layer 4. Source: Explanation Book, Lesson 2-2, Part B (defense in depth), p106</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.2-028</b><span>Lesson 2-2</span>
@@ -1894,113 +1955,119 @@ data-type="mcq" data-correct="0" data-wrong="">
 <p class="stem">Why has protecting only the perimeter become insufficient?</p><button class="opt" data-k="0">A. Cloud services and remote work have blurred the boundary between inside and outside</button><button class="opt" data-k="1">B. Firewalls no longer exist</button><button class="opt" data-k="2">C. VPNs have been banned</button><button class="opt" data-k="3">D. All servers are now public</button>
 <div class="ans"><b>Answer:</b> A Cloud services and remote work have blurred the boundary between inside and outside<div class="why"><b>Why</b><p>B Firewall: Allows or denies traffic by rules at entry/exit (L2-2)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
+data-type="mcq" data-correct="3" data-wrong="">
+<div class="meta"><b>Q2.2-029</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A remote worker uses a VPN but the laptop has unpatched software. What remains a problem?</p><button class="opt" data-k="0">A. The VPN has stopped working</button><button class="opt" data-k="1">B. The VPN removes the software</button><button class="opt" data-k="2">C. The tunnel is not encrypted</button><button class="opt" data-k="3">D. The endpoint may still be vulnerable</button>
+<div class="ans"><b>Answer:</b> D The endpoint may still be vulnerable</div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.2-030</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which design best matches zero trust?</p><button class="opt" data-k="0">A. Anyone inside the office network is trusted</button><button class="opt" data-k="1">B. Identity verification and permission checks are performed every time, even from inside</button><button class="opt" data-k="2">C. Only passwords are checked once a year</button><button class="opt" data-k="3">D. Public servers are placed inside the internal network</button>
-<div class="ans"><b>Answer:</b> B Identity verification and permission checks are performed every time, even from inside</div></div>
+<div class="ans"><b>Answer:</b> B Identity verification and permission checks are performed every time, even from inside<div class="why"><b>Why</b><p>The book defines zero trust as trusting no communication, even from inside the organisation, and verifying identity and permission every time. Source: Explanation Book, Lesson 2-2, Part C (zero trust), p109</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.2-031</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Blocking unauthorized communication with a firewall is which layer of defense in depth?</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Server placement</button><button class="opt" data-k="3">D. Endpoints</button>
-<div class="ans"><b>Answer:</b> A Network entry</div></div>
+<div class="ans"><b>Answer:</b> A Network entry<div class="why"><b>Why</b><p>The book&#x27;s layer table makes network entry, blocked by a firewall, layer 1. Source: Explanation Book, Lesson 2-2, Part B (defense in depth), p106</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.2-032</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which statement about a firewall is correct?</p><button class="opt" data-k="0">A. It encrypts files on every endpoint</button><button class="opt" data-k="1">B. It exposes all servers to the outside</button><button class="opt" data-k="2">C. It allows access to the web server but can deny direct external access to the database server</button><button class="opt" data-k="3">D. It replaces the VPN</button>
-<div class="ans"><b>Answer:</b> C It allows access to the web server but can deny direct external access to the database server</div></div>
+<div class="ans"><b>Answer:</b> C It allows access to the web server but can deny direct external access to the database server<div class="why"><b>Why</b><p>The book&#x27;s firewall example is to allow access to the web server but deny direct external access to the database server, because the firewall works by rules set in advance. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.2-033</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A DMZ is a system that exposes all servers to the outside. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q2.2-035</b><span>Lesson 2-2</span>
-<span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each description to the term: (a) creates an encrypted virtual private line over the Internet; (b) an area where servers exposed to the outside are placed separately from the internal network; (c) allows or denies communication based on rules set in advance. [1]</p><button class="opt" data-k="0">A. Firewall</button><button class="opt" data-k="1">B. VPN</button><button class="opt" data-k="2">C. DMZ</button>
-<div class="ans"><b>Answer:</b> a-B, b-C, c-A (3)</div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q2.2-036</b><span>Lesson 2-2</span>
-<span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each measure to its layer: (a) blocking unauthorized communication with a firewall; (b) encrypting communication with a VPN; (c) installing antivirus software; (d) separating public servers with a DMZ. [1]</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Server placement</button><button class="opt" data-k="3">D. Endpoints</button>
-<div class="ans"><b>Answer:</b> a-A, b-B, c-D, d-C (4)</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s common-mistakes box marks &quot;a DMZ exposes all servers to the outside&quot; as wrong: it separates public-facing servers from the internal network. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p104</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.2-046</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is the main idea of strong network security?</p><button class="opt" data-k="0">A. A single barrier</button><button class="opt" data-k="1">B. Antivirus only</button><button class="opt" data-k="2">C. Removing all access</button><button class="opt" data-k="3">D. Layering several security measures</button>
-<div class="ans"><b>Answer:</b> D Layering several security measures</div></div>
+<div class="ans"><b>Answer:</b> D Layering several security measures<div class="why"><b>Why</b><p>The book&#x27;s common-mistakes box says a firewall alone is not enough and that layers keep the system protected when one fails, and its exam-style answer gives defense in depth as the reason for layering. Source: Explanation Book, Lesson 2-2, Part B (defense in depth), p107 and p108</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.2-047</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Where is a firewall installed?</p><button class="opt" data-k="0">A. At the entry/exit point of a network</button><button class="opt" data-k="1">B. Only on the database server</button><button class="opt" data-k="2">C. Inside a printer</button><button class="opt" data-k="3">D. Only on mobile phones</button>
-<div class="ans"><b>Answer:</b> A At the entry/exit point of a network</div></div>
+<div class="ans"><b>Answer:</b> A At the entry/exit point of a network<div class="why"><b>Why</b><p>The book defines a firewall as installed at the entry/exit point of a network. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.2-048</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is the most appropriate reason for providing a DMZ?</p><button class="opt" data-k="0">A. To improve the speed of the network</button><button class="opt" data-k="1">B. To expose all servers to the outside</button><button class="opt" data-k="2">C. To prevent damage to the internal network even if a public-facing server is attacked</button><button class="opt" data-k="3">D. To detect and remove viruses automatically</button>
-<div class="ans"><b>Answer:</b> C To prevent damage to the internal network even if a public-facing server is attacked</div></div>
+<div class="ans"><b>Answer:</b> C To prevent damage to the internal network even if a public-facing server is attacked<div class="why"><b>Why</b><p>The book&#x27;s exercise answer is that the DMZ prevents damage to the internal network even if a public-facing server is attacked. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p106</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.2-049</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which best describes zero trust?</p><button class="opt" data-k="0">A. Access from within the organization is safe so verification is unnecessary</button><button class="opt" data-k="1">B. A firewall alone is sufficient</button><button class="opt" data-k="2">C. No communication is trusted and every access is verified</button><button class="opt" data-k="3">D. Only access from outside needs monitoring</button>
-<div class="ans"><b>Answer:</b> C No communication is trusted and every access is verified</div></div>
+<div class="ans"><b>Answer:</b> C No communication is trusted and every access is verified<div class="why"><b>Why</b><p>The book defines zero trust as trusting no communication and verifying every access, with identity verification and permission checks every time. Source: Explanation Book, Lesson 2-2, Part C (zero trust), p109</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.2-050</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which is an endpoint security measure?</p><button class="opt" data-k="0">A. Installing antivirus software and keeping the OS updated</button><button class="opt" data-k="1">B. Creating a DMZ</button><button class="opt" data-k="2">C. Encrypting a VPN tunnel</button><button class="opt" data-k="3">D. Blocking traffic with a firewall</button>
-<div class="ans"><b>Answer:</b> A Installing antivirus software and keeping the OS updated</div></div>
+<div class="ans"><b>Answer:</b> A Installing antivirus software and keeping the OS updated<div class="why"><b>Why</b><p>The book&#x27;s layer table gives the endpoints layer antivirus and keeping the operating system updated. Source: Explanation Book, Lesson 2-2, Part B (defense in depth), p106</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.2-051</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is the &quot;perimeter&quot; in the lesson?</p><button class="opt" data-k="0">A. A VPN tunnel</button><button class="opt" data-k="1">B. The old boundary based on the idea that inside is safe and outside is dangerous</button><button class="opt" data-k="2">C. A public web server</button><button class="opt" data-k="3">D. An endpoint</button>
-<div class="ans"><b>Answer:</b> B The old boundary based on the idea that inside is safe and outside is dangerous</div></div>
+<div class="ans"><b>Answer:</b> B The old boundary based on the idea that inside is safe and outside is dangerous<div class="why"><b>Why</b><p>The book&#x27;s comparison table describes the traditional perimeter model as holding that the inside is safe and the outside is dangerous, and protecting the boundary. Source: Explanation Book, Lesson 2-2, Part C (zero trust), p109</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.2-052</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">How do defense in depth and zero trust work together?</p><button class="opt" data-k="0">A. They allow all internal communication</button><button class="opt" data-k="1">B. They rely on one barrier</button><button class="opt" data-k="2">C. They remove endpoint protection</button><button class="opt" data-k="3">D. They protect through layered defenses and verification of every access</button>
-<div class="ans"><b>Answer:</b> D They protect through layered defenses and verification of every access</div></div>
+<div class="ans"><b>Answer:</b> D They protect through layered defenses and verification of every access<div class="why"><b>Why</b><p>The book&#x27;s note keeps both ideas: zero trust does not remove firewalls, VPNs and a DMZ, it adds identity checks and least privilege on top of them, so the answer is layers plus verification. Source: Explanation Book, Lesson 2-2, Part C (zero trust), p109</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.2-053</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Defense in depth relies on using only one security measure. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book defines defense in depth as layering multiple measures so that if one is breached the next still protects. Source: Explanation Book, Lesson 2-2, Part B (defense in depth), p106</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.2-054</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A VPN is used only to connect devices within the same building. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book gives the VPN&#x27;s uses as remote work and connecting branches, both over the Internet from outside the building. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.2-055</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A VPN helps protect data on public Wi-Fi. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book says a VPN encrypts the connection, which reduces the risk of eavesdropping on public Wi-Fi. Source: Explanation Book, Lesson 2-2, Part A (firewall, VPN and DMZ), p103</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
+data-type="mcq" data-correct="0" data-wrong="">
+<div class="meta"><b>Q2.2-060</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A company puts its public web server inside the internal network. What is the main risk?</p><button class="opt" data-k="0">A. If the server is compromised the attacker reaches internal systems directly</button><button class="opt" data-k="1">B. The server becomes slower to start</button><button class="opt" data-k="2">C. The URL changes</button><button class="opt" data-k="3">D. The certificate expires</button>
+<div class="ans"><b>Answer:</b> A If the server is compromised the attacker reaches internal systems directly</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.2-061</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Employees work from cafes on public Wi-Fi. Which measure protects the communication path?</p><button class="opt" data-k="0">A. A DMZ</button><button class="opt" data-k="1">B. An antivirus only</button><button class="opt" data-k="2">C. A larger firewall rule list</button><button class="opt" data-k="3">D. A VPN, which creates an encrypted virtual private line</button>
-<div class="ans"><b>Answer:</b> D A VPN, which creates an encrypted virtual private line</div></div>
+<div class="ans"><b>Answer:</b> D A VPN, which creates an encrypted virtual private line<div class="why"><b>Why</b><p>The book makes the communication path the VPN layer, because it encrypts the connection so it can be used safely from a remote location. Source: Explanation Book, Lesson 2-2, Parts A and B (the VPN and the four layers), p103 and p106</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-2"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.2-062</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A firm&#x27;s only defense is one very strong firewall. Which statement is correct?</p><button class="opt" data-k="0">A. It is defense in depth</button><button class="opt" data-k="1">B. It is zero trust</button><button class="opt" data-k="2">C. It is a single point of failure, so defense in depth with more layers is better</button><button class="opt" data-k="3">D. It cannot be attacked</button>
+<div class="ans"><b>Answer:</b> C It is a single point of failure, so defense in depth with more layers is better</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.2-063</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which assignment of measures to defense-in-depth layers is correct?</p><button class="opt" data-k="0">A. Entry: VPN; path: DMZ; server placement: antivirus; endpoints: firewall</button><button class="opt" data-k="1">B. Entry: DMZ; path: firewall; server placement: VPN; endpoints: updates</button><button class="opt" data-k="2">C. Entry: antivirus; path: updates; server placement: firewall; endpoints: VPN</button><button class="opt" data-k="3">D. Entry: firewall; path: VPN; server placement: DMZ; endpoints: antivirus and OS updates</button>
-<div class="ans"><b>Answer:</b> D Entry: firewall; path: VPN; server placement: DMZ; endpoints: antivirus and OS updates</div></div>
+<div class="ans"><b>Answer:</b> D Entry: firewall; path: VPN; server placement: DMZ; endpoints: antivirus and OS updates<div class="why"><b>Why</b><p>The book&#x27;s layer table reads: network entry with a firewall, communication path with a VPN, server placement with a DMZ, and endpoints with antivirus and OS updates. Source: Explanation Book, Lesson 2-2, Part B (defense in depth), p106</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.2-064</b><span>Lesson 2-2</span>
@@ -2104,29 +2171,35 @@ data-type="mcq" data-correct="0" data-wrong="">
 <p class="stem">Which is the final stage of incident response?</p><button class="opt" data-k="0">A. Prevention of recurrence</button><button class="opt" data-k="1">B. Recovery</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Containment</button>
 <div class="ans"><b>Answer:</b> A Prevention of recurrence<div class="why"><b>Why</b><p>C Eradication: Remove the cause (L2-3) · D Containment: Limit the spread of damage (L2-3)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.3-023</b><span>Lesson 2-3</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A team restores a backup but never removes the cause. What is the main problem?</p><button class="opt" data-k="0">A. The backup will be deleted</button><button class="opt" data-k="1">B. The service can never be restored</button><button class="opt" data-k="2">C. The same incident may occur again</button><button class="opt" data-k="3">D. Nothing, recovery completes the response</button>
+<div class="ans"><b>Answer:</b> C The same incident may occur again</div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-024</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which two factors determine the size of a risk?</p><button class="opt" data-k="0">A. Cost and speed</button><button class="opt" data-k="1">B. Impact and likelihood</button><button class="opt" data-k="2">C. Impact only</button><button class="opt" data-k="3">D. Likelihood only</button>
-<div class="ans"><b>Answer:</b> B Impact and likelihood</div></div>
+<div class="ans"><b>Answer:</b> B Impact and likelihood<div class="why"><b>Why</b><p>The book states that risk size is impact times likelihood. Source: Explanation Book, Lesson 2-3, Part B (risk assessment), p127</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.3-025</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Threat P has impact 3 and likelihood 5; Threat Q has impact 4 and likelihood 3. Using risk size = impact x likelihood, which should be addressed first?</p><button class="opt" data-k="0">A. Q, with a size of 12</button><button class="opt" data-k="1">B. Both, since the sizes are equal</button><button class="opt" data-k="2">C. Q, because impact alone decides</button><button class="opt" data-k="3">D. P, with a size of 15</button>
-<div class="ans"><b>Answer:</b> D P, with a size of 15</div></div>
+<div class="ans"><b>Answer:</b> D P, with a size of 15<div class="why"><b>Why</b><p>The book&#x27;s rule is risk size = impact x likelihood, so P is 3 x 5 = 15 and Q is 4 x 3 = 12, and the larger product is addressed first. Source: Explanation Book, Lesson 2-3, Part B (risk assessment), p127</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.3-026</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which is NOT an example of a security incident?</p><button class="opt" data-k="0">A. Data encrypted by a ransomware infection</button><button class="opt" data-k="1">B. Customer information leaked through unauthorized access</button><button class="opt" data-k="2">C. A software update that adds new features</button><button class="opt" data-k="3">D. A web service made unavailable by an attack on the server</button>
-<div class="ans"><b>Answer:</b> C A software update that adds new features</div></div>
+<div class="ans"><b>Answer:</b> C A software update that adds new features<div class="why"><b>Why</b><p>The book defines an incident as actual damage, with information leak, data tampering and service outage as the types; a software update that adds features causes no damage, and the book&#x27;s exercise answer is that option. Source: Explanation Book, Lesson 2-3, Part A (security incidents and their types), p123 and p126</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.3-027</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which statement best describes risk assessment?</p><button class="opt" data-k="0">A. Risks with both high impact and high likelihood should be addressed first</button><button class="opt" data-k="1">B. Only risks with large impact need attention</button><button class="opt" data-k="2">C. All risks must be addressed at the same time</button><button class="opt" data-k="3">D. Only risks with high likelihood need attention</button>
-<div class="ans"><b>Answer:</b> A Risks with both high impact and high likelihood should be addressed first</div></div>
+<div class="ans"><b>Answer:</b> A Risks with both high impact and high likelihood should be addressed first<div class="why"><b>Why</b><p>The book says risks with high impact and high likelihood are addressed first, and its own answer to this item is that statement. Source: Explanation Book, Lesson 2-3, Part B (risk assessment), p127 and p129</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-028</b><span>Lesson 2-3</span>
@@ -2138,103 +2211,115 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.3-029</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Why must containment be done before eradication?</p><button class="opt" data-k="0">A. To prevent the spread of damage before removing the cause</button><button class="opt" data-k="1">B. Because eradication needs no preparation</button><button class="opt" data-k="2">C. Because containment restores the system</button><button class="opt" data-k="3">D. Because eradication is the last stage</button>
-<div class="ans"><b>Answer:</b> A To prevent the spread of damage before removing the cause</div></div>
+<div class="ans"><b>Answer:</b> A To prevent the spread of damage before removing the cause<div class="why"><b>Why</b><p>The book says containment limits the spread first, then eradication removes the cause; the common-mistakes box marks &quot;eradication comes before containment&quot; as wrong. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p124</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-030</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): The size of a risk can be determined by impact alone. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book says risk depends on both impact and likelihood, and its common-mistakes box marks &quot;risk is decided by impact alone&quot; as wrong. Source: Explanation Book, Lesson 2-3, Part B (risk assessment), p127</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.3-031</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): A security incident is a situation in which actual damage occurs due to an information security problem. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
-<div class="q" data-src="Sparkles Questions Book" data-les="2-3"
-data-type="mcq" data-correct="-1" data-wrong="">
-<div class="meta"><b>Q2.3-032</b><span>Lesson 2-3</span>
-<span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Match each action to its stage: (a) establishing response procedures in advance; (b) disconnecting a malware-infected computer from the network; (c) removing the malware infection; (d) analyzing the cause and taking measures so it does not recur. [1]</p><button class="opt" data-k="0">A. Preparation</button><button class="opt" data-k="1">B. Containment</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Prevention of recurrence</button>
-<div class="ans"><b>Answer:</b> a-A, b-B, c-C, d-D (4)</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book defines a security incident in these words: a situation in which actual damage occurs due to an information security problem. Source: Explanation Book, Lesson 2-3, Part A (security incidents and their types), p123</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.3-042</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Which is an example of a security incident?</p><button class="opt" data-k="0">A. Changing a password</button><button class="opt" data-k="1">B. Updating software</button><button class="opt" data-k="2">C. Backing up files</button><button class="opt" data-k="3">D. A leak of personal data</button>
-<div class="ans"><b>Answer:</b> D A leak of personal data</div></div>
+<div class="ans"><b>Answer:</b> D A leak of personal data<div class="why"><b>Why</b><p>The book&#x27;s incident types include information leak, personal or confidential information leaking to the outside, which is the case here; the other options cause no damage. Source: Explanation Book, Lesson 2-3, Part A (security incidents and their types), p123</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-043</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What does the Detection stage do?</p><button class="opt" data-k="0">A. Removes the cause</button><button class="opt" data-k="1">B. Discovers and confirms the incident</button><button class="opt" data-k="2">C. Returns the system to normal</button><button class="opt" data-k="3">D. Prepares procedures in advance</button>
-<div class="ans"><b>Answer:</b> B Discovers and confirms the incident</div></div>
+<div class="ans"><b>Answer:</b> B Discovers and confirms the incident<div class="why"><b>Why</b><p>The book&#x27;s six-stage table gives detection the job of discovering and confirming that an incident has occurred. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p123</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.3-044</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What does the Containment stage aim to do?</p><button class="opt" data-k="0">A. Limit the scope of impact and prevent damage from spreading</button><button class="opt" data-k="1">B. Remove the malware</button><button class="opt" data-k="2">C. Restore the backup</button><button class="opt" data-k="3">D. Increase the likelihood of repetition</button>
-<div class="ans"><b>Answer:</b> A Limit the scope of impact and prevent damage from spreading</div></div>
+<div class="ans"><b>Answer:</b> A Limit the scope of impact and prevent damage from spreading<div class="why"><b>Why</b><p>The book&#x27;s six-stage table gives containment the job of limiting the scope so damage does not spread. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p123</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="2" data-wrong="">
 <div class="meta"><b>Q2.3-045</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What does the Recovery stage aim to do?</p><button class="opt" data-k="0">A. Prevent all future incidents</button><button class="opt" data-k="1">B. Prepare response procedures</button><button class="opt" data-k="2">C. Return systems and services to a safe, normal operating state</button><button class="opt" data-k="3">D. Remove the cause</button>
-<div class="ans"><b>Answer:</b> C Return systems and services to a safe, normal operating state</div></div>
+<div class="ans"><b>Answer:</b> C Return systems and services to a safe, normal operating state<div class="why"><b>Why</b><p>The book&#x27;s six-stage table gives recovery the job of returning systems and services to normal. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p123</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-046</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is the impact of a risk?</p><button class="opt" data-k="0">A. How probable it is</button><button class="opt" data-k="1">B. The amount of damage if the risk actually occurs</button><button class="opt" data-k="2">C. The number of staff</button><button class="opt" data-k="3">D. The cost of backups</button>
-<div class="ans"><b>Answer:</b> B The amount of damage if the risk actually occurs</div></div>
+<div class="ans"><b>Answer:</b> B The amount of damage if the risk actually occurs<div class="why"><b>Why</b><p>The book defines impact as how much damage occurs if the risk happens. Source: Explanation Book, Lesson 2-3, Part B (risk assessment), p127</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.3-047</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is the likelihood of a risk?</p><button class="opt" data-k="0">A. The amount of damage</button><button class="opt" data-k="1">B. The speed of recovery</button><button class="opt" data-k="2">C. The number of incidents</button><button class="opt" data-k="3">D. The probability that the risk will actually occur</button>
-<div class="ans"><b>Answer:</b> D The probability that the risk will actually occur</div></div>
+<div class="ans"><b>Answer:</b> D The probability that the risk will actually occur<div class="why"><b>Why</b><p>The book defines likelihood as how probable the risk is. Source: Explanation Book, Lesson 2-3, Part B (risk assessment), p127</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.3-048</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">What is a service outage?</p><button class="opt" data-k="0">A. A service becoming unavailable, for example because of an attack on the server</button><button class="opt" data-k="1">B. A password change</button><button class="opt" data-k="2">C. A software update</button><button class="opt" data-k="3">D. A backup</button>
-<div class="ans"><b>Answer:</b> A A service becoming unavailable, for example because of an attack on the server</div></div>
+<div class="ans"><b>Answer:</b> A A service becoming unavailable, for example because of an attack on the server<div class="why"><b>Why</b><p>The book&#x27;s incident types include service outage: a service becomes unavailable due to attacks on the server. Source: Explanation Book, Lesson 2-3, Part A (security incidents and their types), p123</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-049</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): The first stage of incident response is Recovery. (True / False) [1]</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s order starts with preparation; recovery is stage five, and the remember line lists the six stages with preparation first. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p123 and p124</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-050</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Eradication should come before Containment to prevent damage from spreading. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book&#x27;s common-mistakes box marks &quot;eradication comes before containment&quot; as wrong, because containment limits the spread first. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p124</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="truefalse" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-051</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): The prevention of recurrence stage aims to increase the likelihood of the incident happening again. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> False</div></div>
+<div class="ans"><b>Answer:</b> False<div class="why"><b>Why</b><p>The book gives prevention of recurrence the job of analysing the cause and taking measures so the incident does not happen again, which lowers the chance of a repeat rather than raising it. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p123</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="truefalse" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.3-052</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Mark true (O) or false (X): Eradication means removing the cause of the problem and fixing the exploited vulnerability. (True / False)</p><button class="opt" data-k="0">A. True</button><button class="opt" data-k="1">B. False</button>
-<div class="ans"><b>Answer:</b> True</div></div>
+<div class="ans"><b>Answer:</b> True<div class="why"><b>Why</b><p>The book gives eradication the job of removing the cause, for example removing malware, and its exam-toolkit definition is removing the threat and its cause. Source: Explanation Book, Lesson 2-3, Part A (the six stages of incident response), p123 and p136</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-3"
+data-type="mcq" data-correct="1" data-wrong="">
+<div class="meta"><b>Q2.3-057</b><span>Lesson 2-3</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A malware infection is found on a connected computer. What should happen first, and why?</p><button class="opt" data-k="0">A. Recovery, to bring the service back at once</button><button class="opt" data-k="1">B. Containment, disconnecting it to stop the spread, before removing the cause</button><button class="opt" data-k="2">C. Prevention of recurrence, because it is the last stage</button><button class="opt" data-k="3">D. Eradication on all machines while connected</button>
+<div class="ans"><b>Answer:</b> B Containment, disconnecting it to stop the spread, before removing the cause<div class="why"><b>Why</b><p>D Eradication: Remove the cause (L2-3)</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-3"
+data-type="mcq" data-correct="0" data-wrong="">
+<div class="meta"><b>Q2.3-058</b><span>Lesson 2-3</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A team restores service from backup before finding how the ransomware entered. What is the likely result?</p><button class="opt" data-k="0">A. The same incident may happen again</button><button class="opt" data-k="1">B. The incident cannot return</button><button class="opt" data-k="2">C. Containment becomes unnecessary</button><button class="opt" data-k="3">D. The risk size becomes zero</button>
+<div class="ans"><b>Answer:</b> A The same incident may happen again<div class="why"><b>Why</b><p>C Containment: Limit the spread of damage (L2-3)</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="3" data-wrong="">
 <div class="meta"><b>Q2.3-059</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">Risk P: impact 3, likelihood 2. Risk Q: impact 2, likelihood 2. Risk R: impact 1, likelihood 3. Which is the correct priority order?</p><button class="opt" data-k="0">A. Q, R, P</button><button class="opt" data-k="1">B. R, Q, P</button><button class="opt" data-k="2">C. P, R, Q</button><button class="opt" data-k="3">D. P (6), then Q (4), then R (3)</button>
-<div class="ans"><b>Answer:</b> D P (6), then Q (4), then R (3)</div></div>
+<div class="ans"><b>Answer:</b> D P (6), then Q (4), then R (3)<div class="why"><b>Why</b><p>The book&#x27;s rule is risk size = impact x likelihood, so P is 3 x 2 = 6, Q is 2 x 2 = 4 and R is 1 x 3 = 3, giving the order P, Q, R. Source: Explanation Book, Lesson 2-3, Part B (risk assessment), p127 and p129</p><p class="wn" hidden></p></div></div></div>
+<div class="q" data-src="Sparkles Questions Book" data-les="2-3"
+data-type="mcq" data-correct="2" data-wrong="">
+<div class="meta"><b>Q2.3-060</b><span>Lesson 2-3</span>
+<span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
+<p class="stem">A web service is down because it was attacked. Which classification is correct?</p><button class="opt" data-k="0">A. Only a risk, since it may happen again</button><button class="opt" data-k="1">B. Not a problem</button><button class="opt" data-k="2">C. A security incident, because actual damage (service outage) has occurred</button><button class="opt" data-k="3">D. A prevention measure</button>
+<div class="ans"><b>Answer:</b> C A security incident, because actual damage (service outage) has occurred</div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="1" data-wrong="">
 <div class="meta"><b>Q2.3-061</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
 <p class="stem">In a real response the team finds a second infected device during eradication. What is the correct action?</p><button class="opt" data-k="0">A. Ignore it until recovery</button><button class="opt" data-k="1">B. Return to detection and containment for that device, because stages can overlap or repeat</button><button class="opt" data-k="2">C. Skip the stages</button><button class="opt" data-k="3">D. Finish the report only</button>
-<div class="ans"><b>Answer:</b> B Return to detection and containment for that device, because stages can overlap or repeat</div></div>
+<div class="ans"><b>Answer:</b> B Return to detection and containment for that device, because stages can overlap or repeat<div class="why"><b>Why</b><span class="wnote">answer-key note</span><p>The Answers Book&#x27;s key is B, &quot;Return to detection and containment for that device, because stages can overlap or repeat&quot; (p36). The Explanation Book sets the six stages in a fixed order and never describes them overlapping or repeating, so answer as the key does and do not assume the lesson says this. Source: Answers Book, Lesson 2-3, p36</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="0" data-wrong="">
 <div class="meta"><b>Q2.3-062</b><span>Lesson 2-3</span>
@@ -2280,6 +2365,18 @@ data-type="mcq" data-correct="0" data-wrong="">
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">Briefly explain why common-key cryptography is used rather than public-key for data communication. [2]</div>
 <div class="ea"><b>Model answer</b><p>Common-key is faster for large amounts of data. (2)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="2-1">
+<div class="emeta"><b>Q2.1-038</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each need to the most appropriate security technology: (a) prevent communication content from being read by third parties; (b) verify that data has not been altered; (c) verify that the partner is authentic. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-A, b-B, c-C (3)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="2-1">
+<div class="emeta"><b>Q2.1-039</b><span>Lesson 2-1</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each service to the authentication used: (a) online banking; (b) company laptop login; (c) online shopping. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-C, b-A, c-B (3)</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
 <div class="ecard" data-les="2-1">
 <div class="emeta"><b>Q2.1-040</b><span>Lesson 2-1</span>
@@ -2432,6 +2529,18 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="ea"><b>Model answer</b><p>True</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
 <div class="ecard" data-les="2-2">
+<div class="emeta"><b>Q2.2-035</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each description to the term: (a) creates an encrypted virtual private line over the Internet; (b) an area where servers exposed to the outside are placed separately from the internal network; (c) allows or denies communication based on rules set in advance. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-B, b-C, c-A (3)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="2-2">
+<div class="emeta"><b>Q2.2-036</b><span>Lesson 2-2</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each measure to its layer: (a) blocking unauthorized communication with a firewall; (b) encrypting communication with a VPN; (c) installing antivirus software; (d) separating public servers with a DMZ. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-A, b-B, c-D, d-C (4)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="2-2">
 <div class="emeta"><b>Q2.2-037</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">Give the three-letter abbreviations of: the technology that creates an encrypted private line over the Internet, and the area where public servers are placed separately from the internal network.</div>
@@ -2564,6 +2673,12 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="ea"><b>Model answer</b><p>a (9) &gt; c (6) &gt; b (3) &gt; d (1)</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
 <div class="ecard" data-les="2-3">
+<div class="emeta"><b>Q2.3-032</b><span>Lesson 2-3</span>
+<span>Sparkles Questions Book</span><span class="achip">written answer</span></div>
+<div class="eq">Match each action to its stage: (a) establishing response procedures in advance; (b) disconnecting a malware-infected computer from the network; (c) removing the malware infection; (d) analyzing the cause and taking measures so it does not recur. [1]</div>
+<div class="ea"><b>Model answer</b><p>a-A, b-B, c-C, d-D (4)</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="2-3">
 <div class="emeta"><b>Q2.3-033</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
 <div class="eq">Name the six stages of incident response in order. [3]</div>
@@ -2647,6 +2762,12 @@ data-type="mcq" data-correct="0" data-wrong="">
 <div class="eq">A school finds a ransomware message on its records server. (a) Classify the event. (b) Give the first four response stages in order with one action each. (c) Explain why recovery must wait for eradication.</div>
 <div class="ea"><b>Model answer</b><p>(a) An incident: actual damage has occurred (1). (b) Detection: confirm the incident; Containment: disconnect affected computers; Eradication: remove the malware; Recovery: restore from clean backup (2). Preparation came before (1 for order). (c) If recovered before the cause is removed the malware may encrypt the restored data again, so the incident returns (2).</p></div>
 <button class="erev">Tap to reveal the answer</button></div>
+<div class="ecard" data-les="2-3">
+<div class="emeta"><b>Q2.3-064</b><span>Lesson 2-3</span>
+<span>Sparkles Questions Book</span><span class="achip">answer in the book</span></div>
+<div class="eq">Risk A (impact 3, likelihood 3), risk B (impact 2, likelihood 3), risk C (impact 3, likelihood 1). (a) Calculate each size. (b) State the order of treatment and why. (c) Explain why not all risks are treated at once.</div>
+<div class="ea"><b>Model answer</b><p>(a) A = 9, B = 6, C = 3 (3). (b) A, then B, then C: higher impact times likelihood first (1.5). (c) It is difficult to treat every risk at once, so priorities are set and measures are taken systematically (1.5).</p></div>
+<button class="erev">Tap to reveal the answer</button></div>
 </div>
 </section>
 <section id="view-cards" class="view hidden"><div class="grid">
@@ -2726,7 +2847,7 @@ data-type="mcq" data-correct="0" data-wrong="">
 
 </div><script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const LESMETA={"1": {"title": "Security Technologies", "chips": ["156 blocks", "40 questions", "24 essays", "8 flashcards"]}, "2": {"title": "Network Security", "chips": ["130 blocks", "39 questions", "22 essays", "8 flashcards"]}, "3": {"title": "Incident Response and Risk", "chips": ["136 blocks", "38 questions", "21 essays", "8 flashcards"]}};
+const LESMETA={"1": {"title": "Security Technologies", "chips": ["156 blocks", "49 questions", "24 essays", "8 flashcards"]}, "2": {"title": "Network Security", "chips": ["130 blocks", "45 questions", "22 essays", "8 flashcards"]}, "3": {"title": "Incident Response and Risk", "chips": ["136 blocks", "42 questions", "22 essays", "8 flashcards"]}};
 let view='home', LES=null;
 function essayCount(){const vis=$$('#view-essays .ecard').filter(c=>c.style.display!=='none');const mock=vis.filter(c=>(c.dataset.les||'').slice(-4)==='-all').length;const ec=$('#ecount');if(ec)ec.textContent=(vis.length-mock)+' essay cards'+(mock?' + '+mock+' mock-exam cards':'');}
 function applyScope(){
