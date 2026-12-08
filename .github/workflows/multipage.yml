@@ -27,15 +27,15 @@ jobs:
         run: |
           set -e
           for pair in \
-            "5-index.html:index.html" \
+            "17-index.html:index.html" \
             "3-unit3.html:unit3.html" \
             "1-unit1.html:unit1.html" \
             "2-unit2.html:unit2.html" \
             "4-unit4.html:unit4.html" \
-            "6-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
-            "7-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
-            "9-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf" \
-            "8-unit3-web-applications.pdf:unit3-web-applications.pdf"; do
+            "18-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
+            "16-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
+            "19-unit3-web-applications.pdf:unit3-web-applications.pdf" \
+            "20-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
             src="${pair%%:*}"; dst="${pair##*:}"
             if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
           done
@@ -43,10 +43,9 @@ jobs:
         run: |
           git config user.name "index-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add index.html unit1.html unit2.html unit3.html unit4.html unit3-web-applications.pdf unit1-information-technology-and-society.pdf unit2-cybersecurity-and-network-protection.pdf unit4-website-design-and-evaluation.pdf
+          git add index.html unit1.html unit2.html unit3.html unit4.html unit1-information-technology-and-society.pdf unit2-cybersecurity-and-network-protection.pdf unit3-web-applications.pdf unit4-website-design-and-evaluation.pdf
           if git diff --cached --quiet; then echo "already current"; exit 0; fi
           git commit -m "publish multipage [skip multipage]"
           git push
-
 
 
