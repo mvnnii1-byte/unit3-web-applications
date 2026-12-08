@@ -56,10 +56,12 @@ background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);back
 .unitnav .nlink{flex:0 0 auto;font-size:12px;line-height:1;padding:7px 10px;border:1px solid var(--line2);border-radius:999px;color:var(--ink2);text-decoration:none;white-space:nowrap;font-weight:600}
 .unitnav .nlink.on{color:#06222a;background:var(--accent);border-color:var(--accent)}
 .opt.chosen{border-color:var(--accent);background:rgba(63,224,205,.10)}
-.lightbox{position:fixed;inset:0;background:rgba(3,8,12,.94);z-index:4000;display:flex;align-items:center;justify-content:center;padding:10px;cursor:zoom-out}
-.lightbox img{max-width:100%;max-height:100%;border-radius:8px}
+.lightbox{position:fixed;inset:0;background:rgba(3,8,12,.97);z-index:4000;display:block;overflow:auto;-webkit-overflow-scrolling:touch;padding:0;cursor:zoom-out;overscroll-behavior:contain}
+.lightbox img{display:block;max-width:none;width:auto;height:auto;border-radius:0;cursor:zoom-out}
+.lightbox .lbx{position:fixed;top:10px;right:10px;z-index:1;border:1px solid var(--line2);background:#0d161c;color:#fff;border-radius:10px;width:40px;height:40px;font-size:20px;line-height:1;cursor:pointer}
 .fig img,.lfig img{width:100%;height:auto;max-width:100%;display:block;cursor:zoom-in}
-.top .in{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top .in{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:nowrap}
+.brand{flex:1 1 auto;min-width:0}
 .brand{font-weight:700;color:#fff;font-size:15px}
 .brand small{display:block;font-weight:400;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .tabs{display:flex;gap:8px;margin-left:auto}
@@ -279,10 +281,10 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>إيه اللي بيوقفه؟. واحد غريب على نفس واي فاي الكافيه بيحاول يقرا اللي موبايلها بيبعته.سارة بتطلب كتاب وبتكتب رقم الكارت</p></div></div>
 <div class="bi k-body" id="b1-105" data-lesson="1">
 <div class="en"><span class="lbl">2. Https = Http + Tls</span><p>HTTPS (HTTP Secure) is a protocol that adds TLS encryption to HTTP. It gives three protections: encryption (against eavesdropping), tamper detection and verification of the partner (against impersonation). The setup procedure is the TLS handshake.</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده وتأكيد هوية،) كشف التلاعب (محدش يغّي ر من غير ما نعرف،) تشفير (محدش يقرا: حمايات3 بيّد يك.TLS تشفير+ HTTP هوHTTPS .)الطرف التاني (محدش ينتحل</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده وتأكيد هوية،) كشف التلاعب (محدش يغّي ر من غير ما نعرف،) تشفير (محدش يقرا: حمايات3 بيّد يك.TLS تشفير+ HTTP هوHTTPS .)الطرف التاني (محدش ينتحل</p></div></div>
 <div class="bi k-body" id="b1-106" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>. Two kinds of keys, two jobs S TA G E W H AT HAPPENS METHOD ① Connection The server sends a digital certificate and a public key. The browser checks the server Public-key through a certificate authority (CA). ② Key exchange The browser creates a common key, encrypts it with the server&#x27;s public key and sends Public-key it. The server decrypts it with its private key. ③ Data Data is encrypted and exchanged with the shared common key. Common- communication key P r o g r a m m i n g &amp; A I · E x p l a n a t i o n B o o k · Te r m 1 UNITS 1 TO 4 ① Connection ② Key exchange ③ Data certificate + common key locked with public key locked common key Simplified textbook flow of the TLS handshake</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده بنستخدمه مرة واحدة عشان نبعت المفتاح. بس المفتاح الخاص عند السيرفر هو اللي يفتح، أي حد يقفل بيه:المفتاح العام زي قفل مفتوح . وبعدها المفتاح المشترك بيشّف ر البيانات الكبيرة بسرعة،المشترك بأمان</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده بنستخدمه مرة واحدة عشان نبعت المفتاح. بس المفتاح الخاص عند السيرفر هو اللي يفتح، أي حد يقفل بيه:المفتاح العام زي قفل مفتوح . وبعدها المفتاح المشترك بيشّف ر البيانات الكبيرة بسرعة،المشترك بأمان</p></div></div>
 <div class="bi k-body" id="b1-107" data-lesson="1">
 <div class="en"><span class="lbl">REMEMBER · افتكر</span><p>Public-key shares the key safely. Common-key moves the data fast. Together: security and speed.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>. المشترك = سرعة في نقل البيانات.العام = أمان في تبادل المفتاح</p></div></div>
@@ -345,7 +347,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>ليه الحساب فضل آمن؟. البنك بعت كود لموبايل عمر والحرامي معندوش الموبايل. حرامي كتبه.باسورد عمر في البنك اتسّر ب</p></div></div>
 <div class="bi k-body" id="b1-127" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 2-1 · PART B</span><p>FACTOR EXAMPLE مثال Knowledge Password, PIN رقم سري،باسورد Possession Phone, smart card, one-time code كود مرة واحدة، كارت ذكي،موبايل Biometric Fingerprint, face وش،بصمة P r o g r a m m i n g &amp; A I · E x p l a n a t i o n B o o k · Te r m 1 UNITS 1 TO 4 SERVICE AUTHENTIC AT IONUSED Online banking Password (knowledge) + one-time password (possession) SNS login Password (knowledge) + SMS authentication (possession) Company laptop Smart card (possession) + fingerprint (biometric) Online shopping Password (knowledge) + one-time code from 3-D Secure (possession) OUTOFTHECURRICULUM · خارج المنهج Textbook: &quot;SNS login: Password (knowledge) + SMS authentication (possession)&quot; Correct information: it is still two factors, so it counts as MFA in the exam. But SMS is the weakest possession factor: a criminal can take over a phone number (SIM swap) and receive the code. An authenticator app or a security key is stronger.</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده لأنMFA باسورد تاني مش+ باسورد. لازم تجمع عاملين مختلفين على الأقلMFA . حاجة فيك، حاجة معاك، حاجة بتعرفها:العوامل التلاتة .»الاتنين «حاجة بتعرفها تطبيق المصادقة أو.) ويستلم الكودSIM swap( ممكن حد ياخد رقمك:» أضعف عامل «حاجة معاكSMS بس، في الامتحانMFA لسه:الصح .مفتاح الأمان أقوى</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده لأنMFA باسورد تاني مش+ باسورد. لازم تجمع عاملين مختلفين على الأقلMFA . حاجة فيك، حاجة معاك، حاجة بتعرفها:العوامل التلاتة .»الاتنين «حاجة بتعرفها تطبيق المصادقة أو.) ويستلم الكودSIM swap( ممكن حد ياخد رقمك:» أضعف عامل «حاجة معاكSMS بس، في الامتحانMFA لسه:الصح .مفتاح الأمان أقوى</p></div></div>
 <div class="bi k-body no-ar" id="b1-128" data-lesson="1">
 <div class="en"><span class="lbl">COMMONMISTAKES · أخطاء شائعة</span><p>✗ &quot;Two passwords = multi-factor.&quot; ✓ Both are knowledge: the same factor twice. It is two-step, not multi-factor.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -750,7 +752,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b2-106" data-lesson="2">
 <div class="en"><span class="lbl">LESSON 2-2 · PART A</span><p>Internet Firewall DMZ Firewall Internal outside rules web server rules database A DMZ keeps public servers away from internal data TOOL DOESWH AT KEYWORD Firewall Allows or denies traffic by rules Entry/exit, rules VPN Encrypted tunnel for safe remote connection Tunnel, remote DMZ Separate zone for public-facing servers Separation P r o g r a m m i n g &amp; A I · E x p l a n a t i o n B o o k · Te r m 1 UNITS 1 TO 4</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده عشان لو اتضربت، = منطقة عازلة للسيرفرات اللي الناس بتدخل عليهاDMZ . = نفق مشّف ر على النتVPN . = حارس البوابة بقواعدFirewall .الشبكة الداخلية تفضل سليمة</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده عشان لو اتضربت، = منطقة عازلة للسيرفرات اللي الناس بتدخل عليهاDMZ . = نفق مشّف ر على النتVPN . = حارس البوابة بقواعدFirewall .الشبكة الداخلية تفضل سليمة</p></div></div>
 <div class="bi k-body" id="b2-107" data-lesson="2">
 <div class="en"><span class="lbl">COMMONMISTAKES · أخطاء شائعة</span><p>✗ &quot;A DMZ exposes all servers to the outside.&quot; ✓ It separates public-facing servers from the internal network. ✗ &quot;A VPN deletes viruses.&quot; ✓ A VPN encrypts the connection. Antivirus protects endpoints. • Choosing &quot;deletes infected files&quot; as a VPN use: it is not. • Writing the abbreviation wrongly: VPN and DMZ are three-letter abbreviations.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>EXAMMISTAKES · أخطاء االمتحان</p></div></div>
@@ -792,7 +794,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>إزاي المؤسسة كانت تقلل الضرر؟. كل اللي جوه اتكشف.firewall مهاجم عّد ى الـ</p></div></div>
 <div class="bi k-body" id="b2-120" data-lesson="2">
 <div class="en"><span class="lbl">LESSON 2-2 · PART B</span><p>L AY E R MEASURE Layer 1: Network entry Block unauthorized traffic with a firewall Layer 2: Communication path Encrypt communication with a VPN Layer 3: Server placement Separate public-facing servers with a DMZ Layer 4: Endpoints Install antivirus and keep the OS updated</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده اللي، لو واحدة وقعت.) وتحديثantivirus( والأجهزة،)DMZ( مكان السيرفرات،)VPN( مسار الاتصال،)firewall( مدخل الشبكة: طبقات4 .بعدها تحمي</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده اللي، لو واحدة وقعت.) وتحديثantivirus( والأجهزة،)DMZ( مكان السيرفرات،)VPN( مسار الاتصال،)firewall( مدخل الشبكة: طبقات4 .بعدها تحمي</p></div></div>
 <div class="bi k-body" id="b2-121" data-lesson="2">
 <div class="en"><span class="lbl">REMEMBER · افتكر</span><p>Layers: network entry → communication path → server placement → endpoints.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>.مدخل ← مسار ← سيرفرات ← أجهزة</p></div></div>
@@ -855,7 +857,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>إيه اللي غلط؟. بعدين اتضح إن لابتوبها كان مصاب.دكتورة دخلت من جوه شبكة المستشفى فالنظام فتح كل حاجة من غير فحص</p></div></div>
 <div class="bi k-body" id="b2-141" data-lesson="2">
 <div class="en"><span class="lbl">LESSON 2-2 · PART C</span><p>TRADITIONAL (PERIMETER) ZERO TRUST Inside is safe, outside is dangerous No communication is trusted automatically Protect the boundary Verify every access Weak with cloud and remote work Fits cloud and remote work OUTOFTHECURRICULUM · خارج المنهج Textbook: &quot;Conventional network security was designed mainly around protecting a perimeter... designs that protect only the perimeter have become insufficient.&quot; Correct information: the textbook is right that the perimeter alone is not enough, but zero trust does not mean &quot;remove firewalls&quot;. Firewalls, VPNs and a DMZ are still used. Zero trust adds identity checks and least privilege on top of them. In the exam, keep both ideas: layers and verification.</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده ، متثقش في أي اتصال: بيقولzero trust فالـ. دلوقتي مع الكلاود والشغل عن بعد الحدود بقت مش واضحة." "جوه الشبكة آمن وبره خطر:زمان .وتحقق من كل مرة لسهDMZ والـVPN والـfirewall الـ."firewall مش معناها "شيل الـzero trust بس، الكتاب عنده حق إن الحدود لوحدها مش كفاية:الصح . تحقق+ طبقات: في الامتحان اكتب الفكرتين. بتضيف عليهم التحقق من الهوية وأقل صلاحياتzero trust و،موجودين</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده ، متثقش في أي اتصال: بيقولzero trust فالـ. دلوقتي مع الكلاود والشغل عن بعد الحدود بقت مش واضحة." "جوه الشبكة آمن وبره خطر:زمان .وتحقق من كل مرة لسهDMZ والـVPN والـfirewall الـ."firewall مش معناها "شيل الـzero trust بس، الكتاب عنده حق إن الحدود لوحدها مش كفاية:الصح . تحقق+ طبقات: في الامتحان اكتب الفكرتين. بتضيف عليهم التحقق من الهوية وأقل صلاحياتzero trust و،موجودين</p></div></div>
 <div class="bi k-body" id="b2-142" data-lesson="2">
 <div class="en"><span class="lbl">COMMONMISTAKES · أخطاء شائعة</span><p>✗ &quot;Access from inside the organization is safe, so no verification.&quot; ✓ Zero trust verifies even internal access. ✗ &quot;Only outside access needs monitoring.&quot; ✓ All access is verified. • Choosing &quot;inside is safe&quot; as the zero trust description (it is the old perimeter idea).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>EXAMMISTAKES · أخطاء االمتحان</p></div></div>
@@ -1140,7 +1142,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b3-105" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>. The six stages of incident response S TA G E DESCRIPTION ① Preparation Establish response procedures and structures in advance ② Detection Discover and confirm that an incident has occurred ③ Containment Limit the scope so damage does not spread ④ Eradication Remove the cause (e.g., remove malware) ⑤ Recovery Return systems and services to normal ⑥ Prevention of recurrence Analyze the cause and take measures so it does not happen again Prepare Detect Contain Eradicate Recover Prevent Always in this order P r o g r a m m i n g &amp; A I · E x p l a n a t i o n B o o k · Te r m 1 UNITS 1 TO 4 OUTOFTHECURRICULUM · خارج المنهج Textbook: &quot;The six stages: Preparation, Detection, Containment, Eradication, Recovery, Prevention of recurrence&quot; Correct information: this is the textbook&#x27;s six-stage version. Other standards name them differently: NIST uses four phases (preparation; detection and analysis; containment, eradication and recovery; post-incident activity), and the SANS model has six with &quot;lessons learned&quot; as the last stage. The content is the same. In the exam, use the textbook names and order.</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده الفيروس لسه موجود، لو رّج عت من الباك أب قبل ما تشيل السبب. جّه ز ← اكتشف ← احتِو ← استأصل ← رّج ع ← امنع التكرار:الترتيب مهم .والحادثة هتتكرر lessons" والأخيرة اسمها6 عندهSANS و، مراحل4 عندهNIST : معايير تانية بتسميها بشكل مختلف. مراحل6 دي نسخة الكتاب بـ:الصح . في الامتحان استخدم أسماء وترتيب الكتاب. المحتوى واحد."learned</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده الفيروس لسه موجود، لو رّج عت من الباك أب قبل ما تشيل السبب. جّه ز ← اكتشف ← احتِو ← استأصل ← رّج ع ← امنع التكرار:الترتيب مهم .والحادثة هتتكرر lessons" والأخيرة اسمها6 عندهSANS و، مراحل4 عندهNIST : معايير تانية بتسميها بشكل مختلف. مراحل6 دي نسخة الكتاب بـ:الصح . في الامتحان استخدم أسماء وترتيب الكتاب. المحتوى واحد."learned</p></div></div>
 <div class="bi k-body" id="b3-106" data-lesson="3">
 <div class="en"><span class="lbl">REMEMBER · افتكر</span><p>Six stages: Preparation → Detection → Containment → Eradication → Recovery → Prevention of recurrence.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>.الست مراحل بالترتيب</p></div></div>
@@ -1565,43 +1567,43 @@ data-type="truefalse" data-correct="1" data-wrong="">
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;A digital signature detects tampering or sender impersonation; it does not stop a third party reading the content.&quot;, &quot;2&quot;: &quot;A digital certificate verifies that the partner is authentic; it does not hide the content.&quot;}">
 <div class="meta"><b>Q2.1-005</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. I want to prevent communication content from being read by third parties. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate]</button>
+<p class="stem">Choose the best match. I want to prevent communication content from being read by third parties. [1]</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate</button>
 <div class="ans"><b>Answer:</b> A Encryption<div class="why"><b>Why</b><p>The book&#x27;s table gives encryption the effect of preventing content from being read by third parties, which is what eavesdropping protection means.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Encryption prevents content being read by third parties; it does not by itself prove the data arrived unchanged.&quot;, &quot;2&quot;: &quot;A digital certificate verifies that the partner is authentic, which is a different job from detecting altered data.&quot;}">
 <div class="meta"><b>Q2.1-006</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. I want to verify that data has not been altered during communication. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate]</button>
+<p class="stem">Choose the best match. I want to verify that data has not been altered during communication. [1]</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate</button>
 <div class="ans"><b>Answer:</b> B Digital signature<div class="why"><b>Why</b><p>The book&#x27;s table gives the digital signature the job of detecting tampering or sender impersonation, so it is what tells you the data was not altered on the way.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Encryption prevents reading, not impersonation.&quot;, &quot;1&quot;: &quot;A digital signature detects tampering or impersonation of the sender, not the authenticity of the partner as a whole.&quot;}">
 <div class="meta"><b>Q2.1-007</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. I want to verify that the communication partner is authentic. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate]</button>
+<p class="stem">Choose the best match. I want to verify that the communication partner is authentic. [1]</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate</button>
 <div class="ans"><b>Answer:</b> C Digital certificate<div class="why"><b>Why</b><p>The book&#x27;s table gives the digital certificate the job of verifying that the partner is authentic, which is exactly checking that the communication partner is genuine.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;Knowledge plus biometric would need something you are, such as a fingerprint, and a one-time password is not that.&quot;, &quot;2&quot;: &quot;Biometric plus possession leaves out the password, which is knowledge.&quot;}">
 <div class="meta"><b>Q2.1-012</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Password + one-time password [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
+<p class="stem">Choose the best match. Password + one-time password [1]</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession</button>
 <div class="ans"><b>Answer:</b> A Knowledge + possession<div class="why"><b>Why</b><p>A password is knowledge and a one-time password is possession (something you have), which is the book&#x27;s own example of knowledge plus possession.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Knowledge plus possession would need something you have, such as a phone or a smart card; a fingerprint is not possession.&quot;, &quot;2&quot;: &quot;Biometric plus possession leaves out the password, which is knowledge.&quot;}">
 <div class="meta"><b>Q2.1-013</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Password + fingerprint authentication [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
+<p class="stem">Choose the best match. Password + fingerprint authentication [1]</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession</button>
 <div class="ans"><b>Answer:</b> B Knowledge + biometric<div class="why"><b>Why</b><p>A password is knowledge and a fingerprint is biometric, so the pair is knowledge plus biometric.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;Knowledge plus biometric would need something you are, such as a fingerprint.&quot;, &quot;2&quot;: &quot;Biometric plus possession leaves out the password, which is knowledge.&quot;}">
 <div class="meta"><b>Q2.1-014</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Password + SMS authentication [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
+<p class="stem">Choose the best match. Password + SMS authentication [1]</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession</button>
 <div class="ans"><b>Answer:</b> A Knowledge + possession<div class="why"><b>Why</b><p>A password is knowledge and SMS authentication reaches a phone you have, so the pair is knowledge plus possession, which is the book&#x27;s SNS example.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Knowledge plus possession would need something you know, such as a password or PIN.&quot;, &quot;1&quot;: &quot;Knowledge plus biometric would need something you know; a smart card is possession, not knowledge.&quot;}">
 <div class="meta"><b>Q2.1-015</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Face recognition + smart card [</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession]</button>
+<p class="stem">Choose the best match. Face recognition + smart card [1]</p><button class="opt" data-k="0">A. Knowledge + possession,</button><button class="opt" data-k="1">B. Knowledge + biometric,</button><button class="opt" data-k="2">C. Biometric + possession</button>
 <div class="ans"><b>Answer:</b> C Biometric + possession<div class="why"><b>Why</b><p>Face recognition is biometric and a smart card is possession, which is the book&#x27;s company laptop example of biometric plus possession.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;This is the book&#x27;s own description of encryption: it prevents content being read by third parties.&quot;, &quot;2&quot;: &quot;This is the book&#x27;s own description of a digital certificate: it verifies the partner is authentic.&quot;, &quot;3&quot;: &quot;The book&#x27;s lesson is built on combining technologies so that different threats are each covered.&quot;}">
@@ -1613,19 +1615,19 @@ data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;This is the b
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Encryption stops third parties reading the content; it does not tell you the data was changed.&quot;, &quot;2&quot;: &quot;A digital certificate verifies the partner&#x27;s identity, not whether the data itself changed.&quot;, &quot;3&quot;: &quot;Multi-factor authentication protects logins, not data travelling over the connection.&quot;}">
 <div class="meta"><b>Q2.1-020</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Data is altered during communication. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate,</button><button class="opt" data-k="3">D. Multi-factor authentication]</button>
+<p class="stem">Choose the best match. Data is altered during communication. [1]</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate,</button><button class="opt" data-k="3">D. Multi-factor authentication</button>
 <div class="ans"><b>Answer:</b> B Digital signature<div class="why"><b>Why</b><p>A digital signature is what detects tampering or sender impersonation, so altered data is caught by it.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;A digital signature detects tampering and impersonation; it does not stop the content being read.&quot;, &quot;2&quot;: &quot;A digital certificate proves the partner is authentic; it does not hide the content.&quot;, &quot;3&quot;: &quot;Multi-factor authentication guards account logins, not the data in transit.&quot;}">
 <div class="meta"><b>Q2.1-022</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Communication content is intercepted by a third party. [</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate,</button><button class="opt" data-k="3">D. Multi-factor authentication]</button>
+<p class="stem">Choose the best match. Communication content is intercepted by a third party. [1]</p><button class="opt" data-k="0">A. Encryption,</button><button class="opt" data-k="1">B. Digital signature,</button><button class="opt" data-k="2">C. Digital certificate,</button><button class="opt" data-k="3">D. Multi-factor authentication</button>
 <div class="ans"><b>Answer:</b> A Encryption<div class="why"><b>Why</b><p>Encryption prevents content from being read by third parties, which covers a third party intercepting the communication.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;A password plus a smartphone notification pairs knowledge with possession, so it is a valid multi-factor example.&quot;, &quot;2&quot;: &quot;A fingerprint plus a smart card pairs biometric with possession, two different factors, so it is valid.&quot;, &quot;3&quot;: &quot;A password plus SMS authentication pairs knowledge with possession, the book&#x27;s own SNS example, so it is valid.&quot;}">
 <div class="meta"><b>Q2.1-023</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the one that is NOT an appropriate example of multi-factor authentication.</p><button class="opt" data-k="0">A. Password + smartphone notification</button><button class="opt" data-k="1">B. Password + secret question</button><button class="opt" data-k="2">C. Fingerprint + smart card</button><button class="opt" data-k="3">D. Password + SMS authentication Extra coverage</button>
+<p class="stem">Choose the one that is NOT an appropriate example of multi-factor authentication.</p><button class="opt" data-k="0">A. Password + smartphone notification</button><button class="opt" data-k="1">B. Password + secret question</button><button class="opt" data-k="2">C. Fingerprint + smart card</button><button class="opt" data-k="3">D. Password + SMS authentication</button>
 <div class="ans"><b>Answer:</b> B Password + secret question<div class="why"><b>Why</b><p>The book marks password plus secret question as the wrong example: both are knowledge factors, so it is not multi-factor. The book&#x27;s exam-tip list names exactly this combination.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -1697,13 +1699,13 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-038</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each need to the most appropriate security technology: (a) prevent communication content from being read by third parties; (b) verify that data has not been altered; (c) verify that the partner is authentic. [</p><button class="opt" data-k="0">A. Encryption</button><button class="opt" data-k="1">B. Digital signature</button><button class="opt" data-k="2">C. Digital certificate]</button>
+<p class="stem">Match each need to the most appropriate security technology: (a) prevent communication content from being read by third parties; (b) verify that data has not been altered; (c) verify that the partner is authentic. [1]</p><button class="opt" data-k="0">A. Encryption</button><button class="opt" data-k="1">B. Digital signature</button><button class="opt" data-k="2">C. Digital certificate</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.1-039</b><span>Lesson 2-1</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each service to the authentication used: (a) online banking; (b) company laptop login; (c) online shopping. [</p><button class="opt" data-k="0">A. Smart card + fingerprint</button><button class="opt" data-k="1">B. Password + one-time code from 3-D Secure</button><button class="opt" data-k="2">C. Password + one-time password]</button>
+<p class="stem">Match each service to the authentication used: (a) online banking; (b) company laptop login; (c) online shopping. [1]</p><button class="opt" data-k="0">A. Smart card + fingerprint</button><button class="opt" data-k="1">B. Password + one-time code from 3-D Secure</button><button class="opt" data-k="2">C. Password + one-time password</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-1"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -1817,7 +1819,7 @@ data-type="truefalse" data-correct="0" data-wrong="">
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;A firewall allows or denies traffic by rules at the network entry point; it is not a zone for servers.&quot;, &quot;1&quot;: &quot;A VPN is an encrypted tunnel for remote connections, not a place to put public servers.&quot;}">
 <div class="meta"><b>Q2.2-008</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. An area where servers exposed to the outside are placed separately from the internal network [</p><button class="opt" data-k="0">A. Firewall,</button><button class="opt" data-k="1">B. VPN,</button><button class="opt" data-k="2">C. DMZ]</button>
+<p class="stem">Choose the best match. An area where servers exposed to the outside are placed separately from the internal network [1]</p><button class="opt" data-k="0">A. Firewall,</button><button class="opt" data-k="1">B. VPN,</button><button class="opt" data-k="2">C. DMZ</button>
 <div class="ans"><b>Answer:</b> C DMZ<div class="why"><b>Why</b><p>The DMZ is the area where servers exposed to the outside, such as web and mail servers, are placed separately from the internal network.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Connecting safely from home to the organization&#x27;s network is the book&#x27;s remote work use of a VPN.&quot;, &quot;1&quot;: &quot;Connecting offices in different locations safely is the book&#x27;s branch-connection use of a VPN.&quot;, &quot;3&quot;: &quot;Encrypting communication on public Wi-Fi is exactly what the book says a VPN does, which is why it cuts the eavesdropping risk.&quot;}">
@@ -1829,25 +1831,25 @@ data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Connecting sa
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;The communication path layer is encryption with a VPN.&quot;, &quot;2&quot;: &quot;The server placement layer is the DMZ.&quot;, &quot;3&quot;: &quot;The endpoints layer is antivirus and OS updates.&quot;}">
 <div class="meta"><b>Q2.2-016</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Blocking unauthorized communication with a firewall [</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints]</button>
+<p class="stem">Choose the best match. Blocking unauthorized communication with a firewall [1]</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints</button>
 <div class="ans"><b>Answer:</b> A Network entry<div class="why"><b>Why</b><p>Blocking unauthorized traffic with a firewall is the book&#x27;s Layer 1, network entry.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Network entry is the firewall&#x27;s layer.&quot;, &quot;2&quot;: &quot;Server placement is the DMZ&#x27;s layer.&quot;, &quot;3&quot;: &quot;Endpoints is the antivirus and update layer.&quot;}">
 <div class="meta"><b>Q2.2-017</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Encrypting communication with a VPN [</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints]</button>
+<p class="stem">Choose the best match. Encrypting communication with a VPN [1]</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints</button>
 <div class="ans"><b>Answer:</b> B Communication path<div class="why"><b>Why</b><p>Encrypting communication with a VPN is the book&#x27;s Layer 2, the communication path.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="3" data-wrong="{&quot;0&quot;: &quot;Network entry is the firewall&#x27;s layer.&quot;, &quot;1&quot;: &quot;The communication path is the VPN&#x27;s layer.&quot;, &quot;2&quot;: &quot;Server placement is the DMZ&#x27;s layer.&quot;}">
 <div class="meta"><b>Q2.2-018</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Installing antivirus software [</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints]</button>
+<p class="stem">Choose the best match. Installing antivirus software [1]</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints</button>
 <div class="ans"><b>Answer:</b> D Endpoints<div class="why"><b>Why</b><p>Installing antivirus software is the book&#x27;s Layer 4, endpoints, where antivirus and OS updates belong.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Network entry is the firewall&#x27;s layer.&quot;, &quot;1&quot;: &quot;The communication path is the VPN&#x27;s layer.&quot;, &quot;3&quot;: &quot;Endpoints is the antivirus and update layer.&quot;}">
 <div class="meta"><b>Q2.2-019</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Separating public-facing servers from the internal network using a DMZ [</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints]</button>
+<p class="stem">Choose the best match. Separating public-facing servers from the internal network using a DMZ [1]</p><button class="opt" data-k="0">A. Network entry,</button><button class="opt" data-k="1">B. Communication path,</button><button class="opt" data-k="2">C. Server placement,</button><button class="opt" data-k="3">D. Endpoints</button>
 <div class="ans"><b>Answer:</b> C Server placement<div class="why"><b>Why</b><p>Separating public-facing servers from the internal network with a DMZ is the book&#x27;s Layer 3, server placement.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -1919,13 +1921,13 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-035</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each description to the term: (a) creates an encrypted virtual private line over the Internet; (b) an area where servers exposed to the outside are placed separately from the internal network; (c) allows or denies communication based on rules set in advance. [</p><button class="opt" data-k="0">A. Firewall</button><button class="opt" data-k="1">B. VPN</button><button class="opt" data-k="2">C. DMZ]</button>
+<p class="stem">Match each description to the term: (a) creates an encrypted virtual private line over the Internet; (b) an area where servers exposed to the outside are placed separately from the internal network; (c) allows or denies communication based on rules set in advance. [1]</p><button class="opt" data-k="0">A. Firewall</button><button class="opt" data-k="1">B. VPN</button><button class="opt" data-k="2">C. DMZ</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.2-036</b><span>Lesson 2-2</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each measure to its layer: (a) blocking unauthorized communication with a firewall; (b) encrypting communication with a VPN; (c) installing antivirus software; (d) separating public servers with a DMZ. [</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Server placement</button><button class="opt" data-k="3">D. Endpoints]</button>
+<p class="stem">Match each measure to its layer: (a) blocking unauthorized communication with a firewall; (b) encrypting communication with a VPN; (c) installing antivirus software; (d) separating public servers with a DMZ. [1]</p><button class="opt" data-k="0">A. Network entry</button><button class="opt" data-k="1">B. Communication path</button><button class="opt" data-k="2">C. Server placement</button><button class="opt" data-k="3">D. Endpoints</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-2"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2045,25 +2047,25 @@ data-type="truefalse" data-correct="0" data-wrong="">
 data-type="mcq" data-correct="0" data-wrong="{&quot;1&quot;: &quot;Containment limits the scope of damage once an incident is detected.&quot;, &quot;2&quot;: &quot;Eradication removes the cause, such as the malware.&quot;, &quot;3&quot;: &quot;Prevention of recurrence comes at the end, after recovery.&quot;}">
 <div class="meta"><b>Q2.3-007</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Establishing response procedures in advance, in preparation for incidents [</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence]</button>
+<p class="stem">Choose the best match. Establishing response procedures in advance, in preparation for incidents [1]</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence</button>
 <div class="ans"><b>Answer:</b> A Preparation<div class="why"><b>Why</b><p>Preparation is the stage where response procedures and structures are established in advance.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="1" data-wrong="{&quot;0&quot;: &quot;Preparation is done in advance, before any incident.&quot;, &quot;2&quot;: &quot;Eradication removes the cause itself, which comes after the spread is stopped.&quot;, &quot;3&quot;: &quot;Prevention of recurrence is the last stage, after the system is restored.&quot;}">
 <div class="meta"><b>Q2.3-008</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Disconnecting a malware-infected computer from the network [</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence]</button>
+<p class="stem">Choose the best match. Disconnecting a malware-infected computer from the network [1]</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence</button>
 <div class="ans"><b>Answer:</b> B Containment<div class="why"><b>Why</b><p>Containment limits the scope so damage does not spread, which is what disconnecting an infected computer from the network does.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Preparation is setting up procedures beforehand.&quot;, &quot;1&quot;: &quot;Containment limits the spread but does not remove the cause.&quot;, &quot;3&quot;: &quot;Prevention of recurrence analyzes the cause afterwards so it does not return.&quot;}">
 <div class="meta"><b>Q2.3-009</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Removing the malware infection [</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence]</button>
+<p class="stem">Choose the best match. Removing the malware infection [1]</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence</button>
 <div class="ans"><b>Answer:</b> C Eradication<div class="why"><b>Why</b><p>Eradication is removing the cause, and the book&#x27;s example of a cause is malware.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="3" data-wrong="{&quot;0&quot;: &quot;Preparation is done before the incident.&quot;, &quot;1&quot;: &quot;Containment stops the damage spreading.&quot;, &quot;2&quot;: &quot;Eradication removes the cause but does not analyze it for the future.&quot;}">
 <div class="meta"><b>Q2.3-010</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip">answer in the book</span></div>
-<p class="stem">Choose the best match. Analyzing the cause and taking measures so the same incident does not occur again [</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence]</button>
+<p class="stem">Choose the best match. Analyzing the cause and taking measures so the same incident does not occur again [1]</p><button class="opt" data-k="0">A. Preparation,</button><button class="opt" data-k="1">B. Containment,</button><button class="opt" data-k="2">C. Eradication,</button><button class="opt" data-k="3">D. Prevention of recurrence</button>
 <div class="ans"><b>Answer:</b> D Prevention of recurrence<div class="why"><b>Why</b><p>Prevention of recurrence is analyzing the cause and taking measures so the same incident does not happen again.</p><p class="wn" hidden></p></div></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="2" data-wrong="{&quot;0&quot;: &quot;Data encrypted by ransomware is the book&#x27;s own example of an incident causing real damage.&quot;, &quot;1&quot;: &quot;Customer information leaked through unauthorized access is the book&#x27;s information leak incident type.&quot;, &quot;3&quot;: &quot;A web service unavailable due to an attack is the book&#x27;s service outage incident type.&quot;}">
@@ -2153,7 +2155,7 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q2.3-032</b><span>Lesson 2-3</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each action to its stage: (a) establishing response procedures in advance; (b) disconnecting a malware-infected computer from the network; (c) removing the malware infection; (d) analyzing the cause and taking measures so it does not recur. [</p><button class="opt" data-k="0">A. Preparation</button><button class="opt" data-k="1">B. Containment</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Prevention of recurrence]</button>
+<p class="stem">Match each action to its stage: (a) establishing response procedures in advance; (b) disconnecting a malware-infected computer from the network; (c) removing the malware infection; (d) analyzing the cause and taking measures so it does not recur. [1]</p><button class="opt" data-k="0">A. Preparation</button><button class="opt" data-k="1">B. Containment</button><button class="opt" data-k="2">C. Eradication</button><button class="opt" data-k="3">D. Prevention of recurrence</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="2-3"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2720,13 +2722,20 @@ $$('.ecard').forEach(c=>{ const b=$('.erev',c);
   c.onclick=()=>t(); b.onclick=e=>{e.stopPropagation(); t();};
 });
 $$('.lfig img,.fig img').forEach(img=>img.addEventListener('click',()=>{
-  const d=document.createElement('div'); d.className='lightbox';
+  const d=document.createElement('div'); d.className='lightbox'; d.setAttribute('role','dialog');
   const i2=document.createElement('img'); i2.src=img.getAttribute('src'); i2.alt=img.getAttribute('alt')||'';
-  d.appendChild(i2); document.body.appendChild(d);
-  d.addEventListener('click',()=>d.remove());
+  const x=document.createElement('button'); x.className='lbx'; x.type='button'; x.setAttribute('aria-label','Close'); x.textContent='×';
+  d.appendChild(x); d.appendChild(i2); document.body.appendChild(d);
+  const shut=()=>{d.remove(); document.removeEventListener('keydown',esc);};
+  const esc=e=>{if(e.key==='Escape')shut();};
+  x.onclick=shut;
+  d.addEventListener('click',e=>{ if(e.target===d) shut(); });
+  document.addEventListener('keydown',esc);
 }));
 const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ LES=null; show('essays'); };
 $$('.go').forEach(b=>b.onclick=()=>show(b.dataset.v,b.dataset.les));
+function navSync(){const h=document.querySelector('.top'),n=document.querySelector('.unitnav');if(h&&n)n.style.top=h.offsetHeight+'px';}
+navSync(); addEventListener('resize',navSync); addEventListener('orientationchange',()=>setTimeout(navSync,120));
 show('home');
 $$('.opt').forEach(b=>b.onclick=()=>{
   const q=b.closest('.q'); if(q.dataset.done)return; q.dataset.done='1'; q.classList.add('done');

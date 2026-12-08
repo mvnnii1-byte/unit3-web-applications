@@ -56,10 +56,12 @@ background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);back
 .unitnav .nlink{flex:0 0 auto;font-size:12px;line-height:1;padding:7px 10px;border:1px solid var(--line2);border-radius:999px;color:var(--ink2);text-decoration:none;white-space:nowrap;font-weight:600}
 .unitnav .nlink.on{color:#06222a;background:var(--accent);border-color:var(--accent)}
 .opt.chosen{border-color:var(--accent);background:rgba(63,224,205,.10)}
-.lightbox{position:fixed;inset:0;background:rgba(3,8,12,.94);z-index:4000;display:flex;align-items:center;justify-content:center;padding:10px;cursor:zoom-out}
-.lightbox img{max-width:100%;max-height:100%;border-radius:8px}
+.lightbox{position:fixed;inset:0;background:rgba(3,8,12,.97);z-index:4000;display:block;overflow:auto;-webkit-overflow-scrolling:touch;padding:0;cursor:zoom-out;overscroll-behavior:contain}
+.lightbox img{display:block;max-width:none;width:auto;height:auto;border-radius:0;cursor:zoom-out}
+.lightbox .lbx{position:fixed;top:10px;right:10px;z-index:1;border:1px solid var(--line2);background:#0d161c;color:#fff;border-radius:10px;width:40px;height:40px;font-size:20px;line-height:1;cursor:pointer}
 .fig img,.lfig img{width:100%;height:auto;max-width:100%;display:block;cursor:zoom-in}
-.top .in{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top .in{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:nowrap}
+.brand{flex:1 1 auto;min-width:0}
 .brand{font-weight:700;color:#fff;font-size:15px}
 .brand small{display:block;font-weight:400;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .tabs{display:flex;gap:8px;margin-left:auto}
@@ -282,7 +284,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b1-104" data-lesson="1">
 <div class="en"><span class="lbl">IMPACT ON SOCIETY</span><p>s-60s Birth of the computer (ENIAC, vacuum tubes) Mainly military and scientific computation 1970s-80s Spread of personal computers (PCs) Beginning of personal computer use 1990s Commercialization of the Internet; the Web Globalization of information; spread of email 2000s Rise of smartphones (iPhone, etc.) Explosive spread of mobile Internet 2010s onward Spread of cloud computing Large-scale data analysis and AI; &quot;IT as a service&quot; 2010s+ Computer PC Internet Smartphone Cloud Chronological order: computer, PC, Internet, smartphone, cloud</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ تاريخ التكنولوجيا محطات بالترتيب: كمبيوتر إنترنت موبايل كلاود. كل محطة أصغر وأكتر اتصالًا من اللي قبلها. في‎ الامتحان بيطلبوا الترتيب, فاحفظه بالعقود: ثم ثم ثم ثم‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ تاريخ التكنولوجيا محطات بالترتيب: كمبيوتر إنترنت موبايل كلاود. كل محطة أصغر وأكتر اتصالًا من اللي قبلها. في‎ الامتحان بيطلبوا الترتيب, فاحفظه بالعقود: ثم ثم ثم ثم‎</p></div></div>
 <div class="bi k-mistakes trap no-ar" id="b1-105" data-lesson="1">
 <div class="en"><span class="lbl">COMMON MISTAKES</span><p>&quot;Smartphones came before the Internet.&quot; The Internet was commercialized in the 1990s. Smartphones rose in the 2000s, on top of the Internet. &quot;Cloud computing is only storage.&quot; Cloud is IT delivered as a service over the Internet. It also supports large-scale data analysis and AI. EXAM MISTAKES • Putting the five stages in the wrong order in a Worked-Example-style question (see the School book questions page). • Writing &quot;the cloud&quot; as a place. The textbook means IT as a service.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -300,7 +302,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-question" id="b1-110" data-lesson="1">
 <div class="en"><span class="lbl">EXAM-STYLE QUESTION [6 MARKS]</span><p>Analyze how the spread of cloud computing (from the 2010s onward) has changed the way information technology is used. In your answer, refer to: large-scale data analysis, AI, and &quot;IT as a service&quot;. 3. Moore&#x27;s Law Moore&#x27;s Law is the empirical observation that the number of transistors on an integrated circuit doubles approximately every two years . It stayed largely accurate for many years, so computing power rose dramatically. A transistor is a tiny electronic switch inside a chip. More switches on the same chip means more computing power. 4. The limit Today transistors are so small that we are approaching a physical limit . Two problems appear: quantum tunneling (electrons slip through barriers) and leakage current (current escapes unintentionally). It becomes hard to get higher performance and lower power use at the same time.</p><div class="ans"><b>Answer</b><p>Model points: IT is delivered over the Internet as a service instead of owned hardware (1); data centres store and process very large data (1+1); this supports AI that learns from large data (1+1); users pay for and access IT when needed, anywhere (1).</p></div>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ قانون مور مش قانون فيزياء. هو ملاحظة: عدد الترانزستورات في الشريحة بيتضاعف تقريبًا كل سنتيئ. الترانزستور مفتاح إلكتروني صغير.‎ مفاتيح أكتر قوة أكبر.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ قانون مور مش قانون فيزياء. هو ملاحظة: عدد الترانزستورات في الشريحة بيتضاعف تقريبًا كل سنتيئ. الترانزستور مفتاح إلكتروني صغير.‎ مفاتيح أكتر قوة أكبر.‎</p></div></div>
 <div class="bi k-body no-ar" id="b1-111" data-lesson="1">
 <div class="en"><span class="lbl">EXERCISE 2 (PASSAGE)</span><p>Computers were invented in the 1940s and were initially used mainly for military and scientific computation. In the 1970s and 1980s, ( a ) became widespread. In the 1990s, ( b ) was commercialized. In the 2000s, ( c ) emerged, leading to the explosive spread of mobile Internet.</p><ol><li>Fill in the blanks (a)-(c).</li><li>What technology, which spread from the 2010s onward, supports large-scale data analysis and the use of AI?</li></ol>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -315,7 +317,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b1-115" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 1-1 · PART B</span><p>Leakage current Current escapes unintentionally Same two directions: parallel processing and quantum computers</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده لما الترانزستور يصغر أوي, الإلكترونات بتعدّي من الحواجز والتيار بيهرب الحل مبقاش تصغير بس: بنستخدم أكتر من معالج مع بعض أو كمبيوتر كمومي</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده لما الترانزستور يصغر أوي, الإلكترونات بتعدّي من الحواجز والتيار بيهرب الحل مبقاش تصغير بس: بنستخدم أكتر من معالج مع بعض أو كمبيوتر كمومي</p></div></div>
 <div class="bi k-outside" id="b1-116" data-lesson="1">
 <div class="en"><span class="lbl">OUT OF THE CURRICULUM</span><p>Textbook: &quot;Moore&#x27;s Law — the empirical observation that &quot;the number of transistors on an integrated circuit doubles approximately every two years.&quot;&quot;</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>خارج المنهج ٠‏ الا لاا نا نا ع1 ع0</p></div></div>
@@ -399,7 +401,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b1-143" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 1-1 · PART D</span><p>Quantum Expected to dramatically speed up computations that are difficult Uses qubits (superposition) computing for traditional computers, using quantum mechanics</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ يعني المعالجة بتحصل على الجهاز نفسه (العربية) فورًا. مش بنبعت للكلاود ونستنى. السبب: التأخير ولو ثانية ممكن‎ يعمل حادثة.‎ الث بيزوّد معلومات رقمية فوق الواقع. #الا بيحطك جوه عالم افتراضي. بيسرّع حسابات صعبة جدًا على الكمبيوتر العادي.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ يعني المعالجة بتحصل على الجهاز نفسه (العربية) فورًا. مش بنبعت للكلاود ونستنى. السبب: التأخير ولو ثانية ممكن‎ يعمل حادثة.‎ الث بيزوّد معلومات رقمية فوق الواقع. #الا بيحطك جوه عالم افتراضي. بيسرّع حسابات صعبة جدًا على الكمبيوتر العادي.‎</p></div></div>
 <div class="bi k-body" id="b1-144" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 1-1 · PART D</span><p>Correct information: cloud services started earlier: Amazon launched AWS in 2006. The 2010s are when cloud became widespread for ordinary users and companies. In the exam, use the textbook dating (2010s onward) for the stage order. 2010 ) AWS )</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>الصح: الكلاود بدأ قبل سنة لكن انتشاره الواسع كان من في الامتحان استخدم تاريخ الكتاب وما بعدها) لترتيب المراحل</p></div></div>
@@ -645,7 +647,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>فلتر السبام بيرتب الإيميل, متجر بيقترح منتجات, تطبيق ترجمة بيحؤّل لغة للغة, و7 بيكتب نص. هل دول كلهم نفس النوع من الم؟‎</p></div></div>
 <div class="bi k-list-heading" id="b2-104" data-lesson="2">
 <div class="en"><span class="lbl long">2. What is Artificial Intelligence (AI)?</span><p>AI (Artificial Intelligence) is a general term for technologies that reproduce or perform intelligent human behavior (learning, reasoning, judgment, etc.) on a computer. Examples: speech recognition, image recognition, translation.</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ الل اسم كبير لأي تقنية بتخلّي الكمبيوتر يعمل سلوك ذكي زي الإنسان: يتعلم, يفكر, يحكم. أمثلة: التعرف على الصوت, التعرف‎ على الصور, الترجمة.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ الل اسم كبير لأي تقنية بتخلّي الكمبيوتر يعمل سلوك ذكي زي الإنسان: يتعلم, يفكر, يحكم. أمثلة: التعرف على الصوت, التعرف‎ على الصور, الترجمة.‎</p></div></div>
 <div class="bi k-list-heading no-ar" id="b2-105" data-lesson="2">
 <div class="en"><span class="lbl">3. AI and its nested technologies</span><p>Inside AI there is machine learning . Inside machine learning there is deep learning . Built on deep learning is generative AI . They are nested categories , each more specialized than the last, not four separate technologies.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -684,7 +686,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>فلتر السبام وتوصية المنتجات شغلتين مختلفتين خالص. إيه اللي مشترك بينهم؟‎</p></div></div>
 <div class="bi k-body" id="b2-117" data-lesson="2">
 <div class="en"><span class="lbl">Prediction</span><p>examples finds patterns pattern rules new input Machine learning: data to patterns to predictions</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده الفكرة: بدل ما نكتب قواعد بإيديناء بندي الكمبيوتر أمثلة (داتا) وهو يطلّع الأنماط بنفسه ويتوقع. القاسم المشترك بين الفلتر والتوصية: الاتنين بيتعلموا أنماط من البيانات</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده الفكرة: بدل ما نكتب قواعد بإيديناء بندي الكمبيوتر أمثلة (داتا) وهو يطلّع الأنماط بنفسه ويتوقع. القاسم المشترك بين الفلتر والتوصية: الاتنين بيتعلموا أنماط من البيانات</p></div></div>
 <div class="bi k-outside no-ar" id="b2-118" data-lesson="2">
 <div class="en"><span class="lbl">OUT OF THE CURRICULUM</span><p>Textbook: &quot;A neural network is a system modeled after the workings of the nerve cells (neurons) of the human brain.&quot;</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -723,7 +725,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>نور طلبت من أداة ا تكتب كويز من الملخص. بعد دقيقة طلّعت أسئلة جديدة. جابتها منين؟‎</p></div></div>
 <div class="bi k-body" id="b2-130" data-lesson="2">
 <div class="en"><span class="lbl">WHY</span><p>Spam filter Machine learning Sorts existing emails Pedestrian recognition in a self-driving car Deep learning Learns complex image patterns Image generation from text Generative AI Creates new images Product recommendation Machine learning Predicts preferences from history</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ الم بيعمل حاجة جديدة (نص, صورة, صوت). فلتر السبام بيصئف بس, فمش وده سؤال بيتكرر: مثال على‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ الم بيعمل حاجة جديدة (نص, صورة, صوت). فلتر السبام بيصئف بس, فمش وده سؤال بيتكرر: مثال على‎</p></div></div>
 <div class="bi k-outside no-ar" id="b2-131" data-lesson="2">
 <div class="en"><span class="lbl">OUT OF THE CURRICULUM</span><p>Textbook: &quot;Generative AI can produce text that sounds plausible but is factually incorrect (a &quot;hallucination&quot;).&quot;</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -972,13 +974,13 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b3-106" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 1-3 · PART A</span><p>Face recognition Automatically detects and identifies human faces in photographs Smartphone unlocking EXAMPLES OF AI USE Healthcare Image-diagnosis AI (X-ray, CT), drug-discovery support</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ خدمات لازم تفرّق بينهم من وصفها: توصيات (من سلوكك القديم). مساعد صوتي (بتكلمه), ترجمة آلية (لغة للغة), التعرف على الوجه‎ (يكتشف ويعرّف الوش).‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ خدمات لازم تفرّق بينهم من وصفها: توصيات (من سلوكك القديم). مساعد صوتي (بتكلمه), ترجمة آلية (لغة للغة), التعرف على الوجه‎ (يكتشف ويعرّف الوش).‎</p></div></div>
 <div class="bi k-body no-ar" id="b3-107" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 1-3 · PART A</span><p>Agriculture Predicting harvest timing, detecting pests and diseases</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b3-108" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 1-3 · PART A</span><p>Manufacturing Automating quality inspection, predictive maintenance</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ اربط الصناعة بالمثال: صور أشعة طب. آفات ومحاصيل زراعة. فحص جودة وصيانة تنبؤية تصنيع. أحسن طريق توصيل‎ لوجستيات.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ اربط الصناعة بالمثال: صور أشعة طب. آفات ومحاصيل زراعة. فحص جودة وصيانة تنبؤية تصنيع. أحسن طريق توصيل‎ لوجستيات.‎</p></div></div>
 <div class="bi k-mistakes trap no-ar" id="b3-109" data-lesson="3">
 <div class="en"><span class="lbl">COMMON MISTAKES</span><p>&quot;Voice assistant and machine translation are the same thing.&quot; A voice assistant executes spoken commands. Translation converts text between languages. &quot;Image-diagnosis AI is used in agriculture.&quot; It detects diseases from X-ray/CT images: healthcare. EXAM MISTAKES • Mixing industries in match questions: link each example to its keyword (route, pest, X-ray, inspection).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -1011,7 +1013,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b3-119" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 1-3 · PART B</span><p>Probabilistic reasoning and prediction based on data It estimates what is most likely</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ الل شاطر في الأنماط: يلاقيها ويصنفهاء يتعرف على صور وصوت ونص ويولّدهم, ويتوقع الأرجح من البيانات.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ الل شاطر في الأنماط: يلاقيها ويصنفهاء يتعرف على صور وصوت ونص ويولّدهم, ويتوقع الأرجح من البيانات.‎</p></div></div>
 <div class="bi k-connect" id="b3-120" data-lesson="3">
 <div class="en"><span class="lbl">CONNECT IT</span><p>This is exactly the machine learning idea from Lesson 1-2 : patterns in data to predictions. machine learning</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>اربطها‎ ٠ أنماط في البيانات ثم توقعات.‎</p></div></div>
@@ -1260,7 +1262,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b4-106" data-lesson="4">
 <div class="en"><span class="lbl">LESSON 1-4 · PART A</span><p>Way the system is built Inappropriate variables, a proxy variable for a protected attribute, or the model design Biased output past unfairness patterns repeats the bias Biased training data leads to biased AI judgments</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ ال الل بيتعلم من البيانات. لو البيانات فيها تحيّز, هو هيكرره. الأسباب: بيانات ناقصة عن فئة, بيانات قديمة فيها تمييز, أو طريقة بناء النظام.‎ السرعة البطيئة للكمبيوتر مش سبب (ده خيار غلط في الامتحان).‎ بيانات متحيزة تدخل أحكام متحيزة تطلع.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ ال الل بيتعلم من البيانات. لو البيانات فيها تحيّز, هو هيكرره. الأسباب: بيانات ناقصة عن فئة, بيانات قديمة فيها تمييز, أو طريقة بناء النظام.‎ السرعة البطيئة للكمبيوتر مش سبب (ده خيار غلط في الامتحان).‎ بيانات متحيزة تدخل أحكام متحيزة تطلع.‎</p></div></div>
 <div class="bi k-mistakes trap no-ar" id="b4-107" data-lesson="4">
 <div class="en"><span class="lbl">COMMON MISTAKES</span><p>&quot;Algorithmic bias is caused by slow processing speed.&quot; It is caused by biased data or by how the system is built. &quot;The programmer must have intended the bias.&quot; Bias often appears without anyone intending it, because the data had it.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -1293,7 +1295,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
 <div class="bi k-body" id="b4-117" data-lesson="4">
 <div class="en"><span class="lbl">LESSON 1-4 · PART B</span><p>Mass collection of personal data Large amounts of online behavior data are collected and analyzed</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ مشكلتين خصوصية: مراقبة بالتعرف على الوجه, وجمع بيانات شخصية ضخمة من سلوكك على النت. اختيار أو‎ مش مشاكل خصوصية.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ مشكلتين خصوصية: مراقبة بالتعرف على الوجه, وجمع بيانات شخصية ضخمة من سلوكك على النت. اختيار أو‎ مش مشاكل خصوصية.‎</p></div></div>
 <div class="bi k-outside no-ar" id="b4-118" data-lesson="4">
 <div class="en"><span class="lbl">OUT OF THE CURRICULUM</span><p>Textbook: &quot;Views on responsibility differ depending on whether one is the developer, the user, the operator, etc., and have not yet been clearly determined.&quot;</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -1323,7 +1325,7 @@ footer.credits a{color:var(--accent)}
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>لو محدش يقدر يشرح ليه الل رفض طلب وظيفة؛ هل ده عادل؟ أنهي مبدأ ناقص؟‎</p></div></div>
 <div class="bi k-body" id="b4-127" data-lesson="4">
 <div class="en"><span class="lbl">SITUATION EXAMPLE</span><p>Fairness Not unjustly discriminating against any person A hiring AI evaluates fairly regardless of gender or group Transparency Showing the AI&#x27;s decision-making process Disclosing how the AI decided, in an easy-to- clearly understand way Privacy Handling personal information appropriately Not using collected data for purposes other than the protection original one Accountability Being answerable for the AI&#x27;s decisions Answering when an AI diagnosis is wrong</p>
-<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>بالعربي كده‎ مبادى, وكل واحد له كلمة مفتاح: من غير تمييز. وضح إزاي‎ تتحمل المسؤولية.‎</p></div></div>
+<span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده‎ مبادى, وكل واحد له كلمة مفتاح: من غير تمييز. وضح إزاي‎ تتحمل المسؤولية.‎</p></div></div>
 <div class="bi k-mistakes trap no-ar" id="b4-128" data-lesson="4">
 <div class="en"><span class="lbl">COMMON MISTAKES</span><p>&quot;Transparency and accountability are the same.&quot; Transparency shows how the AI decided. Accountability is being answerable for the result. &quot;Privacy protection means hiding the AI&#x27;s process.&quot; Privacy is about personal information. Hiding the process would break transparency.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book<span class="noar">the book has no Arabic here</span></span></div></div>
@@ -1574,43 +1576,43 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-007</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that overlays digital information on real-world images [A Autonomous driving,</button><button class="opt" data-k="1">B. AR,</button><button class="opt" data-k="2">C. VR]</button>
+<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that overlays digital information on real-world images</button><button class="opt" data-k="1">B. AR,</button><button class="opt" data-k="2">C. VR</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-008</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that uses AI to drive a vehicle without human operation [A Autonomous driving,</button><button class="opt" data-k="1">B. AR,</button><button class="opt" data-k="2">C. VR]</button>
+<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that uses AI to drive a vehicle without human operation</button><button class="opt" data-k="1">B. AR,</button><button class="opt" data-k="2">C. VR</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-009</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that allows users to immerse themselves in a virtual space generated by a computer [A Autonomous driving,</button><button class="opt" data-k="1">B. AR,</button><button class="opt" data-k="2">C. VR]</button>
+<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that allows users to immerse themselves in a virtual space generated by a computer</button><button class="opt" data-k="1">B. AR,</button><button class="opt" data-k="2">C. VR</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-016</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Taking classes through online learning. [</p><button class="opt" data-k="0">A. Changes in daily life,</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education]</button>
+<p class="stem">Choose the best match. Taking classes through online learning. [1]</p><button class="opt" data-k="0">A. Changes in daily life,</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-017</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Paying for purchases using a mobile payment app on a smartphone. [</p><button class="opt" data-k="0">A. Changes in daily life,</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education]</button>
+<p class="stem">Choose the best match. Paying for purchases using a mobile payment app on a smartphone. [1]</p><button class="opt" data-k="0">A. Changes in daily life,</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-018</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Sharing photos with friends on SNS. [</p><button class="opt" data-k="0">A. Changes in daily life,</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education]</button>
+<p class="stem">Choose the best match. Sharing photos with friends on SNS. [1]</p><button class="opt" data-k="0">A. Changes in daily life,</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-019</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. company introducing a work-from-home system. [A Changes in daily life,</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education]</button>
+<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. company introducing a work-from-home system.</button><button class="opt" data-k="1">B. Changes in industry and the economy,</button><button class="opt" data-k="2">C. Changes in healthcare and education</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -1622,7 +1624,7 @@ data-type="mcq" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-024</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose all that are emerging technologies.</p><button class="opt" data-k="0">A. Email</button><button class="opt" data-k="1">B. Autonomous driving</button><button class="opt" data-k="2">C. Personal computers</button><button class="opt" data-k="3">D. AR E VR F Quantum computing Extra coverage</button>
+<p class="stem">Choose all that are emerging technologies.</p><button class="opt" data-k="0">A. Email</button><button class="opt" data-k="1">B. Autonomous driving</button><button class="opt" data-k="2">C. Personal computers</button><button class="opt" data-k="3">D. AR E VR F Quantum computing</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -1808,7 +1810,7 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.1-065</b><span>Lesson 1-1</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each description to the technology: (a) overlays digital information on real-world images; (b) uses AI to drive a vehicle without human operation; (c) lets users immerse themselves in a computer-generated virtual space. [</p><button class="opt" data-k="0">A. Autonomous driving</button><button class="opt" data-k="1">B. AR</button><button class="opt" data-k="2">C. VR]</button>
+<p class="stem">Match each description to the technology: (a) overlays digital information on real-world images; (b) uses AI to drive a vehicle without human operation; (c) lets users immerse themselves in a computer-generated virtual space. [1]</p><button class="opt" data-k="0">A. Autonomous driving</button><button class="opt" data-k="1">B. AR</button><button class="opt" data-k="2">C. VR</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-1"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -1886,19 +1888,19 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-007</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that learns patterns from data to make predictions and judgments [A Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that learns patterns from data to make predictions and judgments</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-008</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that uses neural networks to learn complex patterns [A Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. technology that uses neural networks to learn complex patterns</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-009</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. AI technology that generates new data such as text and images [</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Choose the best match. AI technology that generates new data such as text and images [1]</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -1910,25 +1912,25 @@ data-type="mcq" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-017</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Automatically sorting spam emails [</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Choose the best match. Automatically sorting spam emails [1]</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-018</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Recognizing pedestrians on the road in autonomous driving [</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Choose the best match. Recognizing pedestrians on the road in autonomous driving [1]</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-019</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Automatically generating new images from text [</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Choose the best match. Automatically generating new images from text [1]</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-020</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Recommending products based on a user&#x27;s purchase history [</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Choose the best match. Recommending products based on a user&#x27;s purchase history [1]</p><button class="opt" data-k="0">A. Machine learning,</button><button class="opt" data-k="1">B. Deep learning,</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2108,7 +2110,7 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.2-061</b><span>Lesson 1-2</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each example to the technology: (a) automatically sorting spam emails; (b) recognizing pedestrians on the road in autonomous driving; (c) automatically generating new images from text; (d) recommending products from purchase history. [</p><button class="opt" data-k="0">A. ML</button><button class="opt" data-k="1">B. DL</button><button class="opt" data-k="2">C. Generative AI]</button>
+<p class="stem">Match each example to the technology: (a) automatically sorting spam emails; (b) recognizing pedestrians on the road in autonomous driving; (c) automatically generating new images from text; (d) recommending products from purchase history. [1]</p><button class="opt" data-k="0">A. ML</button><button class="opt" data-k="1">B. DL</button><button class="opt" data-k="2">C. Generative AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-2"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2174,25 +2176,25 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-005</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. YouTube recommends videos that match the user&#x27;s preferences [</p><button class="opt" data-k="0">A. Recommendation system,</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition]</button>
+<p class="stem">Choose the best match. YouTube recommends videos that match the user&#x27;s preferences [1]</p><button class="opt" data-k="0">A. Recommendation system,</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-006</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Speaking to a smartphone to check the weather [</p><button class="opt" data-k="0">A. Recommendation system,</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition]</button>
+<p class="stem">Choose the best match. Speaking to a smartphone to check the weather [1]</p><button class="opt" data-k="0">A. Recommendation system,</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-007</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Translating a foreign-language website into one&#x27;s native language [</p><button class="opt" data-k="0">A. Recommendation system,</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition]</button>
+<p class="stem">Choose the best match. Translating a foreign-language website into one&#x27;s native language [1]</p><button class="opt" data-k="0">A. Recommendation system,</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-008</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. smartphone camera automatically detects a person&#x27;s face [A Recommendation system,</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition]</button>
+<p class="stem">Choose the best match.</p><button class="opt" data-k="0">A. smartphone camera automatically detects a person&#x27;s face</button><button class="opt" data-k="1">B. Voice assistant,</button><button class="opt" data-k="2">C. Machine translation,</button><button class="opt" data-k="3">D. Face recognition</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2204,25 +2206,25 @@ data-type="mcq" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-015</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Optimizing delivery routes [</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics]</button>
+<p class="stem">Choose the best match. Optimizing delivery routes [1]</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-016</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Detecting diseases from X-ray images [</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics]</button>
+<p class="stem">Choose the best match. Detecting diseases from X-ray images [1]</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-017</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Detecting pests and diseases [</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics]</button>
+<p class="stem">Choose the best match. Detecting pests and diseases [1]</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-018</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Automating product quality inspection [</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics]</button>
+<p class="stem">Choose the best match. Automating product quality inspection [1]</p><button class="opt" data-k="0">A. Healthcare,</button><button class="opt" data-k="1">B. Agriculture,</button><button class="opt" data-k="2">C. Manufacturing,</button><button class="opt" data-k="3">D. Logistics</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2312,7 +2314,7 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-036</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[3 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each need to the AI application: (a) a farm wants to forecast when to harvest and spot pests; (b) a company wants shortest delivery routes; (c) a phone must unlock when it sees its owner. [</p><button class="opt" data-k="0">A. Logistics route optimization,</button><button class="opt" data-k="1">B. Face recognition,</button><button class="opt" data-k="2">C. Agriculture AI]</button>
+<p class="stem">Match each need to the AI application: (a) a farm wants to forecast when to harvest and spot pests; (b) a company wants shortest delivery routes; (c) a phone must unlock when it sees its owner. [1]</p><button class="opt" data-k="0">A. Logistics route optimization,</button><button class="opt" data-k="1">B. Face recognition,</button><button class="opt" data-k="2">C. Agriculture AI</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2384,7 +2386,7 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.3-056</b><span>Lesson 1-3</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each sector to an AI use: (a) healthcare; (b) agriculture; (c) manufacturing; (d) logistics. [</p><button class="opt" data-k="0">A. Predicting harvest timing</button><button class="opt" data-k="1">B. Analyzing medical images</button><button class="opt" data-k="2">C. Predictive maintenance</button><button class="opt" data-k="3">D. Optimizing delivery routes]</button>
+<p class="stem">Match each sector to an AI use: (a) healthcare; (b) agriculture; (c) manufacturing; (d) logistics. [1]</p><button class="opt" data-k="0">A. Predicting harvest timing</button><button class="opt" data-k="1">B. Analyzing medical images</button><button class="opt" data-k="2">C. Predictive maintenance</button><button class="opt" data-k="3">D. Optimizing delivery routes</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-3"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2456,25 +2458,25 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-006</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Not unjustly discriminating against any particular person or group [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Not unjustly discriminating against any particular person or group [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-007</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Showing the AI&#x27;s decision-making process and inner workings clearly [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Showing the AI&#x27;s decision-making process and inner workings clearly [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-008</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Handling personal information appropriately and protecting privacy [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Handling personal information appropriately and protecting privacy [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-009</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Being answerable for the AI&#x27;s decisions [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Being answerable for the AI&#x27;s decisions [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2492,25 +2494,25 @@ data-type="mcq" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-018</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Ensuring that a hiring AI evaluates fairly regardless of gender. [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Ensuring that a hiring AI evaluates fairly regardless of gender. [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-019</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Disclosing the AI&#x27;s decision-making process to users in an easy-to-understand way. [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Disclosing the AI&#x27;s decision-making process to users in an easy-to-understand way. [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-020</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Not using collected personal data for purposes other than as originally intended. [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Not using collected personal data for purposes other than as originally intended. [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-021</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[1 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Choose the best match. Being answerable when an AI&#x27;s diagnostic result turns out to be wrong. [</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Choose the best match. Being answerable when an AI&#x27;s diagnostic result turns out to be wrong. [1]</p><button class="opt" data-k="0">A. Fairness,</button><button class="opt" data-k="1">B. Transparency,</button><button class="opt" data-k="2">C. Privacy protection,</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -2600,13 +2602,13 @@ data-type="truefalse" data-correct="-1" data-wrong="">
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-037</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each description to the principle: (a) not unjustly discriminating against any person or group; (b) showing the AI&#x27;s decision-making process clearly; (c) handling personal information appropriately; (d) being answerable for the AI&#x27;s decisions. [</p><button class="opt" data-k="0">A. Fairness</button><button class="opt" data-k="1">B. Transparency</button><button class="opt" data-k="2">C. Privacy protection</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Match each description to the principle: (a) not unjustly discriminating against any person or group; (b) showing the AI&#x27;s decision-making process clearly; (c) handling personal information appropriately; (d) being answerable for the AI&#x27;s decisions. [1]</p><button class="opt" data-k="0">A. Fairness</button><button class="opt" data-k="1">B. Transparency</button><button class="opt" data-k="2">C. Privacy protection</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
 <div class="meta"><b>Q1.4-038</b><span>Lesson 1-4</span>
 <span>Sparkles Questions Book</span><span>[4 mark]</span><span class="achip none">no answer in the book</span></div>
-<p class="stem">Match each design decision to its most relevant principle: (a) collect fewer personal fields; (b) show the basis of a recommendation; (c) compare error rates across groups; (d) name a reviewer for complaints. [</p><button class="opt" data-k="0">A. Fairness</button><button class="opt" data-k="1">B. Transparency</button><button class="opt" data-k="2">C. Privacy protection</button><button class="opt" data-k="3">D. Accountability]</button>
+<p class="stem">Match each design decision to its most relevant principle: (a) collect fewer personal fields; (b) show the basis of a recommendation; (c) compare error rates across groups; (d) name a reviewer for complaints. [1]</p><button class="opt" data-k="0">A. Fairness</button><button class="opt" data-k="1">B. Transparency</button><button class="opt" data-k="2">C. Privacy protection</button><button class="opt" data-k="3">D. Accountability</button>
 <div class="ans"><b>Answer:</b> <i class="noans">The book does not give an answer for this question.</i></div></div>
 <div class="q" data-src="Sparkles Questions Book" data-les="1-4"
 data-type="mcq" data-correct="-1" data-wrong="">
@@ -3388,13 +3390,20 @@ $$('.ecard').forEach(c=>{ const b=$('.erev',c);
   c.onclick=()=>t(); b.onclick=e=>{e.stopPropagation(); t();};
 });
 $$('.lfig img,.fig img').forEach(img=>img.addEventListener('click',()=>{
-  const d=document.createElement('div'); d.className='lightbox';
+  const d=document.createElement('div'); d.className='lightbox'; d.setAttribute('role','dialog');
   const i2=document.createElement('img'); i2.src=img.getAttribute('src'); i2.alt=img.getAttribute('alt')||'';
-  d.appendChild(i2); document.body.appendChild(d);
-  d.addEventListener('click',()=>d.remove());
+  const x=document.createElement('button'); x.className='lbx'; x.type='button'; x.setAttribute('aria-label','Close'); x.textContent='×';
+  d.appendChild(x); d.appendChild(i2); document.body.appendChild(d);
+  const shut=()=>{d.remove(); document.removeEventListener('keydown',esc);};
+  const esc=e=>{if(e.key==='Escape')shut();};
+  x.onclick=shut;
+  d.addEventListener('click',e=>{ if(e.target===d) shut(); });
+  document.addEventListener('keydown',esc);
 }));
 const _ea=$('#eall'); if(_ea)_ea.onclick=()=>{ LES=null; show('essays'); };
 $$('.go').forEach(b=>b.onclick=()=>show(b.dataset.v,b.dataset.les));
+function navSync(){const h=document.querySelector('.top'),n=document.querySelector('.unitnav');if(h&&n)n.style.top=h.offsetHeight+'px';}
+navSync(); addEventListener('resize',navSync); addEventListener('orientationchange',()=>setTimeout(navSync,120));
 show('home');
 $$('.opt').forEach(b=>b.onclick=()=>{
   const q=b.closest('.q'); if(q.dataset.done)return; q.dataset.done='1'; q.classList.add('done');
