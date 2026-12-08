@@ -32,10 +32,10 @@ jobs:
             "1-unit1.html:unit1.html" \
             "2-unit2.html:unit2.html" \
             "4-unit4.html:unit4.html" \
-            "18-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
-            "16-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
-            "19-unit3-web-applications.pdf:unit3-web-applications.pdf" \
-            "20-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
+            "6-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
+            "7-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
+            "8-unit3-web-applications.pdf:unit3-web-applications.pdf" \
+            "9-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
             src="${pair%%:*}"; dst="${pair##*:}"
             if [ -f "$src" ]; then cp "$src" "$dst"; echo "$dst <- $src"; else echo "missing $src (skipped)"; fi
           done
@@ -47,5 +47,4 @@ jobs:
           if git diff --cached --quiet; then echo "already current"; exit 0; fi
           git commit -m "publish multipage [skip multipage]"
           git push
-
 
