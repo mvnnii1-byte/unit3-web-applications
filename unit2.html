@@ -286,7 +286,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">2. Https = Http + Tls</span><p>HTTPS (HTTP Secure) is a protocol that adds TLS encryption to HTTP. It gives three protections: encryption (against eavesdropping), tamper detection and verification of the partner (against impersonation). The setup procedure is the TLS handshake.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده: HTTPS هو HTTP + تشفير TLS. 3 حمايات: تشفير (محدش يقرا)، كشف التلاعب (محدش يغيّر من غير ما نعرف)، وتأكيد هوية (محدش ينتحل الطرف التاني).</p></div></div>
 <div class="bi k-body" id="b1-106" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>. Two kinds of keys, two jobs S TA G E W H AT HAPPENS METHOD ① Connection The server sends a digital certificate and a public key. The browser checks the server Public-key through a certificate authority (CA). ② Key exchange The browser creates a common key, encrypts it with the server&#x27;s public key and sends Public-key it. The server decrypts it with its private key. ③ Data Data is encrypted and exchanged with the shared common key. Common- communication ke ① Connection ② Key exchange ③ Data certificate + common key locked with public key locked common key Simplified textbook flow of the TLS handshake</p>
+<div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>3. Two kinds of keys, two jobs S TA G E W H AT HAPPENS METHOD ① Connection The server sends a digital certificate and a public key. The browser checks the server Public-key through a certificate authority (CA). ② Key exchange The browser creates a common key, encrypts it with the server&#x27;s public key and sends Public-key it. The server decrypts it with its private key. ③ Data Data is encrypted and exchanged with the shared common key. Common- communication ke ① Connection ② Key exchange ③ Data certificate + common key locked with public key locked common key Simplified textbook flow of the TLS handshake</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده بنستخدمه مرة واحدة عشان نبعت المفتاح. بس المفتاح الخاص عند السيرفر هو اللي يفتح، أي حد يقفل بيه:المفتاح العام زي قفل مفتوح . وبعدها المفتاح المشترك بيشّف ر البيانات الكبيرة بسرعة،المشترك بأمان</p></div></div>
 <div class="bi k-body" id="b1-107" data-lesson="1">
 <div class="en"><span class="lbl">REMEMBER · افتكر</span><p>Public-key shares the key safely. Common-key moves the data fast. Together: security and speed.</p>
@@ -313,7 +313,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>True / False 4. Name the three threats HTTPS protects against.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b1-115" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>. Which method shares the key safely in HTTPS? A Public-key cryptography B Common-key cryptography C A digital signature D Multi-factor authentication 6. Why is common-key cryptography used for the data? A It needs no key B It is the only secure method C It exchanges large amounts of data quickly D It encrypts passwords only 7. HTTPS exchanges all data using public-key cryptography. True / False 8. State in one sentence why the two methods are combined.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>5. Which method shares the key safely in HTTPS? A Public-key cryptography B Common-key cryptography C A digital signature D Multi-factor authentication 6. Why is common-key cryptography used for the data? A It needs no key B It is the only secure method C It exchanges large amounts of data quickly D It encrypts passwords only 7. HTTPS exchanges all data using public-key cryptography. True / False 8. State in one sentence why the two methods are combined.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body" id="b1-116" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>Answers: 1-B 2-D 3-True 4-Eavesdropping, tampering, impersonation. 5-A 6-C 7-False 8-Public-key shares the key safely and common-key moves data quickly, giving security and speed.</p>
@@ -334,7 +334,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>Answer: Model points: public-key lets two sides share a key safely without sending a secret first (1+1); but it is slow for large data (1); common-key is fast (1); so the common key is shared safely and then used for the data (1); result is secure and fast (1).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b1-122" data-lesson="1">
-<div class="en"><span class="lbl">Try 1 (Questions 1-3)</span><p>. In HTTPS communication, what cryptographic method is used so that the browser and server can safely share a common key? 2. What cryptographic method is used for data communication after the common key has been shared? 3. Briefly explain the reason for combining the methods in (1) and (2), based on the characteristics of each method.</p>
+<div class="en"><span class="lbl">Try 1 (Questions 1-3)</span><p>1. In HTTPS communication, what cryptographic method is used so that the browser and server can safely share a common key? 2. What cryptographic method is used for data communication after the common key has been shared? 3. Briefly explain the reason for combining the methods in (1) and (2), based on the characteristics of each method.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b1-123" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>Answer: 1. Public-key cryptography. 2. Common-key cryptography. 3. Public-key is safe for sharing a key but slow; common-key is fast for data.</p>
@@ -343,7 +343,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">Exercise 2 (Passage)</span><p>HTTPS communication, used to access websites safely, combines multiple cryptographic technologies. First, the web server sends a ( a ) and a public key to the browser. The browser verifies whether the server is authentic through ( b ). Next, the browser creates a ( c ) for communication and encrypts it with the server&#x27;s public key before sending. After this, all data communication is encrypted using this ( c ).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b1-125" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>. Briefly explain the reason for using common-key cryptography rather than public-key cryptography for data communication.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>2. Briefly explain the reason for using common-key cryptography rather than public-key cryptography for data communication.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b1-126" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 2-1 · PART A</span><p>Answer: 1. (a) digital certificate, (b) the certificate authority (the certificate), (c) common key. 2. Common-key cryptography is much faster for large amounts of data.</p>
@@ -436,7 +436,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-1 · PART C</span><p>CHECK YOURSELF · · راجع نفسكPARTC 1. Which technology detects data tampering and gives non-repudiation? A Digital certificate B Encryption C Digital signature D Multi-factor authentication 2. Which technology verifies the communication partner is authentic? A Digital certificate B Digital signature C Encryption</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b1-156" data-lesson="1">
-<div class="en"><span class="lbl">D A Vpn</span><p>. A digital signature improves communication speed. True / False 4. Match the threat to the technology: a user is led to a fake website.</p>
+<div class="en"><span class="lbl">D A Vpn</span><p>3. A digital signature improves communication speed. True / False 4. Match the threat to the technology: a user is led to a fake website.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b1-157" data-lesson="1">
 <div class="en"><span class="lbl">Worked Example (2)</span><p>Match each threat (a-c) with the most appropriate security technology (A Encryption, B Digital signature, C Digital certificate). a I want to prevent communication content from being read by third parties. b I want to verify that data has not been altered during communication. c I want to verify that the communication partner is authentic.</p>
@@ -466,19 +466,19 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">In A New Context</span><p>A small online shop wants to secure both customer login and payment. Using what you learned, name two security technologies it should use and say where each one helps, then identify one threat that could still remain.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself no-ar" id="b1-166" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>. HTTPS = HTTP + TLS: encryption, tamper detection, partner verification.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>1. HTTPS = HTTP + TLS: encryption, tamper detection, partner verification.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself no-ar" id="b1-167" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>. Public-key: share the key safely. Common-key: exchange data fast.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>2. Public-key: share the key safely. Common-key: exchange data fast.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself no-ar" id="b1-168" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>. MFA = two or more different factors (knowledge, possession, biometric).</p>
+<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>3. MFA = two or more different factors (knowledge, possession, biometric).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself no-ar" id="b1-169" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>. Encryption → eavesdropping; signature → tampering/non-repudiation; certificate → fake site; MFA → unauthorized login.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>4. Encryption → eavesdropping; signature → tampering/non-repudiation; certificate → fake site; MFA → unauthorized login.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself" id="b1-170" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>. Security = combining technologies. • Mixing the two key types. • Two passwords called MFA. • Matching threat to the wrong technology.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · 10-MINUTE REVIEW</span><p>5. Security = combining technologies. • Mixing the two key types. • Two passwords called MFA. • Matching threat to the wrong technology.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>أخطاء االمتحان . وربط التهديد بالتقنية،MFA ، المفتاحين: أخطاء3 أهم</p></div></div>
 <div class="bi k-checkyourself no-ar" id="b1-171" data-lesson="1">
 <div class="en"><span class="lbl">PRACTICE · تمّر ن</span><p>Questions Book: Concept C7 (Match the threat to the protection), Concept C8 (HTTPS and keys), Concept C9 (Authentication and MFA).</p>
@@ -496,19 +496,19 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Cryptographic Technologies and Authentication 8. What you can do after this lesson · بعد الدرس تقدر 1. Define HTTPS as HTTP with TLS added, and state its three protections: encryption, detection of tampering, and verification of the communication partner, against eavesdropping, tampering and impersonation.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-176" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Describe the three stages of the TLS handshake in order: connection (certificate and public key sent, verified through a CA), key exchange (browser makes a common key, encrypts it with the public key, server decrypts with the private key), data communication (encrypted with the common key).</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>2. Describe the three stages of the TLS handshake in order: connection (certificate and public key sent, verified through a CA), key exchange (browser makes a common key, encrypts it with the public key, server decrypts with the private key), data communication (encrypted with the common key).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-177" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Explain why the two methods are combined: public-key cryptography shares the key safely, common-key cryptography moves large amounts of data quickly.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>3. Explain why the two methods are combined: public-key cryptography shares the key safely, common-key cryptography moves large amounts of data quickly.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-178" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Define multi-factor authentication as two or more of the three factors (knowledge, possession, biometric), and classify any login example.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>4. Define multi-factor authentication as two or more of the three factors (knowledge, possession, biometric), and classify any login example.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-179" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Match each threat to its technology: encryption (reading), digital signature (tampering, impersonation of the sender, non-repudiation), digital certificate (authentic partner), multi-factor authentication (unauthorized login).</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>5. Match each threat to its technology: encryption (reading), digital signature (tampering, impersonation of the sender, non-repudiation), digital certificate (authentic partner), multi-factor authentication (unauthorized login).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints" id="b1-180" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Explain why security comes from combining technologies, with the online shopping sequence.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>6. Explain why security comes from combining technologies, with the online shopping sequence.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>9. Precise conclusions · استنتاجات دقيقة</p></div></div>
 <div class="bi k-keypoints no-ar" id="b1-181" data-lesson="1">
 <div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Conclusion 1: HTTPS is a bundle of three protections, not only encryption The definition lists encryption, detection of tampering and verification of the communication partner. These answer three threats: eavesdropping, tampering and impersonation. So an answer that says HTTPS only hides data is incomplete. The padlock in the address bar means the browser has set up this protection with the site. It does not by itself prove that the site owner is honest; the lesson says only that the partner is verified through the certificate process.</p>
@@ -541,22 +541,22 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Conclusion 8: a note about the key exchange shown in the textbook The table shows one way a common key can be shared, with the browser encrypting the key with the server&#x27;s public key. The lesson itself notes that current versions of TLS use Diffie-Hellman key agreement instead. For the exam, write the textbook stages as they are. Treat the described exchange as the teaching model of the idea: share a key safely first, then use it for the data.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-191" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. What you can infer · تستنتج إيه 1. From the handshake order: the certificate must be verified before the key exchange, because encrypting a secret key for an unverified server would send it to a possible impostor. This is a reasoned consequence of the table, not a separate stated rule.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>10. What you can infer · تستنتج إيه 1. From the handshake order: the certificate must be verified before the key exchange, because encrypting a secret key for an unverified server would send it to a possible impostor. This is a reasoned consequence of the table, not a separate stated rule.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-192" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the pair multi-factor and leaked password: the more different the factors are in kind, the harder it is for one attack to break both. Two knowledge factors can be stolen by the same trick, such as a fake page.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>2. From the pair multi-factor and leaked password: the more different the factors are in kind, the harder it is for one attack to break both. Two knowledge factors can be stolen by the same trick, such as a fake page.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-193" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the shop scenario: with HTTPS and multi-factor login the shop still has threats that the four technologies do not remove, for example a customer who gives the code to a stranger, or a weak device. The question asks for one remaining threat, so a reasoned example is accepted.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>3. From the shop scenario: with HTTPS and multi-factor login the shop still has threats that the four technologies do not remove, for example a customer who gives the code to a stranger, or a weak device. The question asks for one remaining threat, so a reasoned example is accepted.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-194" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the school portal case: a password plus one-time password gives a stronger login. A drawback appears for a student with no smartphone, so the school needs another possession factor or a solution for that student.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>4. From the school portal case: a password plus one-time password gives a stronger login. A drawback appears for a student with no smartphone, so the school needs another possession factor or a solution for that student.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-195" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the table of services: banking, SNS, shopping and laptops all combine knowledge or biometric with possession. Possession is the most common second factor, which is why a phone is so often required.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>5. From the table of services: banking, SNS, shopping and laptops all combine knowledge or biometric with possession. Possession is the most common second factor, which is why a phone is so often required.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-196" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Contrasts that decide marks · فروق بتحسم الدرجات TERM A TERM B THE DIFFERENCE Public-key Common-key Public-key shares a key safely (two different keys). Common-key exchanges cryptography cryptography data quickly (one shared key).</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>11. Contrasts that decide marks · فروق بتحسم الدرجات TERM A TERM B THE DIFFERENCE Public-key Common-key Public-key shares a key safely (two different keys). Common-key exchanges cryptography cryptography data quickly (one shared key).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-197" data-lesson="1">
 <div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Encryption Digital signature Encryption keeps content from being read. A signature detects tampering and impersonation and gives non-repudiation.</p>
@@ -601,7 +601,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Saying HTTPS makes a site honest. It protects the communication and verifies the partner.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-211" data-lesson="1">
-<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Self-check with answers · راجع نفسك Q. Name the three stages of the TLS handshake in this lesson.</p>
+<div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>14. Self-check with answers · راجع نفسك Q. Name the three stages of the TLS handshake in this lesson.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b1-212" data-lesson="1">
 <div class="en"><span class="lbl long">LESSON 2-1 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Connection (certificate and public key), key exchange (common key encrypted with the public key), data communication (common key).</p>
@@ -682,19 +682,19 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>Answer: browser connects → browser verifies certificate → keys shared → data encrypted with the session key EXPLAIN IT TO A 1 0 - YEAR - O L D · اشرحها لطفل Public-key is like a mailbox: anyone can post a letter through the slot (public key) but only the owner has the key to open it (private key). Common key is one key that both friends already share.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>. والمفتاح المشترك مفتاح واحد الاتنين معاهم. أي حد يرمي جواب (المفتاح العام) بس صاحب الصندوق بس معاه المفتاح الخاص:الصندوق</p></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-238" data-lesson="1">
-<div class="en"><span class="lbl">SPOTTHEMISTAKE · اكتشف الغلطة</span><p>. &quot;Password + PIN is multi-factor authentication.&quot; Mistake and fix: Both are knowledge, so it is the same category. MFA needs different categories.</p>
+<div class="en"><span class="lbl">SPOTTHEMISTAKE · اكتشف الغلطة</span><p>1. &quot;Password + PIN is multi-factor authentication.&quot; Mistake and fix: Both are knowledge, so it is the same category. MFA needs different categories.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-239" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>. &quot;A digital signature hides the content.&quot; Mistake and fix: Encryption hides the content. A signature detects tampering and proves the sender.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>2. &quot;A digital signature hides the content.&quot; Mistake and fix: Encryption hides the content. A signature detects tampering and proves the sender.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap" id="b1-240" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>. &quot;Public-key cryptography is used for all the data.&quot; Mistake and fix: It is slow. It shares the key; common-key cryptography sends the data.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>3. &quot;Public-key cryptography is used for all the data.&quot; Mistake and fix: It is slow. It shares the key; common-key cryptography sends the data.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>اللي مش من الباقي</p></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-241" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>. Fingerprint, face, PIN, iris Answer: PIN: knowledge, the rest are biometric.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>1. Fingerprint, face, PIN, iris Answer: PIN: knowledge, the rest are biometric.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-242" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>. Encryption, signature, certificate, firewall Answer: Firewall: network control (Lesson 2-2), the rest are in Lesson 2-1.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>2. Encryption, signature, certificate, firewall Answer: Firewall: network control (Lesson 2-2), the rest are in Lesson 2-1.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-243" data-lesson="1">
 <div class="en"><span class="lbl">TEACHER&#x27;S TRAP · فخ المدّر س</span><p>&quot;Which technology verifies a site?&quot; with signature as a close option Trap: Certificate verifies the site. Signature protects a message.</p>
@@ -715,7 +715,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>Answers: key; certificate RANK THE ANSWERS · رّت ب الإجابات Why does HTTPS use both kinds of cryptography? 1. Because it is a rule.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-249" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>. Public key shares the key safely but is slow; common key is fast for the data, so HTTPS uses both.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>3. Public key shares the key safely but is slow; common key is fast for the data, so HTTPS uses both.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-250" data-lesson="1">
 <div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>Why does HTTPS use both kinds of cryptography? 1. Because it is a rule. 2. Because public key is slow. 3. Public key shares the key safely but is slow; common key is fast for the data, so HTTPS uses both. Best to worst: 3, 2, 1</p>
@@ -739,10 +739,10 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>STEP - B Y - STEPTEMPLATE · قالب الإجابة 1. Name the idea from the lesson in your first sentence.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-257" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>. Link each fact to the situation in the question with &quot;because&quot; or &quot;so&quot;.</p>
+<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>3. Link each fact to the situation in the question with &quot;because&quot; or &quot;so&quot;.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-258" data-lesson="1">
-<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>. HTTPS is HTTP plus? 2. Fast cryptography? 3. Shares keys safely? 4. Proves a site is genuine? 5. Detects tampering? 6. Password + OTP is? 7. Fingerprint is? 8. Password is? 9. Phone OTP is? 10. Password + PIN is MFA? Key: 1) TLS 2) common key 3) public key 4) certificate 5) signature 6) MFA 7) biometric 8) knowledge 9) possession 10) False</p>
+<div class="en"><span class="lbl">LESSON 2-1 · EXAM TOOLKIT</span><p>1. HTTPS is HTTP plus? 2. Fast cryptography? 3. Shares keys safely? 4. Proves a site is genuine? 5. Detects tampering? 6. Password + OTP is? 7. Fingerprint is? 8. Password is? 9. Phone OTP is? 10. Password + PIN is MFA? Key: 1) TLS 2) common key 3) public key 4) certificate 5) signature 6) MFA 7) biometric 8) knowledge 9) possession 10) False</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b1-259" data-lesson="1">
 <div class="en"><span class="lbl">Confidence Meter</span><p>I can explain HTTPS and TLS ○ ◐ ● I can compare the technologies ○ ◐ ● I can say what is and is not MFA ○ ◐ ● ○ not yet · ◐ nearly · ● I can teach it. Re-do the ○ and ◐ rows tomorrow.</p>
@@ -766,10 +766,10 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">SCENARIO · موقف</span><p>An organization&#x27;s network holds customer records and financial files. Attackers constantly look for a way in. Is one lock on the front door enough? 2. Firewall A firewall is installed at the entry/exit point of a network and allows or denies communication based on rules set in advance. Example: allow access to the web server, but deny direct external access to the database server.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>هل قفل واحد على الباب الأمامي كفاية؟. المهاجمين بيدوروا على مدخل.شبكة مؤسسة فيها سجلات عملاء وملفات مالية</p></div></div>
 <div class="bi k-body no-ar" id="b2-104" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · PART A</span><p>. VPN (Virtual Private Network) A VPN creates an encrypted virtual private line (tunnel) over the Internet so you can connect safely from a remote location. Uses: remote work and connecting branches. Because the content is encrypted, the risk of eavesdropping on public Wi-Fi is reduced.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · PART A</span><p>3. VPN (Virtual Private Network) A VPN creates an encrypted virtual private line (tunnel) over the Internet so you can connect safely from a remote location. Uses: remote work and connecting branches. Because the content is encrypted, the risk of eavesdropping on public Wi-Fi is reduced.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b2-105" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · PART A</span><p>. DMZ (Demilitarized Zone) A DMZ is an area where servers exposed to the outside (web servers, mail servers) are placed separately from the internal network. If a public server is attacked, damage to the internal network is prevented.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · PART A</span><p>4. DMZ (Demilitarized Zone) A DMZ is an area where servers exposed to the outside (web servers, mail servers) are placed separately from the internal network. If a public server is attacked, damage to the internal network is prevented.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body" id="b2-106" data-lesson="2">
 <div class="en"><span class="lbl">LESSON 2-2 · PART A</span><p>Internet Firewall DMZ Firewall Internal outside rules web server rules database A DMZ keeps public servers away from internal data TOOL DOESWH AT KEYWORD Firewall Allows or denies traffic by rules Entry/exit, rules VPN Encrypted tunnel for safe remote connection Tunnel, remote DMZ Separate zone for public-facing servers Separatio</p>
@@ -805,7 +805,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">Worked Example (2)</span><p>Match each description (a-c) with the most appropriate term (A Firewall, B VPN, C DMZ). a A technology that creates an encrypted virtual private line over the Internet for safe connection from a remote location b An area where servers exposed to the outside are placed separately from the internal network c A system that allows or denies communication based on rules set in advance Answer: a: B. b: C. c: A.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b2-117" data-lesson="2">
-<div class="en"><span class="lbl">Try 1 (Questions 1-3)</span><p>. What is the term for the system installed at the entry/exit point of a network that allows or denies communication based on rules? 2. What is the three-letter abbreviation for the technology that creates an encrypted virtual private line over the Internet? 3. What is the three-letter abbreviation for the area where servers exposed to the outside are placed separately from the internal network? Answer: 1. Firewall. 2. VPN. 3. DMZ.</p>
+<div class="en"><span class="lbl">Try 1 (Questions 1-3)</span><p>1. What is the term for the system installed at the entry/exit point of a network that allows or denies communication based on rules? 2. What is the three-letter abbreviation for the technology that creates an encrypted virtual private line over the Internet? 3. What is the three-letter abbreviation for the area where servers exposed to the outside are placed separately from the internal network? Answer: 1. Firewall. 2. VPN. 3. DMZ.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b2-118" data-lesson="2">
 <div class="en"><span class="lbl">LESSON 2-2 · PART A</span><p>A Connecting safely from home to an organization&#x27;s network B Connecting offices in different locations safely C Automatically deleting files infected with viruses D Encrypting communication content on public Wi-Fi Answer: C.</p>
@@ -904,13 +904,13 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">In A New Context</span><p>A hospital moves its patient records to a cloud service and lets doctors access them from home. Using zero trust and defense in depth, suggest two measures it should apply and say where each one helps, then identify one risk that could still remain.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself no-ar" id="b2-150" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · 10-MINUTE REVIEW</span><p>. VPN: encrypted tunnel for remote work and branches; safer on public Wi-Fi.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · 10-MINUTE REVIEW</span><p>2. VPN: encrypted tunnel for remote work and branches; safer on public Wi-Fi.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself no-ar" id="b2-151" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · 10-MINUTE REVIEW</span><p>. Defense in depth: 4 layers (entry, communication path, server placement, endpoints).</p>
+<div class="en"><span class="lbl">LESSON 2-2 · 10-MINUTE REVIEW</span><p>4. Defense in depth: 4 layers (entry, communication path, server placement, endpoints).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself" id="b2-152" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · 10-MINUTE REVIEW</span><p>. Zero trust: trust nothing, verify every access. • Mixing which layer a measure belongs to. • VPN described as virus removal. • &quot;Inside is safe&quot; as zero trust.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · 10-MINUTE REVIEW</span><p>5. Zero trust: trust nothing, verify every access. • Mixing which layer a measure belongs to. • VPN described as virus removal. • &quot;Inside is safe&quot; as zero trust.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>أخطاء االمتحان . عزلDMZ ، نفقVPN ، قواعدfirewall :احفظ كل أداة بكلمتها</p></div></div>
 <div class="bi k-checkyourself no-ar" id="b2-153" data-lesson="2">
 <div class="en"><span class="lbl">PRACTICE · تمّر ن</span><p>Questions Book: Concept C10 (Network security design) and Concept C7 (Match the threat to the protection).</p>
@@ -928,19 +928,19 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Network Security Design 9. What you can do after this lesson · بعد الدرس تقدر 1. Define a firewall (allows or denies communication at the entry/exit point of a network by preset rules), a VPN (encrypted virtual private line, a tunnel, over the Internet) and a DMZ (separate area for servers exposed to the outside).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-158" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Give the two main uses of a VPN (remote work, connecting branches) and the benefit on public Wi-Fi (communication content is encrypted, so the eavesdropping risk is reduced).</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>2. Give the two main uses of a VPN (remote work, connecting branches) and the benefit on public Wi-Fi (communication content is encrypted, so the eavesdropping risk is reduced).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-159" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. List the four layers of defense in depth with their measures: network entry (firewall), communication path (VPN), server placement (DMZ), endpoints (antivirus and OS updates).</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>3. List the four layers of defense in depth with their measures: network entry (firewall), communication path (VPN), server placement (DMZ), endpoints (antivirus and OS updates).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-160" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Define defense in depth and zero trust, and explain why the old perimeter idea is no longer enough.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>4. Define defense in depth and zero trust, and explain why the old perimeter idea is no longer enough.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-161" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Classify any measure by layer and any scenario by the best technology.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>5. Classify any measure by layer and any scenario by the best technology.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints" id="b2-162" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Design a layered network for a given organization and give two reasons for layering.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>6. Design a layered network for a given organization and give two reasons for layering.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>10. Precise conclusions · استنتاجات دقيقة</p></div></div>
 <div class="bi k-keypoints no-ar" id="b2-163" data-lesson="2">
 <div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Conclusion 1: each tool controls a different place Firewall: the entry and exit point, deciding what may pass. VPN: the communication path, making what passes unreadable. DMZ: the placement of servers, limiting what an attack on a public server can reach. Endpoint measures: the devices themselves. Because each tool works at a different place, they do not replace each other. A firewall does not encrypt, a VPN does not decide which traffic is allowed, and a DMZ does not scan for viruses. The question to ask in any item is: where does this measure work? Conclusion 2: a firewall decides by rules written in advance The example in the lesson allows access to the web server and denies direct external access to the database server. The key words are rules set in advance. It follows that a firewall is only as good as its rules, and that it controls traffic crossing the boundary. It cannot by itself protect against something that is already inside, or against a user who is allowed through. That is one reason the lesson does not stop at the firewall.</p>
@@ -970,25 +970,25 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Conclusion 8: no design removes all risk The scenario questions (a hospital moving records to the cloud with doctors accessing from home) ask for a risk that could still remain. A reasoned answer is accepted, for example a user whose valid login is stolen, or a measure that is badly configured, or a device that is not updated. The lesson&#x27;s point is that layering makes one breach far less likely to expose the whole network. It does not claim that breaches are impossible.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-172" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. What you can infer · تستنتج إيه 1. From the DMZ idea: the more exposed a server is, the farther it should be from the data that matters. A company with a public website and a customer database should keep the database inside, the website in the</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>11. What you can infer · تستنتج إيه 1. From the DMZ idea: the more exposed a server is, the farther it should be from the data that matters. A company with a public website and a customer database should keep the database inside, the website in the</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-173" data-lesson="2">
-<div class="en"><span class="lbl">Dmz.</span><p>. From the VPN and remote work: remote staff create a path across the Internet, so a VPN is needed on that path, and zero trust still asks for identity verification once they arrive.</p>
+<div class="en"><span class="lbl">Dmz.</span><p>2. From the VPN and remote work: remote staff create a path across the Internet, so a VPN is needed on that path, and zero trust still asks for identity verification once they arrive.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-174" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the cloud and remote work blurring the boundary: where data lives outside the office, a perimeter firewall cannot protect it alone, so verification per access becomes the main control.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>3. From the cloud and remote work blurring the boundary: where data lives outside the office, a perimeter firewall cannot protect it alone, so verification per access becomes the main control.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-175" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the layers table: the endpoint layer exists because attacks may arrive through the user&#x27;s own device.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>4. From the layers table: the endpoint layer exists because attacks may arrive through the user&#x27;s own device.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-176" data-lesson="2">
 <div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Antivirus and OS updates protect the last layer when the earlier layers have been passed.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-177" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the hospital scenario: two measures from the lesson that fit are zero-trust verification of each doctor&#x27;s access and a VPN for the path from home. The remaining risk must be named, which shows the answer is not a perfect protection.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>5. From the hospital scenario: two measures from the lesson that fit are zero-trust verification of each doctor&#x27;s access and a VPN for the path from home. The remaining risk must be named, which shows the answer is not a perfect protection.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-178" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Contrasts that decide marks · فروق بتحسم الدرجات TERM A TERM B THE DIFFERENCE Firewall VPN Firewall allows or denies traffic by rules at the entry point. VPN encrypts the communication path.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>12. Contrasts that decide marks · فروق بتحسم الدرجات TERM A TERM B THE DIFFERENCE Firewall VPN Firewall allows or denies traffic by rules at the entry point. VPN encrypts the communication path.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-179" data-lesson="2">
 <div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>DMZ Internal network DMZ holds servers exposed to the outside. The internal network holds protected data and is kept separate.</p>
@@ -1018,7 +1018,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Confusing defense in depth (layers) with zero trust (verification).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-188" data-lesson="2">
-<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Self-check with answers · راجع نفسك Q. Give the definition of a firewall.</p>
+<div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>15. Self-check with answers · راجع نفسك Q. Give the definition of a firewall.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b2-189" data-lesson="2">
 <div class="en"><span class="lbl long">LESSON 2-2 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>A system at the entry/exit point of a network that allows or denies communication by rules set in advance.</p>
@@ -1090,19 +1090,19 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>Answer: firewall (entry) → VPN (path) → DMZ (server placement) → endpoint EXPLAIN IT TO A 1 0 - YEAR - O L D · اشرحها لطفل A school: the gate guard is the firewall, a private bus is the VPN, the visitors room near the gate is the DMZ, and each classroom lock is an endpoint. Zero trust is checking ID at every door, even for students.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>يعنيendpoint. Zero trust وقفل كل فصل هو،DMZ غرفة الزوار عند البوابة هي،VPN الأتوبيس الخاص هو، البواب هو الفايروول:مدرسة .تتأكد من الهوية عند كل باب</p></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-212" data-lesson="2">
-<div class="en"><span class="lbl">SPOTTHEMISTAKE · اكتشف الغلطة</span><p>. &quot;A VPN decides which traffic to allow by rules.&quot; Mistake and fix: That is a firewall. A VPN encrypts a tunnel.</p>
+<div class="en"><span class="lbl">SPOTTHEMISTAKE · اكتشف الغلطة</span><p>1. &quot;A VPN decides which traffic to allow by rules.&quot; Mistake and fix: That is a firewall. A VPN encrypts a tunnel.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-213" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>. &quot;Defense in depth means a very strong firewall.&quot; Mistake and fix: It means several layers, not one.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>2. &quot;Defense in depth means a very strong firewall.&quot; Mistake and fix: It means several layers, not one.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap" id="b2-214" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>. &quot;Cloud and remote work made the perimeter stronger.&quot; Mistake and fix: They blurred the perimeter, so perimeter-only security is not enough.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>3. &quot;Cloud and remote work made the perimeter stronger.&quot; Mistake and fix: They blurred the perimeter, so perimeter-only security is not enough.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>اللي مش من الباقي</p></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-215" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>. Firewall, VPN, DMZ, backup Answer: Backup: not one of the network security designs of this lesson.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>1. Firewall, VPN, DMZ, backup Answer: Backup: not one of the network security designs of this lesson.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-216" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>. Antivirus, OS updates, device control, DMZ Answer: DMZ: server placement, the rest are endpoints.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>2. Antivirus, OS updates, device control, DMZ Answer: DMZ: server placement, the rest are endpoints.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-217" data-lesson="2">
 <div class="en"><span class="lbl">TEACHER&#x27;S TRAP · فخ المدّر س</span><p>&quot;Which layer is antivirus?&quot; with communication path as a close option Trap: Endpoints.</p>
@@ -1126,7 +1126,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>Answers: DMZ; verify RANK THE ANSWERS · رّت ب الإجابات Why is one security layer not enough? 1. Because layers are cheap.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-224" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>. If one layer fails, others still protect, so the attacker must defeat all of them.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>3. If one layer fails, others still protect, so the attacker must defeat all of them.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-225" data-lesson="2">
 <div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>Why is one security layer not enough? 1. Because layers are cheap. 2. Because it is a rule. 3. If one layer fails, others still protect, so the attacker must defeat all of them. Best to worst: 3, 1, 2</p>
@@ -1150,10 +1150,10 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>STEP - B Y - STEPTEMPLATE · قالب الإجابة 1. Name the idea from the lesson in your first sentence.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-232" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>. Link each fact to the situation in the question with &quot;because&quot; or &quot;so&quot;.</p>
+<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>3. Link each fact to the situation in the question with &quot;because&quot; or &quot;so&quot;.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-233" data-lesson="2">
-<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>. Rules allow or deny? 2. Encrypted tunnel? 3. Separated public servers? 4. Layers in defense in depth? 5. Antivirus layer? 6. Trust nothing? 7. VPN protects? 8. Firewall layer? 9. Perimeter blurred by? 10. DMZ is inside the LAN? Key: 1) firewall 2) VPN 3) DMZ 4) 4 5) endpoints 6) zero trust 7) communication path 8) entry 9) cloud and remote work 10) False</p>
+<div class="en"><span class="lbl">LESSON 2-2 · EXAM TOOLKIT</span><p>1. Rules allow or deny? 2. Encrypted tunnel? 3. Separated public servers? 4. Layers in defense in depth? 5. Antivirus layer? 6. Trust nothing? 7. VPN protects? 8. Firewall layer? 9. Perimeter blurred by? 10. DMZ is inside the LAN? Key: 1) firewall 2) VPN 3) DMZ 4) 4 5) endpoints 6) zero trust 7) communication path 8) entry 9) cloud and remote work 10) False</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b2-234" data-lesson="2">
 <div class="en"><span class="lbl">Confidence Meter</span><p>I can explain each design ○ ◐ ● I can name the four layers ○ ◐ ● I can explain zero trust ○ ◐ ● ○ not yet · ◐ nearly · ● I can teach it. Re-do the ○ and ◐ rows tomorrow.</p>
@@ -1180,7 +1180,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>TYPE DESCRIPTION Information leak Personal or confidential information leaks to the outside Data tampering Data in a system is altered without authorization Service outage A service becomes unavailable due to attacks on the server, etc.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body" id="b3-105" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>. The six stages of incident response S TA G E DESCRIPTION ① Preparation Establish response procedures and structures in advance ② Detection Discover and confirm that an incident has occurred ③ Containment Limit the scope so damage does not spread ④ Eradication Remove the cause (e.g., remove malware) ⑤ Recovery Return systems and services to normal ⑥ Prevention of recurrence Analyze the cause and take measures so it does not happen again Prepare Detect Contain Eradicate Recover Prevent Always in this orde OUT OF THE CURRICULUM · خارج المنهج Textbook: &quot;The six stages: Preparation, Detection, Containment, Eradication, Recovery, Prevention of recurrence&quot; Correct information: this is the textbook&#x27;s six-stage version. Other standards name them differently: NIST uses four phases (preparation; detection and analysis; containment, eradication and recovery; post-incident activity), and the SANS model has six with &quot;lessons learned&quot; as the last stage. The content is the same. In the exam, use the textbook names and order.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>3. The six stages of incident response S TA G E DESCRIPTION ① Preparation Establish response procedures and structures in advance ② Detection Discover and confirm that an incident has occurred ③ Containment Limit the scope so damage does not spread ④ Eradication Remove the cause (e.g., remove malware) ⑤ Recovery Return systems and services to normal ⑥ Prevention of recurrence Analyze the cause and take measures so it does not happen again Prepare Detect Contain Eradicate Recover Prevent Always in this orde OUT OF THE CURRICULUM · خارج المنهج Textbook: &quot;The six stages: Preparation, Detection, Containment, Eradication, Recovery, Prevention of recurrence&quot; Correct information: this is the textbook&#x27;s six-stage version. Other standards name them differently: NIST uses four phases (preparation; detection and analysis; containment, eradication and recovery; post-incident activity), and the SANS model has six with &quot;lessons learned&quot; as the last stage. The content is the same. In the exam, use the textbook names and order.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>كده الفيروس لسه موجود، لو رّج عت من الباك أب قبل ما تشيل السبب. جّه ز ← اكتشف ← احتِو ← استأصل ← رّج ع ← امنع التكرار:الترتيب مهم .والحادثة هتتكرر lessons" والأخيرة اسمها6 عندهSANS و، مراحل4 عندهNIST : معايير تانية بتسميها بشكل مختلف. مراحل6 دي نسخة الكتاب بـ:الصح . في الامتحان استخدم أسماء وترتيب الكتاب. المحتوى واحد."learned</p></div></div>
 <div class="bi k-body" id="b3-106" data-lesson="3">
 <div class="en"><span class="lbl">REMEMBER · افتكر</span><p>Six stages: Preparation → Detection → Containment → Eradication → Recovery → Prevention of recurrence.</p>
@@ -1201,7 +1201,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>CHECK YOURSELF · · راجع نفسكPARTA 1. What is a security incident? A A possible future problem B A software update C A situation in which actual damage occurs due to an information security problem D A password policy 2. Which is NOT a security incident? A Data encrypted by ransomware B Customer data leaked by unauthorized access C A service down due to an attack D A software update that adds features 3. Information leak, data tampering and service outage are typical incident types. True / False 4. Give the difference between an incident and a risk in one sentence.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body" id="b3-112" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>. Which is the correct order? A Detection, eradication, containment, recovery B Preparation, detection, containment, eradication, recovery, prevention of recurrence C Containment, detection, eradication, preparation D Recovery, containment, preparation, detection 6. Disconnecting an infected computer from the network is: A Containment B Eradication C Recovery D Preparation 7. Removing malware is eradication. True / False 8. Which stage is last? 9. Why must containment come before eradication? A Because it is cheaper B Because eradication is optional C Because recovery is not needed D To stop the damage from spreading while the cause is still active 10. Recovering without identifying the cause can let the same incident occur again. True / False 11. Establishing response procedures in advance is: A Detection B Containment C Preparation D Recovery 12. What does recovery do? Answers: 1-C 2-D 3-True 4-An incident is actual damage; a risk is the possibility of future damage and its impact. 5-B 6-A 7-True 8- Prevention of recurrence. 9-D 10-True 11-C 12-Returns systems and services to their normal state.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>5. Which is the correct order? A Detection, eradication, containment, recovery B Preparation, detection, containment, eradication, recovery, prevention of recurrence C Containment, detection, eradication, preparation D Recovery, containment, preparation, detection 6. Disconnecting an infected computer from the network is: A Containment B Eradication C Recovery D Preparation 7. Removing malware is eradication. True / False 8. Which stage is last? 9. Why must containment come before eradication? A Because it is cheaper B Because eradication is optional C Because recovery is not needed D To stop the damage from spreading while the cause is still active 10. Recovering without identifying the cause can let the same incident occur again. True / False 11. Establishing response procedures in advance is: A Detection B Containment C Preparation D Recovery 12. What does recovery do? Answers: 1-C 2-D 3-True 4-An incident is actual damage; a risk is the possibility of future damage and its impact. 5-B 6-A 7-True 8- Prevention of recurrence. 9-D 10-True 11-C 12-Returns systems and services to their normal state.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>أسئلة كتاب المدرسة</p></div></div>
 <div class="bi k-body no-ar" id="b3-113" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>A A security incident is a situation in which actual damage occurs due to an information security problem.</p>
@@ -1219,7 +1219,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">Worked Example (2)</span><p>For each of a-d, indicate which stage of incident response it belongs to (A Preparation, B Containment, C Eradication, D Prevention of recurrence). a Establishing response procedures in advance b Disconnecting a malware-infected computer from the network c Removing the malware infection d Analyzing the cause and taking measures so the same incident does not occur again Answer: a A, b B, c C, d D.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b3-118" data-lesson="3">
-<div class="en"><span class="lbl">Try 1 (Questions 1-2)</span><p>. What is the term for a situation in which actual damage occurs due to an information security problem? 2. Name the six stages of incident response in order.</p>
+<div class="en"><span class="lbl">Try 1 (Questions 1-2)</span><p>1. What is the term for a situation in which actual damage occurs due to an information security problem? 2. Name the six stages of incident response in order.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-body no-ar" id="b3-119" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 2-3 · PART A</span><p>Answer: 1. Security incident. 2. Preparation, detection, containment, eradication, recovery, prevention of recurrence.</p>
@@ -1309,10 +1309,10 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">Exercise 3 (1)</span><p>Reorder the risks (a-d) from highest priority to lowest, based on impact × likelihood. a Impact: large (3), Likelihood: high (3) b Impact: small (1), Likelihood: high (3) c Impact: large (3), Likelihood: medium (2) d Impact: small (1), Likelihood: low (1)</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself no-ar" id="b3-148" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · 10-MINUTE REVIEW</span><p>. Six stages in fixed order: prepare, detect, contain, eradicate, recover, prevent recurrence.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · 10-MINUTE REVIEW</span><p>2. Six stages in fixed order: prepare, detect, contain, eradicate, recover, prevent recurrence.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-checkyourself" id="b3-149" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · 10-MINUTE REVIEW</span><p>. Impact large + likelihood high = first priority. • Wrong stage order. • Ranking by impact only. • Treating a normal update as an incident.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · 10-MINUTE REVIEW</span><p>5. Impact large + likelihood high = first priority. • Wrong stage order. • Ranking by impact only. • Treating a normal update as an incident.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>أخطاء االمتحان .ارسم الست مراحل في سطر قبل ما تجاوب</p></div></div>
 <div class="bi k-schoolbookquestions no-ar" id="b3-150" data-lesson="3">
 <div class="en"><span class="lbl">Lesson Question, Answered</span><p>How do you respond to an incident in order, and prioritize risks? Answer: A security incident is any situation where real damage occurs. The response follows six stages in order (preparation, detection, containment, eradication, recovery, prevention of recurrence); acting out of order, such as recovering before removing the cause, lets the incident return. Risk size = impact × likelihood, and high-impact, high- likelihood risks are handled first.</p>
@@ -1327,19 +1327,19 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Incident Response and Risk Managemen 7. What you can do after this lesson · بعد الدرس تقدر 1. Define a security incident (actual damage occurs due to an information security problem) and give its three typical types: information leak, data tampering, service outage.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-154" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Write the six stages of incident response in order: preparation, detection, containment, eradication, recovery, prevention of recurrence, with one action for each.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>2. Write the six stages of incident response in order: preparation, detection, containment, eradication, recovery, prevention of recurrence, with one action for each.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-155" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Explain why the order matters, using recovery before eradication as the example.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>3. Explain why the order matters, using recovery before eradication as the example.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-156" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Define risk (the possibility of a future problem and its impact), impact and likelihood, and calculate risk size = impact x likelihood.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>4. Define risk (the possibility of a future problem and its impact), impact and likelihood, and calculate risk size = impact x likelihood.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-157" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Rank risks by the product and say which are addressed first and why not all at once.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>5. Rank risks by the product and say which are addressed first and why not all at once.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints" id="b3-158" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Respond to a scenario by naming the stage the organization is in and the next stages, with reasons.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>6. Respond to a scenario by naming the stage the organization is in and the next stages, with reasons.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>8. Precise conclusions · استنتاجات دقيقة</p></div></div>
 <div class="bi k-keypoints no-ar" id="b3-159" data-lesson="3">
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Conclusion 1: a risk is not an incident A security incident is a situation in which actual damage occurs. A risk is the possibility that a problem will occur in the future, together with its impact. So a risk is before the damage and an incident is after it. The exercise item about a software update that adds features shows what is not an incident: nothing is damaged. Ransomware encrypting data, customer information leaked through unauthorized access, and a web service down because of an attack on the server are incidents. The three types in the table (information leak, data tampering, service outage) are the damage categories, and each connects to earlier lessons: leaks to confidentiality and encryption, tampering to digital signatures, outages to servers and networks.</p>
@@ -1378,28 +1378,28 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Conclusion 8: preparation is part of the response, and it pays off later Establishing response procedures and structures in advance is the first stage, not a separate topic. Organizations that prepared have a defined order, defined people and a plan to follow when an incident is detected, which makes every later stage faster. The Reflect question points the same way: one thing prepared in advance can speed all other stages.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-171" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. What you can infer · تستنتج إيه 1. From the ransomware scenario: the school is already at detection (files are encrypted and staff are locked out).</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>9. What you can infer · تستنتج إيه 1. From the ransomware scenario: the school is already at detection (files are encrypted and staff are locked out).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-172" data-lesson="3">
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>The stages still to carry out are containment, eradication, recovery and prevention of recurrence. A sensible first step is containment, isolating affected machines, before restoring from backup. This follows from the order and from Conclusion 4.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-173" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the online shop data-leak scenario: the incident is detected, so the next two stages are containment (limit the scope of impact, for example stopping the access that causes the leak) and eradication (remove the cause).</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>2. From the online shop data-leak scenario: the incident is detected, so the next two stages are containment (limit the scope of impact, for example stopping the access that causes the leak) and eradication (remove the cause).</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-174" data-lesson="3">
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Afterward a risk to prioritize could be a repeat unauthorized access, which has high impact because customer data is involved.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-175" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the matrix idea: when impact is very high, even a medium likelihood puts the risk near the top. This is why a possible leak of personal data is treated seriously even when it is not frequent.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>3. From the matrix idea: when impact is very high, even a medium likelihood puts the risk near the top. This is why a possible leak of personal data is treated seriously even when it is not frequent.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-176" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the risk formula and the six stages together: prevention of recurrence (stage six) reduces likelihood of the same incident, and preparation (stage one) reduces the impact of the next one by making response faster. This connects the two halves of the lesson, and is an inference, not a stated rule.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>4. From the risk formula and the six stages together: prevention of recurrence (stage six) reduces likelihood of the same incident, and preparation (stage one) reduces the impact of the next one by making response faster. This connects the two halves of the lesson, and is an inference, not a stated rule.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-177" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. From the link with Lesson 2-2: layered defenses reduce the likelihood of an incident, and the six-stage response limits its impact when one happens.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>5. From the link with Lesson 2-2: layered defenses reduce the likelihood of an incident, and the six-stage response limits its impact when one happens.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-178" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Contrasts that decide marks · فروق بتحسم الدرجات TERM A TERM B THE DIFFERENCE Security Risk Incident: actual damage has occurred. Risk: the possibility of future damage and its incident impact.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>10. Contrasts that decide marks · فروق بتحسم الدرجات TERM A TERM B THE DIFFERENCE Security Risk Incident: actual damage has occurred. Risk: the possibility of future damage and its incident impact.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-179" data-lesson="3">
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Containment Eradication Containment limits the spread of damage. Eradication removes the cause.</p>
@@ -1441,7 +1441,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>Starting a scenario answer from preparation when the incident is already detected.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-192" data-lesson="3">
-<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>. Self-check with answers · راجع نفسك Q. Give the definition of a security incident.</p>
+<div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>13. Self-check with answers · راجع نفسك Q. Give the definition of a security incident.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-keypoints no-ar" id="b3-193" data-lesson="3">
 <div class="en"><span class="lbl long">LESSON 2-3 · LEARNING OUTCOMES AND PRECISE CONCLUSIONS</span><p>A situation in which actual damage occurs due to an information security problem.</p>
@@ -1516,19 +1516,19 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>Answer: prepare → detect → contain → eradicate → recover → prevent recurrence EXPLAIN IT TO A 1 0 - YEAR - O L D · اشرحها لطفل A fire: you prepare extinguishers, notice smoke (detect), close the doors so it does not spread (contain), put out the fire (eradicate), repair the room (recover), then fix the wiring so it does not happen again.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>. وتصلح الأسلاك عشان ما يتكررش، تصلح الأوضة، تطفي النار، تقفل الأبواب عشان ما يمتدش، تلاحظ الدخان، بتجهز طفايات:حريق</p></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-217" data-lesson="3">
-<div class="en"><span class="lbl">SPOTTHEMISTAKE · اكتشف الغلطة</span><p>. &quot;Recovery comes before eradication.&quot; Mistake and fix: The cause must be removed first, or the incident returns.</p>
+<div class="en"><span class="lbl">SPOTTHEMISTAKE · اكتشف الغلطة</span><p>1. &quot;Recovery comes before eradication.&quot; Mistake and fix: The cause must be removed first, or the incident returns.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-218" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>. &quot;Risk = impact + likelihood.&quot; Mistake and fix: Risk = impact x likelihood.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>2. &quot;Risk = impact + likelihood.&quot; Mistake and fix: Risk = impact x likelihood.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap" id="b3-219" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>. &quot;Data tampering is a service disruption.&quot; Mistake and fix: Tampering is unauthorized change of data; disruption stops the service.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>3. &quot;Data tampering is a service disruption.&quot; Mistake and fix: Tampering is unauthorized change of data; disruption stops the service.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div><div class="ar"><span class="lbl">بالعربي</span><p>اللي مش من الباقي</p></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-220" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>. Leakage, tampering, disruption, backup Answer: Backup: a protection, not an incident type.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>1. Leakage, tampering, disruption, backup Answer: Backup: a protection, not an incident type.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-221" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>. Prepare, detect, contain, encrypt Answer: Encrypt: not one of the six stages.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>2. Prepare, detect, contain, encrypt Answer: Encrypt: not one of the six stages.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-222" data-lesson="3">
 <div class="en"><span class="lbl">TEACHER&#x27;S TRAP · فخ المدّر س</span><p>Options list recovery as the stage that removes malware Trap: Eradication removes it; recovery restores.</p>
@@ -1549,7 +1549,7 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>Answers: containment; likelihood RANK THE ANSWERS · رّت ب الإجابات Why is the order of the six stages important? 1. Because teachers like order.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-228" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>. Each stage depends on the previous one, for example removing the cause before restoring service.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>3. Each stage depends on the previous one, for example removing the cause before restoring service.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-229" data-lesson="3">
 <div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>Why is the order of the six stages important? 1. Because teachers like order. 2. Because stages are random. 3. Each stage depends on the previous one, for example removing the cause before restoring service. Best to worst: 3, 1, 2</p>
@@ -1576,10 +1576,10 @@ footer.credits a{color:var(--accent)}
 <div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>STEP - B Y - STEPTEMPLATE · قالب الإجابة 1. Name the idea from the lesson in your first sentence.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-237" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>. Link each fact to the situation in the question with &quot;because&quot; or &quot;so&quot;.</p>
+<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>3. Link each fact to the situation in the question with &quot;because&quot; or &quot;so&quot;.</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-238" data-lesson="3">
-<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>. Incident means? 2. Isolate the affected part? 3. Remove the cause? 4. Restore service? 5. First stage? 6. Last stage? 7. Risk formula? 8. Top priority? 9. Leaked data is? 10. Recover before eradicate is correct? Key: 1) actual damage 2) containment 3) eradication 4) recovery 5) preparation 6) prevent recurrence 7) impact x likelihood 8) high and high 9) leakage 10) False</p>
+<div class="en"><span class="lbl">LESSON 2-3 · EXAM TOOLKIT</span><p>1. Incident means? 2. Isolate the affected part? 3. Remove the cause? 4. Restore service? 5. First stage? 6. Last stage? 7. Risk formula? 8. Top priority? 9. Leaked data is? 10. Recover before eradicate is correct? Key: 1) actual damage 2) containment 3) eradication 4) recovery 5) preparation 6) prevent recurrence 7) impact x likelihood 8) high and high 9) leakage 10) False</p>
 <span class="src">Source: Sparkles Programming and AI - 1 Explanation Book</span></div></div>
 <div class="bi k-exammistakes trap no-ar" id="b3-239" data-lesson="3">
 <div class="en"><span class="lbl">Confidence Meter</span><p>I can say the six stages in order ○ ◐ ● I can explain containment vs eradication ○ ◐ ● I can compute and rank risk ○ ◐ ● ○ not yet · ◐ nearly · ● I can teach it. Re-do the ○ and ◐ rows tomorrow.</p>
