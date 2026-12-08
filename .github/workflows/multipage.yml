@@ -1,12 +1,15 @@
 name: publish multipage site
 
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
 
+
 permissions:
   contents: write
+
 
 jobs:
   publish:
@@ -18,11 +21,11 @@ jobs:
         run: |
           set -e
           for pair in \
-            "14-index.html:index.html" \
-            "23-58-unit3.html:unit3.html" \
-            "21-56-unit1.html:unit1.html" \
-            "22-57-unit2.html:unit2.html" \
-            "24-59-unit4.html:unit4.html" \
+            "4-index.html:index.html" \
+            "5-unit3.html:unit3.html" \
+            "1-unit1.html:unit1.html" \
+            "2-unit2.html:unit2.html" \
+            "3-unit4.html:unit4.html" \
             "8-unit1-information-technology-and-society-v2.pdf:unit1-information-technology-and-society.pdf" \
             "10-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
             "20-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
@@ -37,3 +40,4 @@ jobs:
           if git diff --cached --quiet; then echo "already current"; exit 0; fi
           git commit -m "publish multipage [skip multipage]"
           git push
+
