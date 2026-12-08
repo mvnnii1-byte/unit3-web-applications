@@ -20,9 +20,9 @@ jobs:
           for pair in \
             "1-19-0-index.html:index.html" \
             "1-25-1-unit1.html:unit1.html" \
-            "3-21-2-unit2.html:unit2.html" \
+            "2-27-2-unit2.html:unit2.html" \
             "4-22-3-unit3.html:unit3.html" \
-            "1-26-4-unit4.html:unit4.html" \
+            "3-28-4-unit4.html:unit4.html" \
             "15-5-unit1-information-technology-and-society.pdf:unit1-information-technology-and-society.pdf" \
             "16-6-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
             "17-7-unit3-web-applications.pdf:unit3-web-applications.pdf" \
