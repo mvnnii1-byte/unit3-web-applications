@@ -19,10 +19,10 @@ jobs:
           set -e
           for pair in \
             "14-index.html:index.html" \
-            "1-35-unit3.html:unit3.html" \
-            "2-36-unit1.html:unit1.html" \
-            "3-37-unit2.html:unit2.html" \
-            "4-38-unit4.html:unit4.html" \
+            "11-45-unit3.html:unit3.html" \
+            "9-43-unit1.html:unit1.html" \
+            "10-44-unit2.html:unit2.html" \
+            "12-46-unit4.html:unit4.html" \
             "8-unit1-information-technology-and-society-v2.pdf:unit1-information-technology-and-society.pdf" \
             "10-unit2-cybersecurity-and-network-protection.pdf:unit2-cybersecurity-and-network-protection.pdf" \
             "20-unit4-website-design-and-evaluation.pdf:unit4-website-design-and-evaluation.pdf"; do
